@@ -13,6 +13,14 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 | `assets/brand/` | Ikon dan maskot dalam SVG |
 | `docs/prompt-gambar.md` | Prompt untuk membuat gambar realistis di generator gambar AI |
 
+## Interaksi di beranda
+
+- Monitor 3D bisa digeser untuk diputar (klik dua kali untuk mengembalikan). Pada layar sentuh, geser horizontal memutar dan geser vertikal tetap menggulir halaman.
+- Tombol di bawah monitor mengganti isi layar sesuai karya di `data/projects.json` (nama pendek dari kolom `short`).
+- Klik Fesa untuk sapaan dan konfeti. Klik lima kali memicu mode pesta. Matanya mengikuti kursor di perangkat dengan mouse.
+- Kartu karya miring mengikuti kursor, tombol sedikit tertarik ke kursor, dan bagian bawah muncul saat digulir.
+- Pengguna dengan pengaturan "kurangi gerakan" mendapat versi tanpa animasi, konfeti, dan putaran otomatis.
+
 ## Menambah karya
 
 Salin satu blok di `data/projects.json`, ubah isinya, simpan.
@@ -37,6 +45,7 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 ## Belum diverifikasi
 
 - Tampilan hanya dites di Chromium (desktop 1280 px dan HP 375 px) tanpa jaringan, jadi huruf Google Fonts tidak ikut termuat saat tes. Cek di browser dan HP asli.
+- Geser di layar sentuh asli dan kinerja animasi di HP murah belum dicoba; dites hanya dengan mouse di Chromium.
 - Tampilan di Safari dan Firefox belum dicoba. CSS 3D dan properti `scale` modern didukung, tetapi belum diuji.
 - Tidak memakai Three.js karena server paket diblokir di lingkungan pembuatnya. Kalau mau adegan 3D sungguhan (model, pencahayaan), Three.js bisa ditambahkan nanti.
 - Gambar produk di panduan brand adalah ilustrasi vektor, bukan foto. Foto realistis dibuat lewat `docs/prompt-gambar.md`.

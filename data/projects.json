@@ -1,5 +1,5 @@
 {
-  "_catatan": "Tambah karya baru dengan menyalin satu blok di bawah. cat: web | app | desain | video. status: live | dev | plan. Kolom url, repo, img boleh dikosongkan. img = path gambar, misalnya assets/img/ewoks.webp.",
+  "_catatan": "Tambah karya baru dengan menyalin satu blok di bawah. cat: web | app | desain | video. status: live | dev | plan. Kolom url, repo, img boleh dikosongkan. img = path gambar, misalnya assets/img/ewoks.webp. short = nama pendek untuk tombol pilih layar di beranda (opsional).",
   "items": [
     {
       "id": "ewoks",
@@ -7,10 +7,16 @@
       "desc": "Situs edukasi investasi saham Indonesia: peta konglomerat, rekomendasi bot dari candle, watchlist, dan data pasar yang diperbarui otomatis.",
       "cat": "web",
       "status": "live",
-      "tags": ["HTML", "Tailwind", "Chart.js", "GitHub Actions"],
-      "url": "",
-      "repo": "https://github.com/Rdsptwn/EAProInvesting",
-      "img": ""
+      "tags": [
+        "HTML",
+        "Tailwind",
+        "Chart.js",
+        "GitHub Actions"
+      ],
+      "url": "https://rdsptwn.github.io/EAProInvesting/",
+      "repo": "",
+      "img": "",
+      "short": "Ewoks"
     },
     {
       "id": "rw-super",
@@ -18,10 +24,13 @@
       "desc": "Aplikasi untuk pengelolaan lingkungan RW. Sedang dikerjakan.",
       "cat": "app",
       "status": "dev",
-      "tags": ["Aplikasi"],
+      "tags": [
+        "Aplikasi"
+      ],
       "url": "",
       "repo": "",
-      "img": ""
+      "img": "",
+      "short": "RW SUPER"
     },
     {
       "id": "latihan-kerja",
@@ -29,10 +38,14 @@
       "desc": "Latihan soal untuk TK sampai SMK, CPNS, BUMN, dan TOEFL, dengan pembuat CV otomatis. Rencananya berlangganan bulanan.",
       "cat": "web",
       "status": "plan",
-      "tags": ["Pendidikan", "Langganan"],
+      "tags": [
+        "Pendidikan",
+        "Langganan"
+      ],
       "url": "",
       "repo": "",
-      "img": ""
+      "img": "",
+      "short": "Tes kerja"
     },
     {
       "id": "cv-diky",
@@ -40,10 +53,13 @@
       "desc": "Situs profil usaha jasa pengelasan, neon box, dan pembuatan company profile.",
       "cat": "web",
       "status": "plan",
-      "tags": ["Company profile"],
+      "tags": [
+        "Company profile"
+      ],
       "url": "",
       "repo": "",
-      "img": ""
+      "img": "",
+      "short": "Compro las"
     },
     {
       "id": "kampus-ai",
@@ -51,10 +67,14 @@
       "desc": "Tempat banyak AI punya program studi, dosen, dan proyek masing-masing, lalu berdiskusi satu sama lain. Proyek jangka panjang.",
       "cat": "app",
       "status": "plan",
-      "tags": ["Eksperimen", "AI"],
+      "tags": [
+        "Eksperimen",
+        "AI"
+      ],
       "url": "",
       "repo": "",
-      "img": ""
+      "img": "",
+      "short": "Kampus AI"
     }
   ]
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Unbounded:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#karya">Lewati ke karya</a>
@@ -34,7 +35,8 @@
 </header>
 
 <main id="atas">
-<section class="hero wrap">
+<section class="herosec" id="herosec">
+<div class="hero wrap">
   <div class="hero-copy">
     <h1>Pusat inovasi digital.</h1>
     <p class="lead">Kami membuat web, desain, dan karya kreatif. Satu tempat untuk ide yang mau tayang dengan rapi.</p>
@@ -43,33 +45,70 @@
       <a class="btn btn-ghost" href="#kontak">Hubungi kami</a>
     </div>
     <p class="now" aria-live="polite">Sedang tampil di layar: <b id="now">Ewoks Academy</b></p>
+    <p class="hint">Coba: geser monitor untuk memutar, pilih layar di bawahnya, atau klik Fesa.</p>
   </div>
 
-  <div class="stage" id="stage" aria-hidden="true">
-    <div class="sway">
-      <div class="scene" id="scene">
-        <div class="shadow"></div>
-        <div class="monitor">
-          <div class="screen">
-            <div class="ms-nav"><i></i><span>AIFESTA</span><em></em><em></em><em></em></div>
-            <div class="ms-h">Pusat inovasi<br>digital.</div>
-            <div class="ms-b"><u></u><s></s></div>
-            <div class="ms-cards"><i></i><i></i><i></i></div>
+  <div class="stage-wrap">
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="sway">
+        <div class="scene" id="scene">
+          <div class="shadow"></div>
+          <div class="monitor">
+            <div class="screen" id="screen">
+              <div class="ms-nav"><i></i><span>AIFESTA</span><em></em><em></em><em></em></div>
+              <div class="ms-h" id="ms-h">Pusat inovasi<br>digital.</div>
+              <div class="ms-p" id="ms-p"></div>
+              <div class="ms-b"><u></u><s></s></div>
+              <div class="ms-cards"><i></i><i></i><i></i></div>
+            </div>
+            <div class="back"></div>
           </div>
-          <div class="back"></div>
+          <div class="neck"></div>
+          <div class="base"></div>
+          <div class="phone">
+            <div class="p-screen"><b></b><i></i><i></i><i></i></div>
+          </div>
+          <span class="chip c1">Web</span>
+          <span class="chip c2">Desain</span>
+          <span class="chip c3">Kreatif</span>
         </div>
-        <div class="neck"></div>
-        <div class="base"></div>
-        <div class="phone">
-          <div class="p-screen"><b></b><i></i><i></i><i></i></div>
-        </div>
-        <span class="chip c1">Web</span>
-        <span class="chip c2">Desain</span>
-        <span class="chip c3">Kreatif</span>
       </div>
     </div>
+    <div class="tabs" id="tabs" role="group" aria-label="Pilih layar monitor"></div>
+
+    <div class="fesa-wrap">
+      <div class="bubble" id="bubble" role="status">Halo, aku Fesa!</div>
+      <button class="fesa" id="fesa" type="button" aria-label="Sapa Fesa, kucing robot maskot">
+        <svg viewBox="0 0 260 290" width="132" height="147" aria-hidden="true" focusable="false">
+          <path d="M170 246C214 246 236 224 228 190" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round"/><circle cx="228" cy="186" r="9" fill="#00E5FF"/>
+          <rect x="96" y="198" width="68" height="62" rx="26" fill="#F8FAFC"/>
+          <g transform="translate(106 212) scale(0.6)"><path fill="#0D1117" d="M8 54L27 10H52V16H24.4L17.5 54Z"/><path fill="#0D1117" d="M8 54L27 10H36.5L17.5 54Z"/><path fill="#0052FF" d="M20.4 28H44V34H17.8Z"/></g>
+          <circle cx="86" cy="232" r="13" fill="#F8FAFC"/><circle cx="174" cy="232" r="13" fill="#F8FAFC"/>
+          <ellipse cx="112" cy="266" rx="17" ry="11" fill="#0D1117"/><ellipse cx="148" cy="266" rx="17" ry="11" fill="#0D1117"/>
+          <path d="M30 150C30 -10 230 -10 230 150" fill="none" stroke="#0052FF" stroke-width="12" stroke-linecap="round"/>
+          <path d="M46 92L52 30L100 58Z" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="8" stroke-linejoin="round"/><path d="M62 78L65 46L86 60Z" fill="#00E5FF"/>
+          <path d="M214 92L208 30L160 58Z" fill="#F8FAFC" stroke="#F8FAFC" stroke-width="8" stroke-linejoin="round"/><path d="M198 78L195 46L174 60Z" fill="#00E5FF"/>
+          <rect x="30" y="50" width="200" height="150" rx="62" fill="#F8FAFC"/>
+          <rect x="50" y="72" width="160" height="108" rx="42" fill="#0D1117"/>
+          <g id="eyes"><g class="e-open"><ellipse cx="96" cy="122" rx="13" ry="21" fill="#00E5FF"/><ellipse cx="164" cy="122" rx="13" ry="21" fill="#00E5FF"/><rect x="94" y="108" width="4" height="28" rx="2" fill="#0D1117"/><rect x="162" y="108" width="4" height="28" rx="2" fill="#0D1117"/></g>
+          <path class="e-happy" d="M80 128Q96 106 112 128M148 128Q164 106 180 128" stroke="#00E5FF" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+          <path d="M124 142H136L130 150Z" fill="#00E5FF"/><path d="M130 150Q122 162 112 154M130 150Q138 162 148 154" fill="none" stroke="#00E5FF" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M60 138L78 136M60 150L78 148M200 138L182 136M200 150L182 148" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="12" y="112" width="36" height="66" rx="17" fill="#0052FF"/><rect x="212" y="112" width="36" height="66" rx="17" fill="#0052FF"/>
+          <circle cx="30" cy="145" r="7" fill="#00E5FF"/><circle cx="230" cy="145" r="7" fill="#00E5FF"/>
+        </svg>
+      </button>
+    </div>
   </div>
+</div>
 </section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track">
+  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
+  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
+  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
+  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
+</div></div>
 
 <section id="karya" class="sec wrap" aria-labelledby="h-karya">
   <h2 id="h-karya">Karya</h2>
@@ -84,7 +123,7 @@
   <div id="grid" class="grid" aria-live="polite"><p class="empty">Memuat karya…</p></div>
 </section>
 
-<section id="layanan" class="sec wrap" aria-labelledby="h-layanan">
+<section id="layanan" class="rv sec wrap" aria-labelledby="h-layanan">
   <h2 id="h-layanan">Layanan</h2>
   <div class="cards3">
     <article class="card">
@@ -110,7 +149,7 @@
   </ol>
 </section>
 
-<section id="tentang" class="sec wrap about" aria-labelledby="h-tentang">
+<section id="tentang" class="rv sec wrap about" aria-labelledby="h-tentang">
   <div>
     <h2 id="h-tentang">Tentang</h2>
     <p>AIFesta Digital Hub bergerak di pembuatan web, desain, dan kreativitas. Nama "AIFesta" gabungan dari AI dan "festa", perayaan kecil setiap sebuah karya selesai dan dipakai orang.</p>
@@ -119,7 +158,7 @@
   <img class="mascot" src="assets/brand/fesa-maskot.svg" width="240" height="268" alt="Fesa, maskot kucing robot AIFesta" loading="lazy">
 </section>
 
-<section id="kontak" class="sec wrap" aria-labelledby="h-kontak">
+<section id="kontak" class="rv sec wrap" aria-labelledby="h-kontak">
   <h2 id="h-kontak">Kontak</h2>
   <ul id="contact" class="contact"><li>Memuat…</li></ul>
 </section>
@@ -132,6 +171,6 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=1" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>

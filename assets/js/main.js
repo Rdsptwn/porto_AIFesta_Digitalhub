@@ -3,8 +3,10 @@
   'use strict';
   var STATUS = { live: 'Tayang', dev: 'Dikerjakan', plan: 'Rencana' };
   var CATLBL = { web: 'web', app: 'aplikasi', desain: 'desain', video: 'video' };
-  var items = [], filter = 'all';
+  var items = [], filter = 'all', cur = 0, auto = null;
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia && matchMedia('(hover: hover)').matches;
+  var $ = function (id) { return document.getElementById(id); };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -13,7 +15,9 @@
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
   function safeImg(u) { return /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(u || '') ? u : ''; }
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
+  /* ---------- kartu karya ---------- */
   function card(p) {
     var img = safeImg(p.img)
       ? '<img class="pc-img" src="' + esc(p.img) + '" alt="Tampilan ' + esc(p.title) + '" loading="lazy">'
@@ -31,7 +35,7 @@
   }
 
   function render() {
-    var grid = document.getElementById('grid');
+    var grid = $('grid');
     var list = items.filter(function (p) { return filter === 'all' || p.cat === filter; });
     if (!list.length) {
       grid.innerHTML = '<p class="empty">' + (filter === 'all'
@@ -61,7 +65,7 @@
   }
 
   function renderContact(s) {
-    var ul = document.getElementById('contact'), out = [];
+    var ul = $('contact'), out = [];
     var wa = String(s.wa || '').replace(/\D/g, '');
     if (wa) out.push('<li><a class="btn" href="https://wa.me/' + wa + '" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>');
     if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push('<li><a class="btn btn-ghost" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></li>');
@@ -71,36 +75,161 @@
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';
   }
 
-  /* ---------- 3D: ikuti pointer, ganti nama proyek di layar ---------- */
-  function initStage() {
-    var hero = document.querySelector('.hero'), scene = document.getElementById('scene');
-    if (!hero || !scene || reduce) return;
-    hero.addEventListener('pointermove', function (e) {
-      if (e.pointerType === 'touch') return;
-      var r = hero.getBoundingClientRect();
-      var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-      scene.style.setProperty('--ry', (-16 + x * 26).toFixed(1) + 'deg');
-      scene.style.setProperty('--rx', (7 - y * 18).toFixed(1) + 'deg');
-    });
-    hero.addEventListener('pointerleave', function () {
-      scene.style.removeProperty('--ry'); scene.style.removeProperty('--rx');
-    });
+  /* ---------- layar monitor 3D ---------- */
+  function showScreen(i, manual) {
+    if (!items.length) return;
+    cur = (i + items.length) % items.length;
+    var p = items[cur], scr = $('screen');
+    $('ms-h').textContent = p.short || p.title;
+    var d = String(p.desc || '');
+    $('ms-p').textContent = (STATUS[p.status] || 'Rencana') + '. ' + (d.length > 78 ? d.slice(0, 76) + '…' : d);
+    $('now').textContent = p.title;
+    if (!reduce) { scr.classList.remove('swap'); void scr.offsetWidth; scr.classList.add('swap'); }
+    document.querySelectorAll('.tab').forEach(function (t, k) { t.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
+    if (manual && auto) { clearInterval(auto); auto = null; }
   }
-  function cycleNow() {
-    var el = document.getElementById('now');
-    if (!el || !items.length || reduce) return;
-    var i = 0;
-    setInterval(function () { i = (i + 1) % items.length; el.textContent = items[i].title; }, 3500);
+  function buildTabs() {
+    var box = $('tabs');
+    box.innerHTML = items.map(function (p, k) {
+      return '<button type="button" class="tab" data-i="' + k + '" aria-pressed="' + (k === 0) + '">' + esc(p.short || p.title) + '</button>';
+    }).join('');
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.tab'); if (b) showScreen(+b.getAttribute('data-i'), true);
+    });
   }
 
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  bindFilters(); initStage();
+  /* ---------- putar monitor dengan geser, atau ikuti kursor ---------- */
+  function initStage() {
+    var stage = $('stage'), scene = $('scene'), hero = $('herosec');
+    if (!stage || !scene) return;
+    var rx = 7, ry = -16, vel = 0, drag = false, lx = 0, ly = 0, raf = 0, moved = 0;
+    function apply() { scene.style.setProperty('--rx', rx.toFixed(1) + 'deg'); scene.style.setProperty('--ry', ry.toFixed(1) + 'deg'); }
+    function spin() {
+      if (drag) return;
+      ry = clamp(ry + vel, -70, 70); vel *= 0.9; apply();
+      if (Math.abs(vel) > 0.05) raf = requestAnimationFrame(spin);
+    }
+    stage.addEventListener('pointerdown', function (e) {
+      drag = true; moved = 0; lx = e.clientX; ly = e.clientY; vel = 0; cancelAnimationFrame(raf);
+      stage.classList.add('drag');
+      try { stage.setPointerCapture(e.pointerId); } catch (_) {}
+    });
+    stage.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - lx, dy = e.clientY - ly; lx = e.clientX; ly = e.clientY; moved += Math.abs(dx) + Math.abs(dy);
+      ry = clamp(ry + dx * 0.45, -70, 70); rx = clamp(rx - dy * 0.25, -22, 24); vel = dx * 0.12; apply();
+    });
+    function end() { if (!drag) return; drag = false; stage.classList.remove('drag'); if (!reduce) raf = requestAnimationFrame(spin); }
+    stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
+    stage.addEventListener('dblclick', function () { rx = 7; ry = -16; vel = 0; apply(); });
+    /* kursor di atas hero: miringkan pelan, hanya saat tidak sedang menggeser */
+    if (hero && canHover && !reduce) hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      if (drag || vel) return;
+      var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      ry = -16 + x * 22; rx = 7 - y * 14; apply();
+    });
+  }
+
+  /* ---------- Fesa: mata mengikuti kursor, klik untuk sapa dan konfeti ---------- */
+  var MSG = [
+    'Halo, aku Fesa!',
+    'Mau bikin web? Klik "Hubungi kami".',
+    'Coba geser monitornya, bisa diputar.',
+    'Aku sambil dengar musik.',
+    'Pilih layar di bawah monitor untuk lihat karya.',
+    'Festa dimulai!'
+  ];
+  var COL = ['#0052FF', '#00E5FF', '#F8FAFC', '#8994A5'];
+  function confetti(x, y, n) {
+    if (reduce) return;
+    for (var i = 0; i < n; i++) {
+      var el = document.createElement('i'); el.className = 'confetti';
+      el.style.background = COL[i % COL.length];
+      document.body.appendChild(el);
+      var a = Math.random() * Math.PI * 2, d = 70 + Math.random() * 150;
+      var anim = el.animate([
+        { transform: 'translate(' + x + 'px,' + y + 'px) rotate(0deg)', opacity: 1 },
+        { transform: 'translate(' + (x + Math.cos(a) * d) + 'px,' + (y + Math.sin(a) * d - 60) + 'px) rotate(' + (Math.random() * 720) + 'deg)', opacity: 1, offset: 0.55 },
+        { transform: 'translate(' + (x + Math.cos(a) * d * 1.15) + 'px,' + (y + Math.sin(a) * d + 160) + 'px) rotate(' + (Math.random() * 900) + 'deg)', opacity: 0 }
+      ], { duration: 1100 + Math.random() * 600, easing: 'cubic-bezier(.2,.7,.3,1)' });
+      anim.onfinish = (function (e) { return function () { e.remove(); }; })(el);
+    }
+  }
+  function initFesa() {
+    var btn = $('fesa'), bub = $('bubble'), eyes = $('eyes'), n = 0, t1, t2;
+    if (!btn) return;
+    if (canHover && !reduce) document.addEventListener('pointermove', function (e) {
+      var r = btn.getBoundingClientRect(); if (!r.width) return;
+      var cx = r.left + r.width / 2, cy = r.top + r.height * 0.42;
+      var dx = e.clientX - cx, dy = e.clientY - cy, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 260);
+      eyes.style.transform = 'translate(' + (dx / d * 8 * k).toFixed(1) + 'px,' + (dy / d * 6 * k).toFixed(1) + 'px)';
+    }, { passive: true });
+    function say(txt) {
+      bub.textContent = txt; bub.classList.add('on');
+      clearTimeout(t1); t1 = setTimeout(function () { bub.classList.remove('on'); }, 3800);
+    }
+    btn.addEventListener('click', function () {
+      n++;
+      var r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 3;
+      say(MSG[n % MSG.length]);
+      btn.classList.add('happy'); clearTimeout(t2); t2 = setTimeout(function () { btn.classList.remove('happy'); }, 1300);
+      confetti(x, y, 26);
+      if (n % 5 === 0) {
+        confetti(x, y, 40); setTimeout(function () { confetti(window.innerWidth * 0.7, 140, 40); }, 250);
+        document.body.classList.add('party'); setTimeout(function () { document.body.classList.remove('party'); }, 2600);
+        say('Mode pesta!');
+      }
+    });
+    setTimeout(function () { say(MSG[0]); }, 1400);
+  }
+
+  /* ---------- kartu miring, tombol magnet, muncul saat scroll ---------- */
+  function initTilt() {
+    var grid = $('grid');
+    if (!grid || reduce || !canHover) return;
+    grid.addEventListener('pointermove', function (e) {
+      var c = e.target.closest && e.target.closest('.pc'); if (!c) return;
+      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      c.style.setProperty('--tx', ((y - 0.5) * -8).toFixed(1) + 'deg'); c.style.setProperty('--ty', ((x - 0.5) * 10).toFixed(1) + 'deg');
+      c.style.setProperty('--gx', (x * 100).toFixed(0) + '%'); c.style.setProperty('--gy', (y * 100).toFixed(0) + '%');
+    });
+    grid.addEventListener('pointerout', function (e) {
+      var c = e.target.closest && e.target.closest('.pc');
+      if (c && !c.contains(e.relatedTarget)) { c.style.removeProperty('--tx'); c.style.removeProperty('--ty'); }
+    });
+  }
+  function initMagnet() {
+    if (reduce || !canHover) return;
+    document.querySelectorAll('.btn').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * 0.12).toFixed(1) + 'px,' + ((e.clientY - r.top - r.height / 2) * 0.2).toFixed(1) + 'px)';
+      });
+      b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+    });
+  }
+  function initReveal() {
+    var els = document.querySelectorAll('.rv');
+    if (!('IntersectionObserver' in window) || reduce) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (e) { io.observe(e); });
+    setTimeout(function () { els.forEach(function (e) { e.classList.add('in'); }); }, 4000); /* jaga-jaga: konten tidak boleh tetap tersembunyi */
+  }
+
+  $('yr').textContent = new Date().getFullYear();
+  bindFilters(); initStage(); initFesa(); initTilt(); initMagnet(); initReveal();
   loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
-    if (items[0]) document.getElementById('now').textContent = items[0].title;
-    cycleNow();
+    if (items.length) {
+      buildTabs(); showScreen(0, false);
+      if (!reduce) auto = setInterval(function () { showScreen(cur + 1, false); }, 4200);
+    }
   }).catch(function () {
-    document.getElementById('grid').innerHTML = '<p class="empty">Daftar karya gagal dimuat. Buka situs ini lewat GitHub Pages atau server lokal, bukan dengan klik dua kali file HTML.</p>';
+    $('grid').innerHTML = '<p class="empty">Daftar karya gagal dimuat. Buka situs ini lewat GitHub Pages atau server lokal, bukan dengan klik dua kali file HTML.</p>';
   });
   loadJson('data/site.json').then(renderContact).catch(function () { renderContact({}); });
 })();
