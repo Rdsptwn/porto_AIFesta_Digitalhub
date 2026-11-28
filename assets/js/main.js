@@ -157,6 +157,22 @@
       anim.onfinish = (function (e) { return function () { e.remove(); }; })(el);
     }
   }
+  var tidoSay = function () {};
+  function initTido() {
+    var b = $('tido'), bub = $('bubbleT'), t;
+    if (!b || !bub) return;
+    tidoSay = function (txt) {
+      bub.textContent = txt; bub.classList.add('on'); b.classList.remove('hop'); void b.offsetWidth; if (!reduce) b.classList.add('hop');
+      clearTimeout(t); t = setTimeout(function () { bub.classList.remove('on'); }, 3600);
+    };
+    b.addEventListener('click', function () {
+      tidoSay(TMSG[Math.floor(Math.random() * TMSG.length)]);
+      setTimeout(function () { fesaSay && fesaSay('Tido, jangan tidur lagi!'); }, 900);
+    });
+    setTimeout(function () { tidoSay('Hoaam… hai Fesa.'); }, 2600);
+  }
+  var TMSG = ['Hoaam… aku jaga Ewoks Academy.', 'Belajar investasi pelan-pelan aja ya.', 'Ini edukasi, bukan saran beli atau jual.', 'Fesa yang bangun situs, aku yang jaga kelas.'];
+  var fesaSay;
   function initFesa() {
     var btn = $('fesa'), bub = $('bubble'), eyes = $('eyes'), n = 0, t1, t2;
     if (!btn) return;
@@ -170,10 +186,12 @@
       bub.textContent = txt; bub.classList.add('on');
       clearTimeout(t1); t1 = setTimeout(function () { bub.classList.remove('on'); }, 3800);
     }
+    fesaSay = say;
     btn.addEventListener('click', function () {
       n++;
       var r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 3;
       say(MSG[n % MSG.length]);
+      if (n % 2 === 0) setTimeout(function () { tidoSay('Hai juga, Fesa!'); }, 1100);
       btn.classList.add('happy'); clearTimeout(t2); t2 = setTimeout(function () { btn.classList.remove('happy'); }, 1300);
       confetti(x, y, 26);
       if (n % 5 === 0) {
@@ -237,7 +255,7 @@
   }
 
   $('yr').textContent = new Date().getFullYear();
-  bindFilters(); initStage(); initFesa(); initTilt(); initMagnet(); initReveal(); initDuo();
+  bindFilters(); initStage(); initFesa(); initTido(); initTilt(); initMagnet(); initReveal(); initDuo();
   loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
     if (items.length) {

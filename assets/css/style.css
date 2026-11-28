@@ -234,3 +234,15 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 @media(max-width:760px){.duo{grid-template-columns:1fr 1fr;grid-template-areas:"f t" "k k"}.duo-f{grid-area:f}.duo-t{grid-area:t}.duo-talk{grid-area:k;order:3}.duo-c img{max-width:130px}}
 @media(prefers-reduced-motion:reduce){.duo-c img{transition:none}.duo-c.on img{transform:none}}
 .duo-f img{border-radius:22px}
+
+/* Tido mampir di hero */
+.tido-wrap{position:absolute;right:-6px;bottom:44px;z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:4px;pointer-events:none}
+.tido{pointer-events:auto;background:none;border:0;padding:0;cursor:pointer;line-height:0;min-width:44px;min-height:44px;animation:fbob 4.2s ease-in-out infinite .6s;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5));transition:transform .2s}
+.tido:hover{animation-play-state:paused;transform:scale(1.06) rotate(3deg)}
+.tido:active{transform:scale(.96)}
+.tido.hop{animation:thop .5s ease-out}
+@keyframes thop{40%{transform:translateY(-16px) rotate(4deg)}}
+.bubble-t{border-radius:12px 12px 2px 12px;background:#e9e4ff}
+@media(max-width:900px){.tido-wrap{right:0;bottom:56px}.tido img{width:76px;height:auto}}
+@media(prefers-reduced-motion:reduce){.tido,.tido.hop{animation:none}}
+@media(max-width:900px){.fesa-wrap,.tido-wrap{bottom:130px}}
