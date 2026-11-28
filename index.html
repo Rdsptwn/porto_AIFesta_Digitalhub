@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Unbounded:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className="js"</script>
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#karya">Lewati ke karya</a>
@@ -46,7 +46,7 @@
       <a class="btn btn-ghost" href="#kontak">Hubungi kami</a>
     </div>
     <p class="now" aria-live="polite">Sedang tampil di layar: <b id="now">Ewoks Academy</b></p>
-    <p class="hint">Coba: geser monitor untuk memutar, pilih layar di bawahnya, atau klik Fesa.</p>
+    <p class="hint">Coba: geser monitor untuk memutar, pilih layar di bawahnya, klik Fesa, atau tekan Tanya Fesa untuk bertanya.</p>
   </div>
 
   <div class="stage-wrap">
@@ -56,6 +56,7 @@
           <div class="shadow"></div>
           <div class="monitor">
             <div class="screen" id="screen">
+              <img class="ms-img" id="ms-img" alt="" hidden>
               <div class="ms-nav"><i></i><span>AIFESTA DIGITAL HUB</span><em></em><em></em><em></em></div>
               <div class="ms-h" id="ms-h">Pusat inovasi<br>digital.</div>
               <div class="ms-p" id="ms-p"></div>
@@ -109,12 +110,7 @@
 </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="mq-track">
-  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
-  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
-  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
-  <span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26">
-</div></div>
+<div class="marquee" aria-hidden="true"><div class="mq-track"><div class="mq-set"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"></div><div class="mq-set" data-dup><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"></div></div></div>
 
 <section id="karya" class="sec wrap" aria-labelledby="h-karya">
   <h2 id="h-karya">Karya</h2>
@@ -212,6 +208,22 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=7" defer></script>
+<button class="fchat-btn" id="fchatBtn" type="button" aria-expanded="false" aria-controls="fchat"><img src="assets/brand/fesa-maskot.svg" width="44" height="44" alt=""><span>Tanya Fesa</span></button>
+<section class="fchat" id="fchat" role="dialog" aria-label="Tanya Fesa" hidden>
+  <header><img src="assets/brand/fesa-maskot.svg" width="36" height="36" alt=""><div><b>Fesa</b><small>Asisten AIFesta Digital Hub</small></div><button type="button" id="fchatX" aria-label="Tutup obrolan">×</button></header>
+  <div class="fchat-log" id="fchatLog" aria-live="polite"></div>
+  <div class="fchat-chips" id="fchatChips">
+    <button type="button" data-q="Layanan apa saja yang ada?">Layanan</button>
+    <button type="button" data-q="Apa saja karya yang sudah dibuat?">Karya</button>
+    <button type="button" data-q="Ewoks Academy itu apa?">Ewoks</button>
+    <button type="button" data-q="Berapa harganya?">Harga</button>
+    <button type="button" data-q="Cara menghubungi kalian?">Kontak</button>
+  </div>
+  <form id="fchatForm" autocomplete="off"><input id="fchatIn" type="text" maxlength="300" placeholder="Tulis pertanyaan…" aria-label="Pertanyaan untuk Fesa"><button class="btn btn-sm" type="submit">Kirim</button></form>
+  <p class="fchat-note">Fesa menjawab dari data di situs ini dan tidak memberi saran investasi.</p>
+</section>
+
+<script src="assets/js/fesa-chat.js?v=8" defer></script>
+<script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>

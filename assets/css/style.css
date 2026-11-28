@@ -194,8 +194,9 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 @keyframes pty{from{background:radial-gradient(520px circle at var(--mx,72%) var(--my,35%),rgba(0,82,255,.30),transparent 62%)}to{background:radial-gradient(620px circle at var(--mx,72%) var(--my,35%),rgba(0,229,255,.40),transparent 62%)}}
 
 .marquee{overflow:hidden;border-bottom:1px solid var(--line);background:var(--sl);padding:14px 0}
-.mq-track{display:flex;align-items:center;gap:28px;width:max-content;animation:mq 34s linear infinite;font-family:var(--head);font-weight:700;font-size:26px;letter-spacing:-.01em;color:var(--ox);white-space:nowrap}
-.mq-track span:nth-of-type(3n+2){color:transparent;-webkit-text-stroke:1.5px var(--ox)}
+.mq-track{display:flex;width:max-content;will-change:transform;animation:mq 34s linear infinite;font-family:var(--head);font-weight:700;font-size:26px;letter-spacing:-.01em;color:var(--ox);white-space:nowrap}
+.mq-set{display:flex;align-items:center;gap:28px;padding-right:28px;flex:none}
+.mq-set span:nth-of-type(3n+2){color:transparent;-webkit-text-stroke:1.5px var(--ox)}
 .marquee:hover .mq-track{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 
@@ -213,7 +214,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 @media (prefers-reduced-motion:reduce){
   .chip,.fesa,.mq-track,.party .herosec::before,.screen.swap>*{animation:none}
   .js .rv{opacity:1;transform:none;transition:none}
-  .mq-track{flex-wrap:wrap;width:auto;justify-content:center}
+  .mq-track{width:auto;justify-content:center}.mq-set{flex-wrap:wrap;justify-content:center}.mq-set[data-dup]{display:none}
   .pc{transform:none!important}
 }
 
@@ -288,3 +289,43 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 @keyframes blink2{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.d-blink,.tido-eyes,.speak>svg,.duo-f .fesa-svg,.duo-t .tido-body,.duo-t.speak .tido-armR,.duo-t.pf .poof,.duo-board .ln,.duo-board text,.duo-b.caret p::after{animation:none!important}.duo-board{transition:none}}
 .wm{line-height:1.05}.wm small{display:block;font-family:var(--mono);font-weight:500;font-size:9.5px;letter-spacing:.22em;color:var(--gr);margin-top:2px}
+
+.ms-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:6px;z-index:1}
+.ms-img[hidden]{display:none}
+.screen.hasimg>*:not(.ms-img){visibility:hidden}
+
+/* Tanya Fesa (chat) */
+.fchat-btn{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:8px;min-height:52px;padding:4px 16px 4px 4px;border-radius:999px;border:1px solid var(--cy);background:var(--ob);color:var(--ox);font:600 14px var(--body);cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.5),0 0 0 4px rgba(0,229,255,.12);transition:transform .2s}
+.fchat-btn:hover{transform:translateY(-2px)}
+.fchat-btn img{border-radius:50%;width:44px;height:44px;object-fit:cover}
+.fchat-open .fchat-btn{display:none}
+.fchat{position:fixed;right:16px;bottom:16px;z-index:61;width:380px;max-width:calc(100vw - 32px);height:min(560px,calc(100dvh - 32px));display:flex;flex-direction:column;background:var(--sl);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.6);overflow:hidden}
+.fchat[hidden]{display:none}
+.fchat header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--ob)}
+.fchat header img{border-radius:50%}
+.fchat header div{flex:1;line-height:1.2}
+.fchat header small{display:block;color:var(--gr);font-size:12px}
+.fchat header button{width:44px;height:44px;border:0;background:none;color:var(--ox);font-size:26px;cursor:pointer;border-radius:10px}
+.fchat header button:hover{background:var(--sl)}
+.fchat-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.fm{max-width:88%;padding:10px 13px;border-radius:14px;font-size:14.5px;line-height:1.5;overflow-wrap:anywhere}
+.fm p{margin:0;white-space:pre-wrap}
+.fm.f{align-self:flex-start;background:var(--ob);border:1px solid var(--line);border-bottom-left-radius:4px}
+.fm.u{align-self:flex-end;background:var(--co);color:#fff;border-bottom-right-radius:4px}
+.fl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.fl a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--cy);border-radius:999px;font-size:13px;font-weight:600;text-decoration:none}
+.fl a:hover{background:rgba(0,229,255,.12)}
+.typing{display:flex;gap:5px;align-items:center;padding:14px}
+.typing span{width:7px;height:7px;border-radius:50%;background:var(--cy);animation:dot 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-4px)}}
+.fchat-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.fchat-chips button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--ob);color:var(--tx2);font:500 13px var(--body);cursor:pointer}
+.fchat-chips button:hover{border-color:var(--cy);color:var(--ox)}
+.fchat form{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line)}
+.fchat input{flex:1;min-width:0;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--ob);color:var(--ox);font:16px var(--body)}
+.fchat input:focus{outline:2px solid var(--cy);outline-offset:1px}
+.fchat form .btn{min-height:44px}
+.fchat-note{margin:0;padding:0 14px 10px;font-size:11.5px;color:var(--gr)}
+@media(max-width:560px){.fchat{right:0;bottom:0;width:100vw;max-width:100vw;height:min(78dvh,620px);border-radius:18px 18px 0 0}.fchat-btn span{display:none}.fchat-btn{padding:4px}}
+@media(prefers-reduced-motion:reduce){.fchat-btn,.typing span{transition:none;animation:none}}

@@ -83,6 +83,9 @@
     $('ms-h').textContent = p.short || p.title;
     var d = String(p.desc || '');
     $('ms-p').textContent = (STATUS[p.status] || 'Rencana') + '. ' + (d.length > 78 ? d.slice(0, 76) + '…' : d);
+    var im = $('ms-img'), safe = p.img && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(p.img);
+    if (safe) { im.src = p.img; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
+    scr.classList.toggle('hasimg', !!safe);
     $('now').textContent = p.title;
     if (!reduce) { scr.classList.remove('swap'); void scr.offsetWidth; scr.classList.add('swap'); }
     document.querySelectorAll('.tab').forEach(function (t, k) { t.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
@@ -139,7 +142,8 @@
     'Coba geser monitornya, bisa diputar.',
     'Aku sambil dengar musik.',
     'Pilih layar di bawah monitor untuk lihat karya.',
-    'Festa dimulai!'
+    'Festa dimulai!',
+    'Mau tanya soal karya? Tekan Tanya Fesa di pojok.'
   ];
   var COL = ['#0052FF', '#00E5FF', '#F8FAFC', '#8994A5'];
   function confetti(x, y, n) {

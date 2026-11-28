@@ -1,0 +1,243 @@
+{
+ "_catatan": "Basis pengetahuan Fesa. Tiap entri: k = kata kunci (huruf kecil), a = jawaban. Jangan menulis data yang belum benar, misalnya harga atau kontak. Karya diambil otomatis dari projects.json dan kontak dari site.json.",
+ "entries": [
+  {
+   "id": "siapa",
+   "k": [
+    "aifesta",
+    "digital hub",
+    "profil",
+    "perusahaan",
+    "kamu siapa",
+    "siapa kamu",
+    "siapa fesa",
+    "tentang kalian",
+    "tentang aifesta",
+    "fesa"
+   ],
+   "a": "Aku Fesa, kucing robot maskot AIFesta Digital Hub. AIFesta Digital Hub mengerjakan web, desain, dan karya kreatif. Nama AIFesta gabungan AI dan \"festa\", perayaan kecil setiap sebuah karya selesai dan dipakai orang. Digital Hub artinya satu tempat untuk semua prosesnya, dari ide sampai tayang.",
+   "links": [
+    {
+     "t": "Bagian Tentang",
+     "u": "#tentang"
+    }
+   ]
+  },
+  {
+   "id": "layanan",
+   "k": [
+    "layanan",
+    "jasa",
+    "bisa bikin",
+    "bisa buat",
+    "menerima",
+    "service",
+    "bikin apa",
+    "kerjain apa",
+    "produk"
+   ],
+   "a": "Ada tiga layanan: pembuatan web (company profile, situs jualan, aplikasi web yang cepat di HP), desain (logo, identitas brand, poster, materi media sosial), dan konten kreatif (video pendek dan visual untuk mengenalkan usaha).",
+   "links": [
+    {
+     "t": "Lihat layanan",
+     "u": "#layanan"
+    }
+   ]
+  },
+  {
+   "id": "alur",
+   "k": [
+    "cara kerja",
+    "alur",
+    "proses",
+    "tahap",
+    "langkah",
+    "gimana kerjanya",
+    "brief"
+   ],
+   "a": "Alurnya empat langkah. Brief: kamu ceritakan kebutuhan dan contoh yang kamu suka. Rancang: kami kirim rancangan untuk dicek. Bangun: rancangan yang disetujui dibuat jadi hasil jadi. Rilis: tayang, dites di HP, lalu diserahkan.",
+   "links": [
+    {
+     "t": "Cara kerja",
+     "u": "#layanan"
+    }
+   ]
+  },
+  {
+   "id": "harga",
+   "k": [
+    "harga",
+    "biaya",
+    "tarif",
+    "berapa",
+    "budget",
+    "murah",
+    "bayar",
+    "paket",
+    "langganan"
+   ],
+   "a": "Harga belum dicantumkan di situs ini, jadi aku tidak mau menebak angka. Biaya tergantung kebutuhan, jadi paling pas dibicarakan langsung lewat kontak. Ceritakan dulu kebutuhan dan contoh yang kamu suka.",
+   "links": [
+    {
+     "t": "Kontak",
+     "u": "#kontak"
+    }
+   ]
+  },
+  {
+   "id": "maskot",
+   "k": [
+    "maskot",
+    "tido",
+    "kucing",
+    "robot",
+    "karakter",
+    "mascot"
+   ],
+   "a": "Maskot AIFesta Digital Hub adalah aku, Fesa, kucing robot berheadphone. Tido adalah maskot Ewoks Academy, bocah ngantuk berpiyama dengan topi tidur. Di bagian Fesa & Tido kami mengobrol, dan Tido bisa berganti baju profesor saat menjelaskan.",
+   "links": [
+    {
+     "t": "Fesa & Tido",
+     "u": "#duo"
+    },
+    {
+     "t": "Lembar maskot",
+     "u": "brand.html"
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "k": [
+    "brand",
+    "warna",
+    "logo",
+    "font",
+    "huruf",
+    "identitas",
+    "panduan",
+    "palet",
+    "tipografi"
+   ],
+   "a": "Warna utama: Obsidian #0D1117, Pure Oxygen #F8FAFC, Cobalt #0052FF, Cyan #00E5FF, dan Graphite #8994A5. Huruf: Unbounded 700 untuk wordmark dan judul, Montserrat untuk teks, JetBrains Mono untuk label. Logonya huruf F miring. Panduan lengkap ada di halaman brand.",
+   "links": [
+    {
+     "t": "Panduan brand",
+     "u": "brand.html"
+    }
+   ]
+  },
+  {
+   "id": "teknis",
+   "k": [
+    "teknologi",
+    "teknologi apa",
+    "dibuat pakai",
+    "stack",
+    "framework",
+    "hosting",
+    "html",
+    "javascript",
+    "three",
+    "github pages",
+    "css"
+   ],
+   "a": "Situs ini statis: HTML, CSS, dan JavaScript biasa tanpa build, data di berkas JSON, tayang lewat GitHub Pages. Adegan 3D monitor dibuat dengan CSS 3D tanpa library.",
+   "links": []
+  },
+  {
+   "id": "ai",
+   "k": [
+    "pakai ai",
+    "dibuat ai",
+    "dikerjakan ai",
+    "buatan ai",
+    "kecerdasan buatan",
+    "bantuan ai"
+   ],
+   "a": "Karya di sini dikerjakan dengan bantuan AI. Statusnya selalu ditulis apa adanya: yang tayang ditandai Tayang, yang masih jalan ditandai Dikerjakan, yang baru ide ditandai Rencana.",
+   "links": [
+    {
+     "t": "Karya",
+     "u": "#karya"
+    }
+   ]
+  },
+  {
+   "id": "ewoks-fitur",
+   "k": [
+    "ewoks fitur",
+    "fitur ewoks",
+    "isi ewoks",
+    "ewoks bisa apa",
+    "ewoks ngapain",
+    "saham",
+    "investasi",
+    "ihsg",
+    "konglomerat",
+    "watchlist",
+    "bot rekomendasi",
+    "kalkulator",
+    "jurnal",
+    "ipo",
+    "fundamental"
+   ],
+   "a": "Ewoks Academy adalah situs edukasi investasi saham Indonesia. Isinya antara lain peta konglomerat, rekomendasi bot yang dihitung dari candle, watchlist, kalkulator posisi dan pensiun, jurnal trading, data IPO dan fundamental, serta data pasar yang diperbarui otomatis. Sifatnya edukasi, bukan rekomendasi investasi.",
+   "links": [
+    {
+     "t": "Buka Ewoks",
+     "u": "https://rdsptwn.github.io/EAProInvesting/"
+    }
+   ]
+  },
+  {
+   "id": "saran",
+   "k": [
+    "saham apa",
+    "beli",
+    "jual",
+    "cuan",
+    "untung",
+    "saran investasi",
+    "rekomendasi saham"
+   ],
+   "a": "Aku tidak bisa kasih saran beli atau jual saham. Ewoks Academy sendiri bersifat edukasi, bukan rekomendasi investasi. Kalau mau belajar caranya membaca data pasar, silakan coba Ewoks.",
+   "links": [
+    {
+     "t": "Buka Ewoks",
+     "u": "https://rdsptwn.github.io/EAProInvesting/"
+    }
+   ]
+  },
+  {
+   "id": "kontak",
+   "k": [
+    "kontak",
+    "hubungi",
+    "whatsapp",
+    "wa",
+    "email",
+    "instagram",
+    "telepon",
+    "pesan",
+    "alamat",
+    "lokasi",
+    "kota",
+    "order",
+    "pesan jasa",
+    "mulai",
+    "menghubungi",
+    "dihubungi",
+    "nomor",
+    "no hp"
+   ],
+   "a": "@kontak",
+   "links": [
+    {
+     "t": "Bagian kontak",
+     "u": "#kontak"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+name = "fesa-chat"
+main = "fesa-chat.js"
+compatibility_date = "2026-11-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+SITE_BASE = "https://rdsptwn.github.io/porto_AIFesta_Digitalhub/"

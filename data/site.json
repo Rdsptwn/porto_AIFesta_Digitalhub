@@ -1,7 +1,8 @@
 {
-  "_catatan": "Isi kontak yang mau ditampilkan. Kolom yang kosong tidak ditampilkan di situs. wa = nomor tanpa tanda plus, contoh 628123456789. instagram = nama akun tanpa @.",
+  "_catatan": "Isi kontak yang mau ditampilkan. Kolom yang kosong tidak ditampilkan di situs. wa = nomor tanpa tanda plus, contoh 628123456789. instagram = nama akun tanpa @. chatApi = alamat Worker Fesa (opsional, lihat worker/README.md). Kosong = Fesa menjawab dari data situs tanpa AI.",
   "email": "",
   "wa": "",
   "instagram": "",
-  "kota": ""
+  "kota": "",
+  "chatApi": ""
 }

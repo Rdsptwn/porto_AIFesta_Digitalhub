@@ -11,6 +11,9 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 | `data/projects.json` | Daftar karya. Tambah karya di sini |
 | `data/site.json` | Kontak (WhatsApp, email, Instagram, kota). Kolom kosong tidak ditampilkan |
 | `assets/brand/` | Ikon dan maskot dalam SVG |
+| `data/knowledge.json` | Basis pengetahuan Fesa (tanya jawab). Tambah entri di sini |
+| `assets/js/fesa-chat.js` | Chat "Tanya Fesa" |
+| `worker/` | Worker AI opsional untuk Fesa (belum di-deploy), lihat `worker/README.md` |
 | `docs/prompt-gambar.md` | Prompt untuk membuat gambar realistis di generator gambar AI |
 
 ## Interaksi di beranda
@@ -22,6 +25,12 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 - Di hero, Tido ikut mampir di sisi kanan: klik Fesa dua kali, Tido membalas; klik Tido, Fesa menimpali.
 - Bagian "Fesa & Tido": obrolan dua maskot (Fesa milik AIFesta Digital Hub, Tido milik Ewoks Academy, `assets/brand/tido.svg` diambil dari `mascot.js` Ewoks). Teks diketik, maskot yang bicara bergerak dan mulutnya membuka, Tido berganti baju profesor (toga, kacamata, penunjuk) saat menjelaskan IHSG dan sumber data, dengan papan mini. Lanjut otomatis atau lewat tombol; bila "kurangi gerakan", teks langsung tampil tanpa animasi.
 - Pengguna dengan pengaturan "kurangi gerakan" mendapat versi tanpa animasi, konfeti, dan putaran otomatis.
+
+## Tanya Fesa (chatbot)
+
+Tombol "Tanya Fesa" di pojok kanan bawah membuka obrolan. Fesa menjawab dari `data/projects.json`, `data/knowledge.json`, dan `data/site.json`, jadi karya baru yang ditambahkan ikut terjawab otomatis. Hal yang tidak ada di data dijawab "belum tahu", bukan dikarang. Kontak dan harga dijawab apa adanya: selama kosong, Fesa bilang belum diisi.
+
+Mode ini memakai pencocokan kata kunci, bukan AI, jadi pertanyaan yang bunyinya jauh dari kata kunci bisa meleset. Untuk jawaban AI yang lebih luwes, deploy `worker/fesa-chat.js` lalu isi `chatApi` di `data/site.json` (langkah di `worker/README.md`). Bila Worker gagal, Fesa kembali ke mode kata kunci.
 
 ## Menambah karya
 
@@ -47,6 +56,7 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 ## Belum diverifikasi
 
 - Isi obrolan Fesa dan Tido hanya skrip tulisan, bukan AI sungguhan. Gambar `assets/img/ewoks.webp` adalah tangkapan layar tanggal 28 Nov 2026, perbarui bila tampilan Ewoks berubah.
+- Worker Fesa belum di-deploy dan belum dites; mode kata kunci sudah dites di Chromium. Fesa belum "tahu" hal di luar berkas data.
 - Tampilan hanya dites di Chromium (desktop 1280 px dan HP 375 px) tanpa jaringan, jadi huruf Google Fonts tidak ikut termuat saat tes. Cek di browser dan HP asli.
 - Geser di layar sentuh asli dan kinerja animasi di HP murah belum dicoba; dites hanya dengan mouse di Chromium.
 - Tampilan di Safari dan Firefox belum dicoba. CSS 3D dan properti `scale` modern didukung, tetapi belum diuji.
