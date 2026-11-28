@@ -1,0 +1,46 @@
+# AIFesta Digital Hub
+
+Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kreatif). Statis, tanpa build: HTML, CSS, dan JavaScript biasa. Adegan 3D di beranda dibuat dengan CSS 3D, tanpa library.
+
+## Isi
+
+| Berkas | Fungsi |
+|---|---|
+| `index.html` | Beranda: hero 3D, karya, layanan, tentang, kontak |
+| `brand.html` | Panduan brand dan lembar maskot Fesa (depan, samping, belakang, ekspresi, pose) |
+| `data/projects.json` | Daftar karya. Tambah karya di sini |
+| `data/site.json` | Kontak (WhatsApp, email, Instagram, kota). Kolom kosong tidak ditampilkan |
+| `assets/brand/` | Ikon dan maskot dalam SVG |
+| `docs/prompt-gambar.md` | Prompt untuk membuat gambar realistis di generator gambar AI |
+
+## Menambah karya
+
+Salin satu blok di `data/projects.json`, ubah isinya, simpan.
+
+- `cat`: `web`, `app`, `desain`, atau `video` (menentukan tombol saringan).
+- `status`: `live` (Tayang), `dev` (Dikerjakan), `plan` (Rencana). Jangan tulis `live` kalau belum tayang.
+- `img`: path gambar di dalam `assets/`, misalnya `assets/img/ewoks.webp`. Boleh kosong.
+- `url` dan `repo`: harus diawali `https://`. Boleh kosong.
+
+Kategori Desain dan Video sekarang kosong dan menampilkan pesan "belum ada karya". Pesan itu hilang sendiri setelah ada karya dengan `cat` tersebut.
+
+## Mengisi kontak
+
+Isi `data/site.json`. `wa` berupa nomor tanpa tanda plus (contoh `628123456789`), `instagram` tanpa `@`. Selama kosong, bagian Kontak menampilkan pesan bahwa kontak belum diisi.
+
+## Menjalankan dan menayangkan
+
+Lokal: `python3 -m http.server 8000`, lalu buka `http://localhost:8000`. Jangan klik dua kali `index.html`, karena data JSON tidak bisa dimuat dari `file://`.
+
+Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (root)`. Alternatif: Cloudflare Pages.
+
+## Belum diverifikasi
+
+- Tampilan hanya dites di Chromium (desktop 1280 px dan HP 375 px) tanpa jaringan, jadi huruf Google Fonts tidak ikut termuat saat tes. Cek di browser dan HP asli.
+- Tampilan di Safari dan Firefox belum dicoba. CSS 3D dan properti `scale` modern didukung, tetapi belum diuji.
+- Tidak memakai Three.js karena server paket diblokir di lingkungan pembuatnya. Kalau mau adegan 3D sungguhan (model, pencahayaan), Three.js bisa ditambahkan nanti.
+- Gambar produk di panduan brand adalah ilustrasi vektor, bukan foto. Foto realistis dibuat lewat `docs/prompt-gambar.md`.
+
+## Brand
+
+Warna: Obsidian `#0D1117`, Pure Oxygen `#F8FAFC`, Cobalt `#0052FF`, Cyan `#00E5FF`, Graphite `#8994A5`. Huruf: Unbounded 700 (wordmark dan judul), Montserrat (teks), JetBrains Mono (label). Aturan lengkap ada di `brand.html`.
