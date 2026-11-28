@@ -239,19 +239,39 @@
   }
 
   function initDuo() {
-    var L = [['f','Hai Tido! Bangun, ada tamu yang lagi lihat karya kita.'],['t','Hoaam… oh hai. Aku tadi mimpi chart naik terus.'],['f','Mimpi tetap mimpi. Di situsmu angka pasar harus dicek ke sumber resmi, kan?'],['t','Betul. Aku cuma bantu belajar, bukan kasih saran beli atau jual.'],['f','Bagus. Aku bantu bikin tampilan dan webnya biar rapi dan cepat di HP.'],['t','Jadi kamu yang bangun, aku yang jaga edukasinya. Tim yang pas.'],['f','Yuk kenalan sama pengunjung. Klik tombol di bawah buat lanjut.']];
-    var box = $('duoB'), who = $('duoWho'), txt = $('duoTxt'), btn = $('duoNext'), i = 0, tm;
-    if (!box || !btn) return;
-    var cf = document.querySelector('.duo-f'), ct = document.querySelector('.duo-t');
+    /* [pembicara, teks, Tido berbaju profesor?, papan] */
+    var L = [
+      ['f', 'Hai Tido! Bangun dong, ada tamu yang lagi lihat karya kita.', 0, ''],
+      ['t', 'Hoaam… oh hai. Ada apa, Fesa?', 0, ''],
+      ['f', 'Tolong jelasin ke tamu, IHSG itu apa sih?', 0, ''],
+      ['t', 'Baik, perhatikan! IHSG itu indeks gabungan seluruh saham di Bursa Efek Indonesia. Naik turunnya menggambarkan arah pasar secara umum.', 1, 'ihsg'],
+      ['t', 'Ingat, indeks bukan satu saham. IHSG naik tidak berarti semua saham ikut naik.', 1, 'ihsg'],
+      ['f', 'Terus angka BI Rate atau kurs, boleh asal ambil dari mana saja?', 1, ''],
+      ['t', 'Jangan. Cek ke sumber resmi seperti BI atau BEI, dan catat tanggal datanya.', 1, 'cek'],
+      ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten.', 0, ''],
+      ['t', 'Dan aku bantu edukasinya, bukan saran beli atau jual. Hoaam… tim yang pas.', 0, '']
+    ];
+    var box = $('duoB'), who = $('duoWho'), txt = $('duoTxt'), sr = $('duoSr'), btn = $('duoNext'), bd = $('duoBd'), tn = $('duoTn');
+    var cf = $('duoF'), ct = $('duoT'), i = -1, typing = null, wait = null, full = '', pos = 0, vis = false;
+    if (!box || !btn || !cf || !ct) return;
+    function stopSpeak() { cf.classList.remove('speak'); ct.classList.remove('speak'); box.classList.remove('caret'); }
+    function done() { clearInterval(typing); typing = null; txt.textContent = full; stopSpeak(); sr.textContent = full; schedule(); }
+    function schedule() { clearTimeout(wait); if (!reduce && vis) wait = setTimeout(function () { show(i + 1); }, 2600); }
     function show(n) {
+      clearInterval(typing); clearTimeout(wait);
       i = (n + L.length) % L.length; var l = L[i], f = l[0] === 'f';
-      who.textContent = f ? 'Fesa' : 'Tido'; txt.textContent = l[1];
-      box.classList.toggle('t', !f); cf.classList.toggle('on', f); ct.classList.toggle('on', !f);
+      var prof = !!l[2];
+      if (ct.classList.contains('prof') !== prof) { ct.classList.toggle('prof', prof); tn.textContent = prof ? 'Prof. Tido' : 'Tido'; if (!reduce) { ct.classList.remove('pf'); void ct.offsetWidth; ct.classList.add('pf'); } }
+      bd.dataset.b = l[3]; bd.classList.toggle('on', !!l[3]);
+      who.textContent = f ? 'Fesa' : (prof ? 'Prof. Tido' : 'Tido'); box.classList.toggle('t', !f);
+      stopSpeak(); full = l[1]; pos = 0;
+      if (reduce) { txt.textContent = full; sr.textContent = full; return; }
+      (f ? cf : ct).classList.add('speak'); box.classList.add('caret'); txt.textContent = '';
+      typing = setInterval(function () { pos += 1; txt.textContent = full.slice(0, pos); if (pos >= full.length) done(); }, 24);
     }
-    function loop() { clearInterval(tm); if (!reduce) tm = setInterval(function () { show(i + 1); }, 5000); }
-    btn.addEventListener('click', function () { show(i + 1); loop(); });
+    btn.addEventListener('click', function () { if (typing) done(); else show(i + 1); });
     show(0);
-    if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(function (es) { if (es[0].isIntersecting) loop(); else clearInterval(tm); }).observe($('duo'));
+    if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(function (es) { vis = es[0].isIntersecting; if (!vis) { clearTimeout(wait); } else if (!typing) schedule(); }).observe($('duo'));
   }
 
   $('yr').textContent = new Date().getFullYear();
