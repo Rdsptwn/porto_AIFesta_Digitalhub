@@ -220,8 +220,24 @@
     setTimeout(function () { els.forEach(function (e) { e.classList.add('in'); }); }, 4000); /* jaga-jaga: konten tidak boleh tetap tersembunyi */
   }
 
+  function initDuo() {
+    var L = [['f','Hai Tido! Bangun, ada tamu yang lagi lihat karya kita.'],['t','Hoaam… oh hai. Aku tadi mimpi chart naik terus.'],['f','Mimpi tetap mimpi. Di situsmu angka pasar harus dicek ke sumber resmi, kan?'],['t','Betul. Aku cuma bantu belajar, bukan kasih saran beli atau jual.'],['f','Bagus. Aku bantu bikin tampilan dan webnya biar rapi dan cepat di HP.'],['t','Jadi kamu yang bangun, aku yang jaga edukasinya. Tim yang pas.'],['f','Yuk kenalan sama pengunjung. Klik tombol di bawah buat lanjut.']];
+    var box = $('duoB'), who = $('duoWho'), txt = $('duoTxt'), btn = $('duoNext'), i = 0, tm;
+    if (!box || !btn) return;
+    var cf = document.querySelector('.duo-f'), ct = document.querySelector('.duo-t');
+    function show(n) {
+      i = (n + L.length) % L.length; var l = L[i], f = l[0] === 'f';
+      who.textContent = f ? 'Fesa' : 'Tido'; txt.textContent = l[1];
+      box.classList.toggle('t', !f); cf.classList.toggle('on', f); ct.classList.toggle('on', !f);
+    }
+    function loop() { clearInterval(tm); if (!reduce) tm = setInterval(function () { show(i + 1); }, 5000); }
+    btn.addEventListener('click', function () { show(i + 1); loop(); });
+    show(0);
+    if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(function (es) { if (es[0].isIntersecting) loop(); else clearInterval(tm); }).observe($('duo'));
+  }
+
   $('yr').textContent = new Date().getFullYear();
-  bindFilters(); initStage(); initFesa(); initTilt(); initMagnet(); initReveal();
+  bindFilters(); initStage(); initFesa(); initTilt(); initMagnet(); initReveal(); initDuo();
   loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
     if (items.length) {

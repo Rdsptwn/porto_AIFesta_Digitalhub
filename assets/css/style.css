@@ -216,3 +216,21 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
   .mq-track{flex-wrap:wrap;width:auto;justify-content:center}
   .pc{transform:none!important}
 }
+
+/* kolaborasi maskot */
+.duo{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:20px;align-items:end;background:var(--sl);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+.duo-c{margin:0;text-align:center}
+.duo-c img{width:100%;max-width:180px;height:auto;transition:transform .3s}
+.duo-c figcaption{font-family:var(--head);font-size:15px;margin-top:6px}
+.duo-c figcaption span{display:block;font-family:var(--body);font-size:13px;color:var(--gr);font-weight:500;margin-top:2px}
+.duo-c.on img{transform:translateY(-8px) scale(1.04)}
+.duo-t img{transform-origin:50% 100%}
+.duo-b{background:var(--ob);border:1px solid var(--cy);border-radius:16px;padding:16px 18px;min-height:104px}
+.duo-b b{font-family:var(--mono);font-size:13px;color:var(--cy);font-weight:500}
+.duo-b p{margin:6px 0 0}
+.duo-b.t{border-color:#a99bff}.duo-b.t b{color:#c4b5fd}
+.duo-ctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.duo-ctl .btn{min-height:44px}
+@media(max-width:760px){.duo{grid-template-columns:1fr 1fr;grid-template-areas:"f t" "k k"}.duo-f{grid-area:f}.duo-t{grid-area:t}.duo-talk{grid-area:k;order:3}.duo-c img{max-width:130px}}
+@media(prefers-reduced-motion:reduce){.duo-c img{transition:none}.duo-c.on img{transform:none}}
+.duo-f img{border-radius:22px}

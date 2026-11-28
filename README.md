@@ -19,6 +19,7 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 - Tombol di bawah monitor mengganti isi layar sesuai karya di `data/projects.json` (nama pendek dari kolom `short`).
 - Klik Fesa untuk sapaan dan konfeti. Klik lima kali memicu mode pesta. Matanya mengikuti kursor di perangkat dengan mouse.
 - Kartu karya miring mengikuti kursor, tombol sedikit tertarik ke kursor, dan bagian bawah muncul saat digulir.
+- Bagian "Fesa & Tido": obrolan dua maskot (Fesa milik AIFesta, Tido milik Ewoks Academy, `assets/brand/tido.svg` diambil dari `mascot.js` Ewoks). Berganti tiap 5 detik atau lewat tombol; tidak otomatis bila "kurangi gerakan".
 - Pengguna dengan pengaturan "kurangi gerakan" mendapat versi tanpa animasi, konfeti, dan putaran otomatis.
 
 ## Menambah karya
@@ -44,6 +45,7 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 
 ## Belum diverifikasi
 
+- Isi obrolan Fesa dan Tido hanya skrip tulisan, bukan AI sungguhan. Gambar `assets/img/ewoks.webp` adalah tangkapan layar tanggal 28 Nov 2026, perbarui bila tampilan Ewoks berubah.
 - Tampilan hanya dites di Chromium (desktop 1280 px dan HP 375 px) tanpa jaringan, jadi huruf Google Fonts tidak ikut termuat saat tes. Cek di browser dan HP asli.
 - Geser di layar sentuh asli dan kinerja animasi di HP murah belum dicoba; dites hanya dengan mouse di Chromium.
 - Tampilan di Safari dan Firefox belum dicoba. CSS 3D dan properti `scale` modern didukung, tetapi belum diuji.
