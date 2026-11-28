@@ -20,7 +20,7 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 - Klik Fesa untuk sapaan dan konfeti. Klik lima kali memicu mode pesta. Matanya mengikuti kursor di perangkat dengan mouse.
 - Kartu karya miring mengikuti kursor, tombol sedikit tertarik ke kursor, dan bagian bawah muncul saat digulir.
 - Di hero, Tido ikut mampir di sisi kanan: klik Fesa dua kali, Tido membalas; klik Tido, Fesa menimpali.
-- Bagian "Fesa & Tido": obrolan dua maskot (Fesa milik AIFesta, Tido milik Ewoks Academy, `assets/brand/tido.svg` diambil dari `mascot.js` Ewoks). Teks diketik, maskot yang bicara bergerak dan mulutnya membuka, Tido berganti baju profesor (toga, kacamata, penunjuk) saat menjelaskan IHSG dan sumber data, dengan papan mini. Lanjut otomatis atau lewat tombol; bila "kurangi gerakan", teks langsung tampil tanpa animasi.
+- Bagian "Fesa & Tido": obrolan dua maskot (Fesa milik AIFesta Digital Hub, Tido milik Ewoks Academy, `assets/brand/tido.svg` diambil dari `mascot.js` Ewoks). Teks diketik, maskot yang bicara bergerak dan mulutnya membuka, Tido berganti baju profesor (toga, kacamata, penunjuk) saat menjelaskan IHSG dan sumber data, dengan papan mini. Lanjut otomatis atau lewat tombol; bila "kurangi gerakan", teks langsung tampil tanpa animasi.
 - Pengguna dengan pengaturan "kurangi gerakan" mendapat versi tanpa animasi, konfeti, dan putaran otomatis.
 
 ## Menambah karya

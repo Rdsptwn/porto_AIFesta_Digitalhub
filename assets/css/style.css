@@ -287,3 +287,4 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 .duo-b.caret p::after{content:"";display:inline-block;width:2px;height:1em;background:currentColor;margin-left:2px;vertical-align:-2px;animation:blink2 .8s steps(1) infinite}
 @keyframes blink2{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.d-blink,.tido-eyes,.speak>svg,.duo-f .fesa-svg,.duo-t .tido-body,.duo-t.speak .tido-armR,.duo-t.pf .poof,.duo-board .ln,.duo-board text,.duo-b.caret p::after{animation:none!important}.duo-board{transition:none}}
+.wm{line-height:1.05}.wm small{display:block;font-family:var(--mono);font-weight:500;font-size:9.5px;letter-spacing:.22em;color:var(--gr);margin-top:2px}
