@@ -345,3 +345,13 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 .duo-board[data-b="kuis"] text:nth-child(2){animation-delay:.5s}.duo-board[data-b="kuis"] text:nth-child(3){animation-delay:1s}
 @media(prefers-reduced-motion:reduce){.duo-k .festi-svg,.duo-k .wave,.speak .fe-o,.duo-board[data-b="kuis"] text{animation:none!important}}
 .duo-board{display:flex;justify-content:flex-start}
+
+/* Festi di hero */
+.festi-wrap{position:absolute;left:50%;margin-left:-46px;bottom:44px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none}
+.festi{pointer-events:auto;background:none;border:0;padding:0;cursor:pointer;line-height:0;min-width:44px;min-height:44px;animation:fbob 4.6s ease-in-out infinite 1.2s;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5));transition:transform .2s}
+.festi:hover{animation-play-state:paused;transform:scale(1.06) rotate(-3deg)}
+.festi:active{transform:scale(.96)}
+.festi.hop{animation:thop .5s ease-out}
+.bubble-k{border-radius:12px;background:#ffe6c7}
+@media(max-width:900px){.festi-wrap{margin-left:-34px;bottom:130px}.festi img{width:68px;height:auto}}
+@media(prefers-reduced-motion:reduce){.festi,.festi.hop{animation:none}}

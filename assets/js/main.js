@@ -161,6 +161,22 @@
       anim.onfinish = (function (e) { return function () { e.remove(); }; })(el);
     }
   }
+  var festiSay = function () {};
+  var KMSG = ['Halo! Aku Festi, penjaga AIFesta LearnHub.', 'Latihan soal dari TK sampai tes kerja, gratis dan tanpa akun.', 'Mau coba simulasi CPNS atau bikin CV ATS? Ada di LearnHub.', 'Aku jago soal pola bilangan lho!'];
+  function initFesti() {
+    var b = $('festi'), bub = $('bubbleK'), t;
+    if (!b || !bub) return;
+    festiSay = function (txt) {
+      bub.textContent = txt; bub.classList.add('on'); b.classList.remove('hop'); void b.offsetWidth; if (!reduce) b.classList.add('hop');
+      clearTimeout(t); t = setTimeout(function () { bub.classList.remove('on'); }, 3800);
+    };
+    b.addEventListener('click', function () {
+      festiSay(KMSG[Math.floor(Math.random() * KMSG.length)]);
+      setTimeout(function () { fesaSay && fesaSay('Festi, kenalan sama tamunya dong!'); }, 900);
+      setTimeout(function () { tidoSay('Hoaam… hai Festi.'); }, 2000);
+    });
+    setTimeout(function () { festiSay('Halo! Aku Festi si Kancil.'); }, 6600);
+  }
   var tidoSay = function () {};
   function initTido() {
     var b = $('tido'), bub = $('bubbleT'), t;
@@ -285,7 +301,7 @@
   }
 
   $('yr').textContent = new Date().getFullYear();
-  bindFilters(); initStage(); initFesa(); initTido(); initTilt(); initMagnet(); initReveal(); initDuo();
+  bindFilters(); initStage(); initFesa(); initTido(); initFesti(); initTilt(); initMagnet(); initReveal(); initDuo();
   loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
     if (items.length) {
