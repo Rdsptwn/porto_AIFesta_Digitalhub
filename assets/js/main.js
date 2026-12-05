@@ -243,34 +243,40 @@
   }
 
   function initDuo() {
-    /* [pembicara, teks, Tido berbaju profesor?, papan] */
+    /* [pembicara f=Fesa k=Festi t=Tido, teks, Tido berbaju profesor?, papan] */
     var L = [
-      ['f', 'Hai Tido! Bangun dong, ada tamu yang lagi lihat karya kita.', 0, ''],
-      ['t', 'Hoaam… oh hai. Ada apa, Fesa?', 0, ''],
-      ['f', 'Tolong jelasin ke tamu, IHSG itu apa sih?', 0, ''],
+      ['f', 'Halo semuanya! Ada tamu yang lagi lihat karya kita. Festi, Tido, kenalan yuk.', 0, ''],
+      ['k', 'Halo! Aku Festi si Kancil, penjaga AIFesta LearnHub. Di situsku orang latihan soal dari TK sampai tes kerja, gratis dan tanpa akun.', 0, ''],
+      ['t', 'Hoaam… aku Tido, jaga Ewoks Academy. Aku tadi mimpi chart naik terus.', 0, ''],
+      ['f', 'Festi, coba kasih contoh soal latihan ke tamu.', 0, ''],
+      ['k', 'Siap! 81, 27, 9, 3, berikutnya berapa? Polanya dibagi 3 tiap langkah, jadi jawabannya 1.', 0, 'kuis'],
+      ['f', 'Pas! Tido, sekarang giliranmu. IHSG itu apa sih?', 0, ''],
       ['t', 'Baik, perhatikan! IHSG itu indeks gabungan seluruh saham di Bursa Efek Indonesia. Naik turunnya menggambarkan arah pasar secara umum.', 1, 'ihsg'],
       ['t', 'Ingat, indeks bukan satu saham. IHSG naik tidak berarti semua saham ikut naik.', 1, 'ihsg'],
-      ['f', 'Terus angka BI Rate atau kurs, boleh asal ambil dari mana saja?', 1, ''],
+      ['k', 'Kalau angka BI Rate atau kurs, boleh asal ambil dari mana saja?', 1, ''],
       ['t', 'Jangan. Cek ke sumber resmi seperti BI atau BEI, dan catat tanggal datanya.', 1, 'cek'],
-      ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten.', 0, ''],
-      ['t', 'Dan aku bantu edukasinya, bukan saran beli atau jual. Hoaam… tim yang pas.', 0, '']
+      ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten. Dua situs kalian lahir di sini.', 0, ''],
+      ['t', 'Dan aku bantu edukasinya, bukan saran beli atau jual. Hoaam… tim yang pas.', 0, ''],
+      ['k', 'Yuk, mampir ke LearnHub atau Ewoks lewat tombol di bawah!', 0, '']
     ];
+    var NAME = { f: 'Fesa', k: 'Festi', t: 'Tido' };
     var box = $('duoB'), who = $('duoWho'), txt = $('duoTxt'), sr = $('duoSr'), btn = $('duoNext'), bd = $('duoBd'), tn = $('duoTn');
-    var cf = $('duoF'), ct = $('duoT'), i = -1, typing = null, wait = null, full = '', pos = 0, vis = false;
-    if (!box || !btn || !cf || !ct) return;
-    function stopSpeak() { cf.classList.remove('speak'); ct.classList.remove('speak'); box.classList.remove('caret'); }
+    var fig = { f: $('duoF'), k: $('duoK'), t: $('duoT') }, ct = fig.t, i = -1, typing = null, wait = null, full = '', pos = 0, vis = false;
+    if (!box || !btn || !fig.f || !fig.k || !ct) return;
+    function stopSpeak() { for (var k in fig) fig[k].classList.remove('speak'); box.classList.remove('caret'); }
     function done() { clearInterval(typing); typing = null; txt.textContent = full; stopSpeak(); sr.textContent = full; schedule(); }
     function schedule() { clearTimeout(wait); if (!reduce && vis) wait = setTimeout(function () { show(i + 1); }, 2600); }
     function show(n) {
       clearInterval(typing); clearTimeout(wait);
-      i = (n + L.length) % L.length; var l = L[i], f = l[0] === 'f';
+      i = (n + L.length) % L.length; var l = L[i], s = l[0];
       var prof = !!l[2];
       if (ct.classList.contains('prof') !== prof) { ct.classList.toggle('prof', prof); tn.textContent = prof ? 'Prof. Tido' : 'Tido'; if (!reduce) { ct.classList.remove('pf'); void ct.offsetWidth; ct.classList.add('pf'); } }
       bd.dataset.b = l[3]; bd.classList.toggle('on', !!l[3]);
-      who.textContent = f ? 'Fesa' : (prof ? 'Prof. Tido' : 'Tido'); box.classList.toggle('t', !f);
+      who.textContent = s === 't' && prof ? 'Prof. Tido' : NAME[s];
+      box.classList.toggle('t', s === 't'); box.classList.toggle('k', s === 'k');
       stopSpeak(); full = l[1]; pos = 0;
       if (reduce) { txt.textContent = full; sr.textContent = full; return; }
-      (f ? cf : ct).classList.add('speak'); box.classList.add('caret'); txt.textContent = '';
+      fig[s].classList.add('speak'); box.classList.add('caret'); txt.textContent = '';
       typing = setInterval(function () { pos += 1; txt.textContent = full.slice(0, pos); if (pos >= full.length) done(); }, 24);
     }
     btn.addEventListener('click', function () { if (typing) done(); else show(i + 1); });

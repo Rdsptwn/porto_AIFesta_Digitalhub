@@ -33,19 +33,21 @@
       "short": "RW SUPER"
     },
     {
-      "id": "latihan-kerja",
-      "title": "Web latihan tes kerja",
-      "desc": "Latihan soal untuk TK sampai SMK, CPNS, BUMN, dan TOEFL, dengan pembuat CV otomatis. Rencananya berlangganan bulanan.",
+      "id": "learnhub",
+      "title": "AIFesta LearnHub",
+      "desc": "Latihan soal dari TK sampai tes kerja (CPNS, BUMN, psikotes, TOEFL), gratis dan tanpa akun. Ada simulasi SKD, pembuat CV ATS, dan maskot Festi si Kancil.",
       "cat": "web",
-      "status": "plan",
+      "status": "live",
       "tags": [
         "Pendidikan",
-        "Langganan"
+        "Latihan soal",
+        "CPNS",
+        "TOEFL"
       ],
-      "url": "",
+      "url": "https://rdsptwn.github.io/AIFesta-LearnHub/#/",
       "repo": "",
-      "img": "",
-      "short": "Tes kerja"
+      "img": "assets/img/learnhub.webp",
+      "short": "LearnHub"
     },
     {
       "id": "cv-diky",

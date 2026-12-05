@@ -76,7 +76,7 @@
     "paket",
     "langganan"
    ],
-   "a": "Harga belum dicantumkan di situs ini, jadi aku tidak mau menebak angka. Biaya tergantung kebutuhan, jadi paling pas dibicarakan langsung lewat kontak. Ceritakan dulu kebutuhan dan contoh yang kamu suka.",
+   "a": "Harga jasa belum dicantumkan di situs ini, jadi aku tidak mau menebak angka. Biaya tergantung kebutuhan, jadi paling pas dibicarakan langsung lewat kontak. Kalau soal AIFesta LearnHub: situsnya gratis dan tanpa akun.",
    "links": [
     {
      "t": "Kontak",
@@ -92,9 +92,12 @@
     "kucing",
     "robot",
     "karakter",
-    "mascot"
+    "mascot",
+    "festi",
+    "kancil",
+    "rusa"
    ],
-   "a": "Maskot AIFesta Digital Hub adalah aku, Fesa, kucing robot berheadphone. Tido adalah maskot Ewoks Academy, bocah ngantuk berpiyama dengan topi tidur. Di bagian Fesa & Tido kami mengobrol, dan Tido bisa berganti baju profesor saat menjelaskan.",
+   "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot Ewoks Academy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
    "links": [
     {
      "t": "Fesa & Tido",
@@ -206,6 +209,35 @@
     {
      "t": "Buka Ewoks",
      "u": "https://rdsptwn.github.io/EAProInvesting/"
+    }
+   ]
+  },
+  {
+   "id": "learnhub-fitur",
+   "k": [
+    "learnhub",
+    "latihan soal",
+    "soal",
+    "cpns",
+    "skd",
+    "bumn",
+    "toefl",
+    "psikotes",
+    "kraepelin",
+    "cv ats",
+    "belajar",
+    "ujian",
+    "tk",
+    "sd",
+    "smp",
+    "sma",
+    "smk"
+   ],
+   "a": "AIFesta LearnHub adalah situs latihan soal gratis tanpa akun, dari TK sampai tes kerja. Isinya latihan per kelas, simulasi CPNS (SKD TWK, TIU, TKP), tes BUMN, psikotes, TOEFL, pembuat CV ATS, simulator Kraepelin, dan taman bermain untuk anak TK dan SD. Maskotnya Festi si Kancil.",
+   "links": [
+    {
+     "t": "Buka LearnHub",
+     "u": "https://rdsptwn.github.io/AIFesta-LearnHub/#/"
     }
    ]
   },
