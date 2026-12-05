@@ -191,7 +191,7 @@
     });
     setTimeout(function () { tidoSay('Hoaam… hai Fesa.'); }, 2600);
   }
-  var TMSG = ['Hoaam… aku jaga Ewoks Academy.', 'Belajar investasi pelan-pelan aja ya.', 'Ini edukasi, bukan saran beli atau jual.', 'Fesa yang bangun situs, aku yang jaga kelas.'];
+  var TMSG = ['Hoaam… aku jaga EwoksAcademy.', 'Belajar investasi pelan-pelan aja ya.', 'Ini edukasi, bukan saran beli atau jual.', 'Fesa yang bangun situs, aku yang jaga kelas.'];
   var fesaSay;
   function initFesa() {
     var btn = $('fesa'), bub = $('bubble'), eyes = $('eyes'), n = 0, t1, t2;
@@ -263,7 +263,7 @@
     var L = [
       ['f', 'Halo semuanya! Ada tamu yang lagi lihat karya kita. Festi, Tido, kenalan yuk.', 0, ''],
       ['k', 'Halo! Aku Festi si Kancil, penjaga AIFesta LearnHub. Di situsku orang latihan soal dari TK sampai tes kerja, gratis dan tanpa akun.', 0, ''],
-      ['t', 'Hoaam… aku Tido, jaga Ewoks Academy. Aku tadi mimpi chart naik terus.', 0, ''],
+      ['t', 'Hoaam… aku Tido, jaga EwoksAcademy. Aku tadi mimpi chart naik terus.', 0, ''],
       ['f', 'Festi, coba kasih contoh soal latihan ke tamu.', 0, ''],
       ['k', 'Siap! 81, 27, 9, 3, berikutnya berapa? Polanya dibagi 3 tiap langkah, jadi jawabannya 1.', 0, 'kuis'],
       ['f', 'Pas! Tido, sekarang giliranmu. IHSG itu apa sih?', 0, ''],
@@ -273,7 +273,7 @@
       ['t', 'Jangan. Cek ke sumber resmi seperti BI atau BEI, dan catat tanggal datanya.', 1, 'cek'],
       ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten. Dua situs kalian lahir di sini.', 0, ''],
       ['t', 'Dan aku bantu edukasinya, bukan saran beli atau jual. Hoaam… tim yang pas.', 0, ''],
-      ['k', 'Yuk, mampir ke LearnHub atau Ewoks lewat tombol di bawah!', 0, '']
+      ['k', 'Yuk, mampir ke LearnHub atau EwoksAcademy lewat tombol di bawah!', 0, '']
     ];
     var NAME = { f: 'Fesa', k: 'Festi', t: 'Tido' };
     var box = $('duoB'), who = $('duoWho'), txt = $('duoTxt'), sr = $('duoSr'), btn = $('duoNext'), bd = $('duoBd'), tn = $('duoTn');

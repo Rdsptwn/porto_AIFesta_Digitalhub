@@ -3,7 +3,7 @@
   "items": [
     {
       "id": "ewoks",
-      "title": "Ewoks Academy",
+      "title": "EwoksAcademy",
       "desc": "Situs edukasi investasi saham Indonesia: peta konglomerat, rekomendasi bot dari candle, watchlist, dan data pasar yang diperbarui otomatis.",
       "cat": "web",
       "status": "live",
@@ -16,7 +16,7 @@
       "url": "https://rdsptwn.github.io/EAProInvesting/",
       "repo": "",
       "img": "assets/img/ewoks.webp",
-      "short": "Ewoks"
+      "short": "EwoksAcademy"
     },
     {
       "id": "rw-super",

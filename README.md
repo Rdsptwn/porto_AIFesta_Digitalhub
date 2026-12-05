@@ -23,7 +23,7 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 - Klik Fesa untuk sapaan dan konfeti. Klik lima kali memicu mode pesta. Matanya mengikuti kursor di perangkat dengan mouse.
 - Kartu karya miring mengikuti kursor, tombol sedikit tertarik ke kursor, dan bagian bawah muncul saat digulir.
 - Di hero, Tido ikut mampir di sisi kanan: klik Fesa dua kali, Tido membalas; klik Tido, Fesa menimpali.
-- Bagian "Fesa, Festi & Tido": obrolan tiga maskot (Fesa milik AIFesta Digital Hub, Festi si Kancil milik AIFesta LearnHub, Tido milik Ewoks Academy). `assets/brand/tido.svg` diambil dari `mascot.js` Ewoks dan `assets/brand/festi.svg` dari `js/mascot.js` LearnHub. Teks diketik, maskot yang bicara bergerak dan mulutnya membuka, Tido berganti baju profesor (toga, kacamata, penunjuk) saat menjelaskan IHSG dan sumber data, dengan papan mini. Lanjut otomatis atau lewat tombol; bila "kurangi gerakan", teks langsung tampil tanpa animasi.
+- Bagian "Fesa, Festi & Tido": obrolan tiga maskot (Fesa milik AIFesta Digital Hub, Festi si Kancil milik AIFesta LearnHub, Tido milik EwoksAcademy). `assets/brand/tido.svg` diambil dari `mascot.js` EwoksAcademy dan `assets/brand/festi.svg` dari `js/mascot.js` LearnHub. Teks diketik, maskot yang bicara bergerak dan mulutnya membuka, Tido berganti baju profesor (toga, kacamata, penunjuk) saat menjelaskan IHSG dan sumber data, dengan papan mini. Lanjut otomatis atau lewat tombol; bila "kurangi gerakan", teks langsung tampil tanpa animasi.
 - Pengguna dengan pengaturan "kurangi gerakan" mendapat versi tanpa animasi, konfeti, dan putaran otomatis.
 
 ## Tanya Fesa (chatbot)
@@ -55,7 +55,7 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 
 ## Belum diverifikasi
 
-- Isi obrolan Fesa dan Tido hanya skrip tulisan, bukan AI sungguhan. Gambar `assets/img/ewoks.webp` (28 Nov 2026) dan `assets/img/learnhub.webp` (6 Des 2026) adalah tangkapan layar, perbarui bila tampilan Ewoks berubah.
+- Isi obrolan Fesa dan Tido hanya skrip tulisan, bukan AI sungguhan. Gambar `assets/img/ewoks.webp` (28 Nov 2026) dan `assets/img/learnhub.webp` (6 Des 2026) adalah tangkapan layar, perbarui bila tampilan EwoksAcademy berubah.
 - Worker Fesa belum di-deploy dan belum dites; mode kata kunci sudah dites di Chromium. Fesa belum "tahu" hal di luar berkas data.
 - Tampilan hanya dites di Chromium (desktop 1280 px dan HP 375 px) tanpa jaringan, jadi huruf Google Fonts tidak ikut termuat saat tes. Cek di browser dan HP asli.
 - Geser di layar sentuh asli dan kinerja animasi di HP murah belum dicoba; dites hanya dengan mouse di Chromium.

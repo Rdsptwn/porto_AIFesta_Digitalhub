@@ -97,7 +97,7 @@
     "kancil",
     "rusa"
    ],
-   "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot Ewoks Academy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
+   "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot EwoksAcademy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
    "links": [
     {
      "t": "Fesa & Tido",
@@ -185,10 +185,10 @@
     "ipo",
     "fundamental"
    ],
-   "a": "Ewoks Academy adalah situs edukasi investasi saham Indonesia. Isinya antara lain peta konglomerat, rekomendasi bot yang dihitung dari candle, watchlist, kalkulator posisi dan pensiun, jurnal trading, data IPO dan fundamental, serta data pasar yang diperbarui otomatis. Sifatnya edukasi, bukan rekomendasi investasi.",
+   "a": "EwoksAcademy adalah situs edukasi investasi saham Indonesia. Isinya antara lain peta konglomerat, rekomendasi bot yang dihitung dari candle, watchlist, kalkulator posisi dan pensiun, jurnal trading, data IPO dan fundamental, serta data pasar yang diperbarui otomatis. Sifatnya edukasi, bukan rekomendasi investasi.",
    "links": [
     {
-     "t": "Buka Ewoks",
+     "t": "Buka EwoksAcademy",
      "u": "https://rdsptwn.github.io/EAProInvesting/"
     }
    ]
@@ -204,10 +204,10 @@
     "saran investasi",
     "rekomendasi saham"
    ],
-   "a": "Aku tidak bisa kasih saran beli atau jual saham. Ewoks Academy sendiri bersifat edukasi, bukan rekomendasi investasi. Kalau mau belajar caranya membaca data pasar, silakan coba Ewoks.",
+   "a": "Aku tidak bisa kasih saran beli atau jual saham. EwoksAcademy sendiri bersifat edukasi, bukan rekomendasi investasi. Kalau mau belajar caranya membaca data pasar, silakan coba EwoksAcademy.",
    "links": [
     {
-     "t": "Buka Ewoks",
+     "t": "Buka EwoksAcademy",
      "u": "https://rdsptwn.github.io/EAProInvesting/"
     }
    ]

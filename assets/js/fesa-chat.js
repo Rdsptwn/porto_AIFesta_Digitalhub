@@ -42,7 +42,7 @@
   function offline(q) {
     var d = DATA, n = norm(q), words = n.split(' ').filter(function (w) { return w.length > 1 && STOP.indexOf(w) < 0; });
     if (!n) return { a: 'Tulis dulu pertanyaannya ya.', links: [] };
-    if (/^(hai|halo|hi|hello|hay|selamat pagi|selamat siang|selamat malam)\b/.test(n) && words.length < 3) return { a: 'Halo! Aku Fesa. Tanya apa saja soal AIFesta Digital Hub: layanan, karya, Ewoks, maskot, atau cara memesan.', links: [] };
+    if (/^(hai|halo|hi|hello|hay|selamat pagi|selamat siang|selamat malam)\b/.test(n) && words.length < 3) return { a: 'Halo! Aku Fesa. Tanya apa saja soal AIFesta Digital Hub: layanan, karya, EwoksAcademy, maskot, atau cara memesan.', links: [] };
     if (/\b(makasih|terima kasih|thanks|thx)\b/.test(n)) return { a: 'Sama-sama! Kalau ada lagi yang mau ditanyakan, aku di sini.', links: [] };
     var best = null, bs = 0;
     d.items.forEach(function (p) {
