@@ -258,66 +258,122 @@
     setTimeout(function () { els.forEach(function (e) { e.classList.add('in'); }); }, 4000); /* jaga-jaga: konten tidak boleh tetap tersembunyi */
   }
 
-  /* taman bermain: maskot bisa diseret (mouse, sentuh, atau tombol panah) */
+  /* taman bermain: maskot diseret ke perosotan, jungkat-jungkit, atau ayunan; bola bisa ditendang */
   function initPlay() {
     var area = $('play'); if (!area) return;
-    var map = { fesa: ['fesa', function (t) { fesaSay && fesaSay(t); }], festi: ['festi', function (t) { festiSay(t); }], tido: ['tido', function (t) { tidoSay(t); }] };
+    var slide = area.querySelector('.eq-slide'), see = area.querySelector('.eq-see'), swing = area.querySelector('.eq-swing'), ground = area.querySelector('.park-ground'), ball = $('ball');
+    var IDS = ['fesa', 'festi', 'tido'];
+    var SAY = { fesa: function (t) { fesaSay && fesaSay(t); }, festi: function (t) { festiSay(t); }, tido: function (t) { tidoSay(t); } };
     var PAIR = {
       'fesa-festi': [['fesa', 'Festi, ajarin aku pola bilangan dong!'], ['festi', 'Boleh! Siapkan pensilmu.']],
       'fesa-tido': [['fesa', 'Tido, bangun, ada tamu!'], ['tido', 'Hoaam… lima menit lagi.']],
       'festi-tido': [['festi', 'Tido, mau latihan soal bareng?'], ['tido', 'Nanti ya, aku lagi mimpi chart.']]
     };
-    var last = 0;
-    /* hanya satu gelembung ucapan yang tampil di taman bermain */
-    if (window.MutationObserver) new MutationObserver(function (ms) {
-      ms.forEach(function (r) { var el = r.target; if (el.classList.contains('on')) area.querySelectorAll('.bubble.on').forEach(function (o) { if (o !== el) o.classList.remove('on'); }); });
-    }).observe(area, { attributes: true, attributeFilter: ['class'], subtree: true });
-    function clamp(w, x, y) {
+    var ON = { fesa: ['Wiii, tinggi banget!', 'Seru! Lagi, lagi!'], festi: ['Pegangan yang kuat ya!', 'Hup! Naik ayunan.'], tido: ['Hoaam… empuk juga.', 'Ayunannya bikin ngantuk…'] };
+    var st = {}, last = 0, tilt = 0, occ = { left: null, right: null }, swingOcc = null, seat = null;
+    function rel(el) { var a = area.getBoundingClientRect(), r = el.getBoundingClientRect(); return { l: r.left - a.left, t: r.top - a.top, w: r.width, h: r.height }; }
+    function W(id) { return $(id).parentNode; }
+    function put(w, x, y, snap) {
       var A = area.getBoundingClientRect(), r = w.getBoundingClientRect();
-      return [Math.max(0, Math.min(A.width - r.width, x)), Math.max(0, Math.min(A.height - r.height, y))];
+      x = Math.max(0, Math.min(A.width - r.width, x)); y = Math.max(0, Math.min(A.height - r.height, y));
+      if (snap && !reduce) { w.classList.add('snap'); setTimeout(function () { w.classList.remove('snap'); }, 700); }
+      w.style.left = x + 'px'; w.style.top = y + 'px';
     }
-    function place(w, x, y) { var c = clamp(w, x, y); w.style.left = c[0] + 'px'; w.style.top = c[1] + 'px'; }
-    function near(w) {
+    function gy(w) { return rel(ground).t - w.getBoundingClientRect().height + 12; }
+    function release(id) {
+      var w = W(id);
+      if (occ.left === id) occ.left = null; if (occ.right === id) occ.right = null;
+      if (swingOcc === id) { swingOcc = null; w.classList.remove('swinging'); w.style.transformOrigin = ''; swing.classList.remove('on'); }
+      if (!occ.left && !occ.right) setTilt(0); else if (!occ.left || !occ.right) setTilt(occ.left ? -12 : 12);
+      delete st[id];
+    }
+    function setTilt(d) { tilt = d; see.style.setProperty('--tilt', d + 'deg'); }
+    function seatSee() {
+      var s = rel(see), a = tilt * Math.PI / 180, L = 0.4 * s.w, cx = s.l + s.w / 2, cy = s.t + s.h * 0.55;
+      ['left', 'right'].forEach(function (side) {
+        var id = occ[side]; if (!id) return; var sg = side === 'left' ? -1 : 1, w = W(id), r = w.getBoundingClientRect();
+        put(w, cx + sg * L * Math.cos(a) - r.width / 2, cy + sg * L * Math.sin(a) - r.height - 4, true);
+      });
+    }
+    function onSwing(id) {
+      var s = rel(swing), w = W(id), r = w.getBoundingClientRect(), top = s.t + s.h * 0.64 - r.height;
+      if (swingOcc && swingOcc !== id) release(swingOcc);
+      swingOcc = id; st[id] = 'swing';
+      put(w, s.l + s.w / 2 - r.width / 2, top, true);
+      if (!reduce) { w.style.transformOrigin = (r.width / 2) + 'px ' + (s.t + s.h * 0.1 - top) + 'px'; w.classList.add('swinging'); swing.classList.add('on'); }
+    }
+    function onSee(id, cx) {
+      var s = rel(see), side = cx < s.l + s.w / 2 ? 'left' : 'right';
+      if (occ[side] && occ[side] !== id) release(occ[side]);
+      occ[side] = id; st[id] = 'see'; setTilt(side === 'left' ? -12 : 12); seatSee();
+    }
+    function onSlide(id) {
+      var s = rel(slide), w = W(id), r = w.getBoundingClientRect(); st[id] = 'slide';
+      put(w, s.l + s.w * 0.18 - r.width / 2, s.t + s.h * 0.34 - r.height, true);
+      setTimeout(function () { if (st[id] === 'slide') { put(w, s.l + s.w * 0.86 - r.width / 2, gy(w), true); st[id] = 'ground'; } }, reduce ? 0 : 650);
+    }
+    function settle(id) {
+      var w = W(id), r = rel(w), cx = r.l + r.w / 2, cy = r.t + r.h / 2, sl = rel(slide), se = rel(see), sw = rel(swing), hit = null;
+      function inside(q, fx0, fy0, fx1, fy1) { return cx > q.l + q.w * fx0 && cx < q.l + q.w * fx1 && cy > q.t + q.h * fy0 && cy < q.t + q.h * fy1 + r.h * 0.3; }
+      if (inside(sw, 0, -0.4, 1, 1)) hit = 'swing'; else if (inside(se, 0, -0.5, 1, 1)) hit = 'see'; else if (inside(sl, 0, -0.5, 0.45, 0.7)) hit = 'slide';
+      if (hit === 'swing') onSwing(id); else if (hit === 'see') onSee(id, cx); else if (hit === 'slide') onSlide(id);
+      else { st[id] = 'ground'; put(w, r.l, Math.min(r.t, gy(w)) < r.t ? gy(w) : r.t, true); if (r.t < gy(w) - 4) put(w, r.l, gy(w), true); }
+      if (hit && ON[id]) SAY[id](ON[id][Math.floor(Math.random() * 2)]);
+    }
+    function near(id) {
       if (Date.now() - last < 5000) return;
-      var rw = w.getBoundingClientRect(), cx = rw.left + rw.width / 2, cy = rw.top + rw.height / 2;
-      ['fesa', 'festi', 'tido'].forEach(function (k) {
-        var o = $(k).parentNode; if (o === w) return;
-        var ro = o.getBoundingClientRect();
-        if (Math.hypot(cx - (ro.left + ro.width / 2), cy - (ro.top + ro.height / 2)) < 120) {
-          var me = w.firstElementChild.nextElementSibling.id, key = [me, k].sort().join('-'), ln = PAIR[key];
-          if (!ln) return; last = Date.now();
-          map[ln[0][0]][1](ln[0][1]); setTimeout(function () { map[ln[1][0]][1](ln[1][1]); }, 1300);
+      var w = W(id), a = w.getBoundingClientRect(), cx = a.left + a.width / 2, cy = a.top + a.height / 2;
+      IDS.forEach(function (k) {
+        if (k === id) return; var o = W(k).getBoundingClientRect();
+        if (Math.hypot(cx - (o.left + o.width / 2), cy - (o.top + o.height / 2)) < 120) {
+          var ln = PAIR[[id, k].sort().join('-')]; if (!ln) return; last = Date.now();
+          SAY[ln[0][0]](ln[0][1]); setTimeout(function () { SAY[ln[1][0]](ln[1][1]); }, 1300);
         }
       });
     }
-    ['fesa', 'festi', 'tido'].forEach(function (id) {
-      var b = $(id), w = b && b.parentNode, sx, sy, ox, oy, moved, drag = false;
-      if (!b) return;
+    function init() {
+      var A = area.getBoundingClientRect();
+      [['fesa', 0.27], ['festi', 0.35], ['tido', 0.7]].forEach(function (p) {
+        var w = W(p[0]), r = w.getBoundingClientRect(); st[p[0]] = 'ground'; put(w, A.width * p[1] - r.width / 2, rel(ground).t - r.height + 12, false);
+      });
+    }
+    IDS.forEach(function (id) {
+      var b = $(id), w = b.parentNode, sx, sy, ox, oy, moved = false, drag = false;
       b.addEventListener('pointerdown', function (e) {
-        if (e.button > 0) return;
-        drag = true; moved = false; sx = e.clientX; sy = e.clientY;
-        var A = area.getBoundingClientRect(), r = w.getBoundingClientRect(); ox = r.left - A.left; oy = r.top - A.top;
-        b.setPointerCapture(e.pointerId);
+        if (e.button > 0) return; drag = true; moved = false; sx = e.clientX; sy = e.clientY;
+        var r = rel(w); ox = r.l; oy = r.t; b.setPointerCapture(e.pointerId);
       });
       b.addEventListener('pointermove', function (e) {
-        if (!drag) return;
-        var dx = e.clientX - sx, dy = e.clientY - sy;
+        if (!drag) return; var dx = e.clientX - sx, dy = e.clientY - sy;
         if (!moved && Math.hypot(dx, dy) < 6) return;
-        if (!moved) { moved = true; b.classList.add('drag'); w.classList.add('drag-wrap'); }
-        place(w, ox + dx, oy + dy);
+        if (!moved) { moved = true; release(id); w.classList.remove('swinging'); w.style.transformOrigin = ''; b.classList.add('drag'); w.classList.add('drag-wrap'); }
+        put(w, ox + dx, oy + dy, false);
       });
       function end() {
         if (!drag) return; drag = false;
-        if (moved) { b.classList.remove('drag'); w.classList.remove('drag-wrap'); if (!reduce) { b.classList.remove('hop'); void b.offsetWidth; b.classList.add('hop'); } near(w); }
+        if (moved) { b.classList.remove('drag'); w.classList.remove('drag-wrap'); settle(id); setTimeout(function () { near(id); }, 700); }
       }
       b.addEventListener('pointerup', end); b.addEventListener('pointercancel', end);
-      /* klik sesudah geser jangan memicu sapaan/konfeti */
       b.addEventListener('click', function (e) { if (moved) { e.stopImmediatePropagation(); moved = false; } }, true);
       b.addEventListener('keydown', function (e) {
-        var d = { ArrowLeft: [-16, 0], ArrowRight: [16, 0], ArrowUp: [0, -16], ArrowDown: [0, 16] }[e.key]; if (!d) return;
-        e.preventDefault(); var A = area.getBoundingClientRect(), r = w.getBoundingClientRect(); place(w, r.left - A.left + d[0], r.top - A.top + d[1]); near(w);
+        var d = { ArrowLeft: [-16, 0], ArrowRight: [16, 0], ArrowUp: [0, -40], ArrowDown: [0, 16] }[e.key]; if (!d) return;
+        e.preventDefault(); var r = rel(w); release(id); put(w, r.l + d[0], r.t + d[1], false); settle(id); near(id);
       });
     });
+    if (ball) ball.addEventListener('click', function () {
+      ball.classList.remove('kick'); void ball.offsetWidth; if (!reduce) ball.classList.add('kick');
+      var who = IDS[Math.floor(Math.random() * 3)]; SAY[who](['Gol!', 'Tendangan bagus!', 'Tangkap bolanya!'][Math.floor(Math.random() * 3)]);
+    });
+    /* hanya satu gelembung ucapan yang tampil */
+    if (window.MutationObserver) new MutationObserver(function (ms) {
+      ms.forEach(function (r) { var el = r.target; if (el.classList && el.classList.contains('on')) area.querySelectorAll('.bubble.on').forEach(function (o) { if (o !== el) o.classList.remove('on'); }); });
+    }).observe(area, { attributes: true, attributeFilter: ['class'], subtree: true });
+    var rt; window.addEventListener('resize', function () {
+      clearTimeout(rt); rt = setTimeout(function () {
+        IDS.forEach(function (id) { var s0 = st[id]; if (s0 === 'swing') onSwing(id); else if (s0 === 'see') seatSee(); else if (s0 !== 'slide') { var w = W(id), r = rel(w); put(w, r.l, gy(w), false); } });
+      }, 150);
+    });
+    init(); setTimeout(init, 600);
   }
 
   function initDuo() {

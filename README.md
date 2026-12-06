@@ -20,7 +20,7 @@ Situs company profile dan portofolio AIFesta Digital Hub (web, desain, karya kre
 
 - Monitor 3D bisa digeser untuk diputar (klik dua kali untuk mengembalikan). Pada layar sentuh, geser horizontal memutar dan geser vertikal tetap menggulir halaman.
 - Tombol di bawah monitor mengganti isi layar sesuai karya di `data/projects.json` (nama pendek dari kolom `short`).
-- Taman bermain di bawah tombol layar: Fesa, Festi, dan Tido bisa diseret (mouse, sentuh, atau tombol panah saat difokus). Kalau dua maskot didekatkan, mereka saling menyapa. Klik tanpa menggeser tetap memberi sapaan.
+- Taman bermain (lebar penuh, tepat di bawah hero): ada perosotan, jungkat-jungkit, ayunan, dan bola. Fesa, Festi, dan Tido bisa diseret (mouse, sentuh, atau tombol panah saat difokus). Dilepas di udara mereka jatuh ke tanah; dilepas di perosotan mereka meluncur, di jungkat-jungkit papannya miring, di ayunan mereka berayun. Dua maskot yang didekatkan saling menyapa, dan klik bola menendangnya.
 - Klik Fesa untuk sapaan dan konfeti. Klik lima kali memicu mode pesta. Matanya mengikuti kursor di perangkat dengan mouse.
 - Kartu karya miring mengikuti kursor, tombol sedikit tertarik ke kursor, dan bagian bawah muncul saat digulir.
 - Di hero, Tido ikut mampir di sisi kanan: klik Fesa dua kali, Tido membalas; klik Tido, Fesa menimpali.

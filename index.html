@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&family=Unbounded:wght@700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className="js"</script>
-<link rel="stylesheet" href="assets/css/style.css?v=13">
+<link rel="stylesheet" href="assets/css/style.css?v=15">
 </head>
 <body>
 <a class="skip" href="#karya">Lewati ke karya</a>
@@ -46,7 +46,7 @@
       <a class="btn btn-ghost" href="#kontak">Hubungi kami</a>
     </div>
     <p class="now" aria-live="polite">Sedang tampil di layar: <b id="now">EwoksAcademy</b></p>
-    <p class="hint">Coba: geser monitor untuk memutar, pilih layar di bawahnya, seret maskot di taman bermain, atau tekan Tanya Fesa untuk bertanya.</p>
+    <p class="hint">Coba: geser monitor untuk memutar, pilih layar di bawahnya, main di taman bermain di bawah hero, atau tekan Tanya Fesa untuk bertanya.</p>
   </div>
 
   <div class="stage-wrap">
@@ -78,8 +78,32 @@
     </div>
     <div class="tabs" id="tabs" role="group" aria-label="Pilih layar monitor"></div>
 
-    <div class="play" id="play" role="group" aria-label="Taman bermain maskot">
-      <span class="play-tip" aria-hidden="true">Taman bermain: seret maskotnya</span>
+  </div>
+</div>
+</section>
+
+<section class="park" id="play" role="group" aria-label="Taman bermain maskot">
+  <p class="park-tip">Taman bermain: seret maskot ke perosotan, jungkat-jungkit, atau ayunan. Klik bola untuk menendangnya.</p>
+  <div class="park-sky" aria-hidden="true"><i class="sun"></i><i class="cl c1"></i><i class="cl c2"></i></div>
+  <div class="park-ground" aria-hidden="true"></div>
+  <svg class="eq eq-slide" viewBox="0 0 220 190" aria-hidden="true" focusable="false">
+    <path d="M26 186V60M58 186V60" stroke="#8994A5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M26 90H58M26 120H58M26 150H58" stroke="#8994A5" stroke-width="4"/>
+    <rect x="14" y="54" width="56" height="8" rx="4" fill="#00E5FF"/>
+    <path d="M66 62C120 70 160 110 205 178" fill="none" stroke="#0052FF" stroke-width="14" stroke-linecap="round"/>
+    <path d="M66 55C121 63 163 103 208 171" fill="none" stroke="#00E5FF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M110 76L98 186M160 112L152 186" stroke="#8994A5" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <svg class="eq eq-see" viewBox="0 0 300 120" aria-hidden="true" focusable="false">
+    <path d="M150 70L118 116H182Z" fill="#8994A5"/>
+    <g class="plank"><rect x="22" y="62" width="256" height="9" rx="4.5" fill="#0052FF"/><rect x="22" y="62" width="256" height="3" rx="1.5" fill="#00E5FF"/><circle cx="30" cy="61" r="7" fill="#F8FAFC"/><circle cx="270" cy="61" r="7" fill="#F8FAFC"/><circle cx="150" cy="66" r="6" fill="#0D1117" stroke="#F8FAFC" stroke-width="2"/></g>
+  </svg>
+  <svg class="eq eq-swing" viewBox="0 0 220 200" aria-hidden="true" focusable="false">
+    <path d="M30 20L8 196M190 20L212 196" stroke="#8994A5" stroke-width="6" stroke-linecap="round"/>
+    <rect x="18" y="14" width="184" height="9" rx="4.5" fill="#00E5FF"/>
+    <g class="seat-g"><path d="M96 23V132M124 23V132" stroke="#F8FAFC" stroke-width="2.5"/><rect x="84" y="132" width="52" height="8" rx="4" fill="#0052FF"/></g>
+  </svg>
+  <button class="ball" id="ball" type="button" aria-label="Tendang bola"></button>
     <div class="fesa-wrap">
       <div class="bubble" id="bubble" role="status">Halo, aku Fesa!</div>
       <button class="fesa" id="fesa" type="button" aria-label="Sapa Fesa, kucing robot maskot">
@@ -106,15 +130,12 @@
 
     <div class="festi-wrap">
       <div class="bubble bubble-k" id="bubbleK" role="status">Halo!</div>
-      <button class="festi" id="festi" type="button" aria-label="Sapa Festi si Kancil, maskot AIFesta LearnHub"><img src="assets/brand/festi.svg" width="92" height="101" alt=""></button>
+      <button class="festi" id="festi" type="button" aria-label="Sapa Festi si Kancil, maskot AIFesta LearnHub"><img src="assets/brand/festi.svg" width="92" height="101" alt="" draggable="false"></button>
     </div>
     <div class="tido-wrap">
       <div class="bubble bubble-t" id="bubbleT" role="status">Hoaam…</div>
-      <button class="tido" id="tido" type="button" aria-label="Sapa Tido, maskot EwoksAcademy"><img src="assets/brand/tido.svg" width="104" height="111" alt=""></button>
+      <button class="tido" id="tido" type="button" aria-label="Sapa Tido, maskot EwoksAcademy"><img src="assets/brand/tido.svg" width="104" height="111" alt="" draggable="false"></button>
     </div>
-    </div>
-  </div>
-</div>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="mq-track"><div class="mq-set"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"></div><div class="mq-set" data-dup><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"><span>Web</span><img src="favicon.svg" alt="" width="26" height="26"><span>Desain</span><img src="favicon.svg" alt="" width="26" height="26"><span>Kreatif</span><img src="favicon.svg" alt="" width="26" height="26"><span>Rapi</span><img src="favicon.svg" alt="" width="26" height="26"></div></div></div>
@@ -252,7 +273,7 @@
   <p class="fchat-note">Fesa menjawab dari data di situs ini dan tidak memberi saran investasi.</p>
 </section>
 
-<script src="assets/js/fesa-chat.js?v=13" defer></script>
-<script src="assets/js/main.js?v=13" defer></script>
+<script src="assets/js/fesa-chat.js?v=15" defer></script>
+<script src="assets/js/main.js?v=15" defer></script>
 </body>
 </html>

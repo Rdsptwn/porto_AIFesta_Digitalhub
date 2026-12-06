@@ -356,14 +356,30 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 @media(max-width:900px){.festi-wrap{margin-left:-34px;bottom:130px}.festi img{width:68px;height:auto}}
 @media(prefers-reduced-motion:reduce){.festi,.festi.hop{animation:none}}
 
-/* Taman bermain maskot (di bawah tombol layar, tidak menutupi apa pun) */
-.play{position:relative;height:232px;margin-top:14px;border:1px dashed var(--line);border-radius:16px;background:linear-gradient(to top,rgba(0,82,255,.12),transparent 38%);overflow:hidden;touch-action:pan-y}
-.play::after{content:"";position:absolute;left:12px;right:12px;bottom:18px;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
-.play-tip{position:absolute;left:0;right:0;top:8px;text-align:center;font:500 11px var(--mono);color:var(--gr);pointer-events:none}
-.play .fesa-wrap,.play .festi-wrap,.play .tido-wrap{position:absolute;right:auto;bottom:auto;margin:0;align-items:center;z-index:2}
-.play .fesa-wrap{left:4%;top:56px}.play .festi-wrap{left:41%;top:96px}.play .tido-wrap{left:72%;top:84px}
-.play .bubble{position:absolute;bottom:calc(100% - 2px);left:50%;translate:-50% 0;width:max-content;max-width:170px;text-align:center}
-.play .fesa,.play .festi,.play .tido{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
-.play .drag{animation:none!important;cursor:grabbing;transform:scale(1.08) rotate(-3deg)}
-.play .drag-wrap{z-index:5}
-@media(max-width:900px){.play{height:200px}.play .fesa-wrap{top:62px;left:2%}.play .festi-wrap{top:104px;left:38%}.play .tido-wrap{top:96px;left:66%}.play .fesa-wrap{left:8%}.play .bubble{max-width:128px;font-size:11.5px}}
+/* Taman bermain beneran: lebar penuh, ada perosotan, jungkat-jungkit, ayunan, dan bola */
+.park{position:relative;height:340px;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(#0b1530,#0D1117 78%);touch-action:pan-y}
+.park-tip{position:absolute;left:16px;right:16px;top:12px;margin:0;text-align:center;font:500 12px var(--mono);color:var(--gr);z-index:1;pointer-events:none}
+.park-sky .sun{position:absolute;right:11%;top:34px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#fff 0,#7cf3ff 45%,rgba(0,229,255,0) 72%);opacity:.7}
+.park-sky .cl{position:absolute;height:14px;border-radius:14px;background:rgba(248,250,252,.07);animation:cloud 60s linear infinite}
+.park-sky .c1{top:64px;width:110px;left:-120px}.park-sky .c2{top:104px;width:78px;left:-90px;animation-duration:85s;animation-delay:-30s}
+@keyframes cloud{to{transform:translateX(calc(100vw + 260px))}}
+.park-ground{position:absolute;left:0;right:0;bottom:0;height:58px;background:linear-gradient(#142034,#0c121c);border-top:2px solid rgba(0,229,255,.35)}
+.eq{position:absolute;bottom:50px;z-index:1;height:auto}
+.eq-slide{left:6%;width:220px}.eq-see{left:38%;width:300px;bottom:48px}.eq-swing{right:6%;width:200px}
+.plank{transform-box:view-box;transform-origin:150px 66px;transform:rotate(var(--tilt,0deg));transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.seat-g{transform-box:view-box;transform-origin:110px 20px}
+.eq-swing.on .seat-g,.park .swinging{animation:swing 2.4s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.ball{position:absolute;left:76%;bottom:56px;width:44px;height:44px;border-radius:50%;border:0;padding:0;cursor:pointer;z-index:2;background:radial-gradient(circle at 32% 28%,#fff 0,#7cf3ff 38%,#0052FF 78%);box-shadow:0 6px 12px rgba(0,0,0,.45)}
+.ball.kick{animation:kick .9s cubic-bezier(.3,.7,.4,1)}
+@keyframes kick{0%{transform:none}30%{transform:translate(40px,-90px) rotate(200deg)}60%{transform:translate(80px,0) rotate(400deg)}78%{transform:translate(98px,-28px) rotate(520deg)}100%{transform:translate(110px,0) rotate(640deg)}}
+.park .fesa-wrap,.park .festi-wrap,.park .tido-wrap{position:absolute;right:auto;bottom:auto;margin:0;align-items:center;z-index:3}
+.park .fesa-wrap{left:24%;top:150px}.park .festi-wrap{left:33%;top:190px}.park .tido-wrap{left:68%;top:180px}
+.park .snap{transition:left .55s ease-in,top .55s cubic-bezier(.3,1.5,.5,1)}
+.park .bubble{position:absolute;bottom:calc(100% - 2px);left:50%;translate:-50% 0;width:max-content;max-width:170px;text-align:center}
+.park .fesa,.park .festi,.park .tido{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
+.park .drag{animation:none!important;cursor:grabbing;transform:scale(1.08) rotate(-3deg)}
+.park .drag-wrap{z-index:6}
+@media(max-width:900px){.park{height:300px}.eq-slide{left:1%;width:120px}.eq-see{left:34%;width:170px}.eq-swing{right:1%;width:110px}.ball{left:68%}.park-tip{font-size:10.5px}.park .bubble{max-width:128px;font-size:11.5px}.fesa-wrap,.tido-wrap,.festi-wrap{bottom:auto}}
+@media(prefers-reduced-motion:reduce){.park-sky .cl,.eq-swing.on .seat-g,.park .swinging,.ball.kick{animation:none}.plank,.park .snap{transition:none}}
+.park button img{pointer-events:none;-webkit-user-drag:none;user-select:none}
