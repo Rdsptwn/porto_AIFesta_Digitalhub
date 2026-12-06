@@ -258,6 +258,68 @@
     setTimeout(function () { els.forEach(function (e) { e.classList.add('in'); }); }, 4000); /* jaga-jaga: konten tidak boleh tetap tersembunyi */
   }
 
+  /* taman bermain: maskot bisa diseret (mouse, sentuh, atau tombol panah) */
+  function initPlay() {
+    var area = $('play'); if (!area) return;
+    var map = { fesa: ['fesa', function (t) { fesaSay && fesaSay(t); }], festi: ['festi', function (t) { festiSay(t); }], tido: ['tido', function (t) { tidoSay(t); }] };
+    var PAIR = {
+      'fesa-festi': [['fesa', 'Festi, ajarin aku pola bilangan dong!'], ['festi', 'Boleh! Siapkan pensilmu.']],
+      'fesa-tido': [['fesa', 'Tido, bangun, ada tamu!'], ['tido', 'Hoaam… lima menit lagi.']],
+      'festi-tido': [['festi', 'Tido, mau latihan soal bareng?'], ['tido', 'Nanti ya, aku lagi mimpi chart.']]
+    };
+    var last = 0;
+    /* hanya satu gelembung ucapan yang tampil di taman bermain */
+    if (window.MutationObserver) new MutationObserver(function (ms) {
+      ms.forEach(function (r) { var el = r.target; if (el.classList.contains('on')) area.querySelectorAll('.bubble.on').forEach(function (o) { if (o !== el) o.classList.remove('on'); }); });
+    }).observe(area, { attributes: true, attributeFilter: ['class'], subtree: true });
+    function clamp(w, x, y) {
+      var A = area.getBoundingClientRect(), r = w.getBoundingClientRect();
+      return [Math.max(0, Math.min(A.width - r.width, x)), Math.max(0, Math.min(A.height - r.height, y))];
+    }
+    function place(w, x, y) { var c = clamp(w, x, y); w.style.left = c[0] + 'px'; w.style.top = c[1] + 'px'; }
+    function near(w) {
+      if (Date.now() - last < 5000) return;
+      var rw = w.getBoundingClientRect(), cx = rw.left + rw.width / 2, cy = rw.top + rw.height / 2;
+      ['fesa', 'festi', 'tido'].forEach(function (k) {
+        var o = $(k).parentNode; if (o === w) return;
+        var ro = o.getBoundingClientRect();
+        if (Math.hypot(cx - (ro.left + ro.width / 2), cy - (ro.top + ro.height / 2)) < 120) {
+          var me = w.firstElementChild.nextElementSibling.id, key = [me, k].sort().join('-'), ln = PAIR[key];
+          if (!ln) return; last = Date.now();
+          map[ln[0][0]][1](ln[0][1]); setTimeout(function () { map[ln[1][0]][1](ln[1][1]); }, 1300);
+        }
+      });
+    }
+    ['fesa', 'festi', 'tido'].forEach(function (id) {
+      var b = $(id), w = b && b.parentNode, sx, sy, ox, oy, moved, drag = false;
+      if (!b) return;
+      b.addEventListener('pointerdown', function (e) {
+        if (e.button > 0) return;
+        drag = true; moved = false; sx = e.clientX; sy = e.clientY;
+        var A = area.getBoundingClientRect(), r = w.getBoundingClientRect(); ox = r.left - A.left; oy = r.top - A.top;
+        b.setPointerCapture(e.pointerId);
+      });
+      b.addEventListener('pointermove', function (e) {
+        if (!drag) return;
+        var dx = e.clientX - sx, dy = e.clientY - sy;
+        if (!moved && Math.hypot(dx, dy) < 6) return;
+        if (!moved) { moved = true; b.classList.add('drag'); w.classList.add('drag-wrap'); }
+        place(w, ox + dx, oy + dy);
+      });
+      function end() {
+        if (!drag) return; drag = false;
+        if (moved) { b.classList.remove('drag'); w.classList.remove('drag-wrap'); if (!reduce) { b.classList.remove('hop'); void b.offsetWidth; b.classList.add('hop'); } near(w); }
+      }
+      b.addEventListener('pointerup', end); b.addEventListener('pointercancel', end);
+      /* klik sesudah geser jangan memicu sapaan/konfeti */
+      b.addEventListener('click', function (e) { if (moved) { e.stopImmediatePropagation(); moved = false; } }, true);
+      b.addEventListener('keydown', function (e) {
+        var d = { ArrowLeft: [-16, 0], ArrowRight: [16, 0], ArrowUp: [0, -16], ArrowDown: [0, 16] }[e.key]; if (!d) return;
+        e.preventDefault(); var A = area.getBoundingClientRect(), r = w.getBoundingClientRect(); place(w, r.left - A.left + d[0], r.top - A.top + d[1]); near(w);
+      });
+    });
+  }
+
   function initDuo() {
     /* [pembicara f=Fesa k=Festi t=Tido, teks, Tido berbaju profesor?, papan] */
     var L = [
@@ -301,7 +363,7 @@
   }
 
   $('yr').textContent = new Date().getFullYear();
-  bindFilters(); initStage(); initFesa(); initTido(); initFesti(); initTilt(); initMagnet(); initReveal(); initDuo();
+  bindFilters(); initStage(); initFesa(); initTido(); initFesti(); initPlay(); initTilt(); initMagnet(); initReveal(); initDuo();
   loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
     if (items.length) {

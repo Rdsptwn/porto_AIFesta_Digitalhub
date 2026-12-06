@@ -355,3 +355,15 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 .bubble-k{border-radius:12px;background:#ffe6c7}
 @media(max-width:900px){.festi-wrap{margin-left:-34px;bottom:130px}.festi img{width:68px;height:auto}}
 @media(prefers-reduced-motion:reduce){.festi,.festi.hop{animation:none}}
+
+/* Taman bermain maskot (di bawah tombol layar, tidak menutupi apa pun) */
+.play{position:relative;height:232px;margin-top:14px;border:1px dashed var(--line);border-radius:16px;background:linear-gradient(to top,rgba(0,82,255,.12),transparent 38%);overflow:hidden;touch-action:pan-y}
+.play::after{content:"";position:absolute;left:12px;right:12px;bottom:18px;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.play-tip{position:absolute;left:0;right:0;top:8px;text-align:center;font:500 11px var(--mono);color:var(--gr);pointer-events:none}
+.play .fesa-wrap,.play .festi-wrap,.play .tido-wrap{position:absolute;right:auto;bottom:auto;margin:0;align-items:center;z-index:2}
+.play .fesa-wrap{left:4%;top:56px}.play .festi-wrap{left:41%;top:96px}.play .tido-wrap{left:72%;top:84px}
+.play .bubble{position:absolute;bottom:calc(100% - 2px);left:50%;translate:-50% 0;width:max-content;max-width:170px;text-align:center}
+.play .fesa,.play .festi,.play .tido{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
+.play .drag{animation:none!important;cursor:grabbing;transform:scale(1.08) rotate(-3deg)}
+.play .drag-wrap{z-index:5}
+@media(max-width:900px){.play{height:200px}.play .fesa-wrap{top:62px;left:2%}.play .festi-wrap{top:104px;left:38%}.play .tido-wrap{top:96px;left:66%}.play .fesa-wrap{left:8%}.play .bubble{max-width:128px;font-size:11.5px}}
