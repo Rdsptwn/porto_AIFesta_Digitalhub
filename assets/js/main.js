@@ -18,19 +18,24 @@
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
   /* ---------- kartu karya ---------- */
+  function cap(s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); }
   function card(p) {
     var img = safeImg(p.img)
-      ? '<img class="pc-img" src="' + esc(p.img) + '" alt="Tampilan ' + esc(p.title) + '" loading="lazy">'
+      ? '<img class="pc-img" src="' + esc(p.img) + '" alt="Tampilan ' + esc(p.title) + '" loading="lazy" width="1200" height="628">'
       : '<div class="pc-img pc-ph"><img src="favicon.svg" alt=""></div>';
+    if (safeUrl(p.url)) img = '<a class="pc-imglink" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Buka situs ' + esc(p.title) + '">' + img + '</a>';
     var tags = (p.tags || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+    var host = '';
+    if (safeUrl(p.url)) { try { host = new URL(p.url).host; } catch (e) {} }
     var links = '';
-    if (safeUrl(p.url)) links += '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">Buka situs</a>';
+    if (host) links += '<a class="pc-host" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(host) + ' <span aria-hidden="true">↗</span></a>';
     if (safeUrl(p.repo)) links += '<a href="' + esc(p.repo) + '" target="_blank" rel="noopener noreferrer">Lihat kode</a>';
     var st = STATUS[p.status] || 'Rencana';
     return '<article class="pc">' + img +
       '<div class="pc-top"><h3>' + esc(p.title) + '</h3><span class="badge ' + esc(p.status) + '">' + st + '</span></div>' +
+      '<p class="pc-meta">' + esc(cap(CATLBL[p.cat] || p.cat || '')) + (p.tags && p.tags[0] && p.tags[0].toLowerCase() !== String(CATLBL[p.cat] || p.cat).toLowerCase() ? ' · ' + esc(p.tags[0]) : '') + '</p>' +
       '<p>' + esc(p.desc) + '</p>' +
-      (tags ? '<ul class="tags" aria-label="Teknologi">' + tags + '</ul>' : '') +
+      (tags ? '<ul class="tags" aria-label="Topik">' + tags + '</ul>' : '') +
       (links ? '<div class="pc-links">' + links + '</div>' : '') + '</article>';
   }
 
