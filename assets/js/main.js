@@ -80,6 +80,32 @@
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';
   }
 
+  /* ---------- contoh hasil + ulasan ---------- */
+  function renderContoh(D) {
+    var G = $('contohG'); if (!G || !D || !D.items) return;
+    var dm = D.dummy !== false;
+    var sub = $('contohSub'); if (sub) sub.textContent = dm ? 'Gambaran hasil tiap layanan. Semua gambar di bawah ini adalah contoh (dummy), bukan karya klien. Karya sungguhan akan ditambahkan di sini.' : 'Gambaran hasil tiap layanan.';
+    var F = $('contohF'), cur = 'all';
+    F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
+    function draw() {
+      G.innerHTML = D.items.filter(function (x) { return cur === 'all' || x.cat === cur; }).map(function (x) {
+        return '<figure class="cx"><img src="' + esc(x.img) + '" alt="Contoh ' + esc(x.title) + '" loading="lazy" width="800" height="600">' + (dm ? '<span class="cx-tag">Contoh</span>' : '') +
+          '<figcaption><b>' + esc(x.title) + '</b><span>' + esc(x.desc) + '</span></figcaption></figure>';
+      }).join('');
+      var R = $('ulasanG'), rs = (D.ulasan || []).filter(function (r) { return cur === 'all' || r.cat === cur; });
+      if (!rs.length) rs = D.ulasan || [];
+      R.innerHTML = rs.map(function (r) {
+        return '<blockquote class="rvw"><p class="rvw-st" aria-label="' + r.stars + ' dari 5 bintang">' + '★★★★★'.slice(0, r.stars) + '</p><p>' + esc(r.text) + '</p><footer><b>' + esc(r.name) + '</b> <span>' + esc(r.role) + '</span>' + (dm ? ' <em class="cx-tag">Contoh</em>' : '') + '</footer></blockquote>';
+      }).join('') + (dm ? '<p class="rvw-note">Ulasan di atas dummy untuk tampilan. Akan diganti ulasan klien asli.</p>' : '');
+    }
+    F.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-c]'); if (!b) return; cur = b.getAttribute('data-c');
+      F.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      draw();
+    });
+    draw();
+  }
+
   /* ---------- harga ---------- */
   function rp(n) { return 'Rp ' + Number(n).toLocaleString('id-ID'); }
   function renderPaket(P, site) {
@@ -454,6 +480,7 @@
   }).catch(function () {
     $('grid').innerHTML = '<p class="empty">Daftar karya gagal dimuat. Buka situs ini lewat GitHub Pages atau server lokal, bukan dengan klik dua kali file HTML.</p>';
   });
+  loadJson('data/contoh.json').then(renderContoh).catch(function () { var g = $('contohG'); if (g) g.innerHTML = '<p class="empty">Contoh hasil belum bisa dimuat.</p>'; });
   loadJson('data/site.json').then(function (s) {
     renderContact(s);
     return loadJson('data/paket.json').then(function (P) { renderPaket(P, s); }).catch(function () {

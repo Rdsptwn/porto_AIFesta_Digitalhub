@@ -1,0 +1,182 @@
+{
+ "_catatan": "Semua isi file ini DUMMY untuk tampilan. Nama, ulasan, dan gambar contoh bukan klien atau karya sungguhan. Ganti dengan karya dan ulasan asli, lalu ubah dummy menjadi false.",
+ "dummy": true,
+ "cats": [
+  {
+   "id": "all",
+   "label": "Semua"
+  },
+  {
+   "id": "cv",
+   "label": "CV dan lamaran"
+  },
+  {
+   "id": "logo",
+   "label": "Logo"
+  },
+  {
+   "id": "cetak",
+   "label": "Cetak"
+  },
+  {
+   "id": "sosmed",
+   "label": "Media sosial"
+  },
+  {
+   "id": "compro",
+   "label": "Compro"
+  },
+  {
+   "id": "foto",
+   "label": "Foto"
+  },
+  {
+   "id": "video",
+   "label": "Video"
+  }
+ ],
+ "items": [
+  {
+   "id": "cv-ats",
+   "cat": "cv",
+   "title": "CV Standar (ATS)",
+   "desc": "Satu halaman, rapi, terbaca sistem seleksi.",
+   "img": "assets/img/contoh/cv-ats.svg"
+  },
+  {
+   "id": "cv-kreatif",
+   "cat": "cv",
+   "title": "CV Kreatif",
+   "desc": "Sidebar berwarna dengan foto dan ikon.",
+   "img": "assets/img/contoh/cv-kreatif.svg"
+  },
+  {
+   "id": "surat-lamaran",
+   "cat": "cv",
+   "title": "Surat lamaran",
+   "desc": "Format resmi, siap dilampirkan bersama CV.",
+   "img": "assets/img/contoh/surat-lamaran.svg"
+  },
+  {
+   "id": "logo",
+   "cat": "logo",
+   "title": "Logo usaha",
+   "desc": "Empat arah gaya logo untuk usaha kecil.",
+   "img": "assets/img/contoh/logo.svg"
+  },
+  {
+   "id": "kartu-nama",
+   "cat": "cetak",
+   "title": "Kartu nama",
+   "desc": "Depan dan belakang, selaras dengan brand.",
+   "img": "assets/img/contoh/kartu-nama.svg"
+  },
+  {
+   "id": "spanduk",
+   "cat": "cetak",
+   "title": "Spanduk",
+   "desc": "Spanduk pembukaan usaha, siap cetak.",
+   "img": "assets/img/contoh/spanduk.svg"
+  },
+  {
+   "id": "x-banner",
+   "cat": "cetak",
+   "title": "X-banner",
+   "desc": "Banner berdiri untuk pameran dan toko.",
+   "img": "assets/img/contoh/x-banner.svg"
+  },
+  {
+   "id": "brosur",
+   "cat": "cetak",
+   "title": "Brosur lipat tiga",
+   "desc": "Daftar layanan, harga, dan tombol hubungi.",
+   "img": "assets/img/contoh/brosur.svg"
+  },
+  {
+   "id": "feed-ig",
+   "cat": "sosmed",
+   "title": "Feed Instagram",
+   "desc": "Satu tema warna agar profil terlihat rapi.",
+   "img": "assets/img/contoh/feed-ig.svg"
+  },
+  {
+   "id": "compro",
+   "cat": "compro",
+   "title": "Company profile",
+   "desc": "Sampul, layanan, dan tim dalam satu dokumen.",
+   "img": "assets/img/contoh/compro.svg"
+  },
+  {
+   "id": "edit-foto",
+   "cat": "foto",
+   "title": "Edit foto produk",
+   "desc": "Latar bersih, warna dan cahaya dirapikan.",
+   "img": "assets/img/contoh/edit-foto.svg"
+  },
+  {
+   "id": "video",
+   "cat": "video",
+   "title": "Video pendek",
+   "desc": "Reels dan TikTok dengan hook, teks, dan musik.",
+   "img": "assets/img/contoh/video.svg"
+  }
+ ],
+ "ulasan": [
+  {
+   "name": "Dina (contoh)",
+   "role": "Pencari kerja",
+   "cat": "cv",
+   "stars": 5,
+   "text": "Prosesnya cepat, CV-nya rapi dan langsung kupakai melamar."
+  },
+  {
+   "name": "Bagas (contoh)",
+   "role": "Fresh graduate",
+   "cat": "cv",
+   "stars": 5,
+   "text": "Dibantu dari nol, ada surat lamaran dan foto resmi sekalian. Praktis."
+  },
+  {
+   "name": "Warung Kopi Contoh",
+   "role": "Pemilik usaha",
+   "cat": "logo",
+   "stars": 5,
+   "text": "Logonya sederhana tapi gampang diingat. Revisi dilayani."
+  },
+  {
+   "name": "Toko Contoh Jaya",
+   "role": "Pemilik toko",
+   "cat": "cetak",
+   "stars": 5,
+   "text": "Spanduk dan brosurnya jelas dibaca dari jauh. File siap cetak."
+  },
+  {
+   "name": "Laundry Contoh",
+   "role": "Pemilik usaha",
+   "cat": "sosmed",
+   "stars": 5,
+   "text": "Feed Instagram jadi seragam. Pelanggan lebih mudah mengenali."
+  },
+  {
+   "name": "CV Contoh Bersama",
+   "role": "Kontraktor",
+   "cat": "compro",
+   "stars": 5,
+   "text": "Compro-nya langsung kami pakai untuk proposal tender."
+  },
+  {
+   "name": "Lina (contoh)",
+   "role": "Penjual online",
+   "cat": "foto",
+   "stars": 5,
+   "text": "Foto produk jadi bersih dan cerah, cocok untuk marketplace."
+  },
+  {
+   "name": "Rama (contoh)",
+   "role": "Kreator",
+   "cat": "video",
+   "stars": 5,
+   "text": "Videonya enak ditonton, teks dan musiknya pas."
+  }
+ ]
+}

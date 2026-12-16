@@ -289,6 +289,65 @@
    ]
   },
   {
+   "id": "cv",
+   "title": "CV dan surat lamaran",
+   "note": "Untuk pencari kerja dan fresh graduate. Selesai dalam 1 hari kerja, file PDF ringan (di bawah 500 KB) dan ramah ATS.",
+   "items": [
+    {
+     "name": "CV Standar (ATS)",
+     "price": 25000,
+     "from": false,
+     "unit": "per CV",
+     "desc": "Satu halaman, rapi, mudah dibaca sistem seleksi (ATS) dan HRD.",
+     "bullets": [
+      "Template bersih, 1 halaman",
+      "Isi dari data yang kamu kirim",
+      "File PDF ringan",
+      "2 kali revisi"
+     ]
+    },
+    {
+     "name": "CV Kreatif",
+     "price": 35000,
+     "from": false,
+     "unit": "per CV",
+     "desc": "Tampilan lebih berwarna untuk desain, marketing, dan kreator.",
+     "bullets": [
+      "Template berwarna, foto dan ikon",
+      "File PDF ringan",
+      "2 kali revisi"
+     ]
+    },
+    {
+     "name": "Paket Lamaran Lengkap",
+     "price": 50000,
+     "from": false,
+     "unit": "per paket",
+     "pop": true,
+     "desc": "CV, surat lamaran, foto resmi, dan berkas jadi satu file.",
+     "bullets": [
+      "CV Standar atau Kreatif",
+      "Surat lamaran",
+      "Foto resmi (kemeja putih + dasi, atau jas)",
+      "Berkas (ijazah, KTP, dll) digabung jadi 1 PDF"
+     ]
+    },
+    {
+     "name": "Tambahan opsional",
+     "price": 5000,
+     "from": true,
+     "unit": "per item",
+     "desc": "Tambah ke CV Standar atau Kreatif.",
+     "bullets": [
+      "Surat lamaran Rp 5.000",
+      "Foto resmi Rp 10.000",
+      "Gabung berkas PDF Rp 10.000",
+      "Versi bahasa Inggris Rp 20.000"
+     ]
+    }
+   ]
+  },
+  {
    "id": "foto",
    "title": "Edit foto dan video",
    "note": "Foto produk, potret, dan konten pendek.",

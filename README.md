@@ -78,3 +78,6 @@ Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasi
 - Compro: apridesain Rp99-159rb per halaman (min. 6); nexavora Rp500rb (6 hal) / Rp1,5jt (12 hal) / Rp3jt (20 hal, PDF + presentasi).
 - Edit foto (Gitech Studio): retouch ringan Rp10-25rb, edit produk Rp12-35rb, ganti background Rp15-30rb, manipulasi Rp50-150rb.
 - Edit video (Kampus Creative): Rp100-150rb per video, minimal 10 video per paket.
+
+## Contoh hasil dan ulasan (`data/contoh.json`)
+Bagian "Contoh hasil" dan "Kata klien" **dummy**: 12 gambar SVG di `assets/img/contoh/` dan 8 ulasan karangan, semua diberi label "Contoh" di layar. Bukan klien atau karya sungguhan. Untuk memasang karya asli: ganti `img` dan `title` item, ganti ulasan dengan yang asli (izin klien), lalu ubah `"dummy"` menjadi `false` agar label dan catatan dummy hilang.

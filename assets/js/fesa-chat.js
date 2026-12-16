@@ -45,7 +45,7 @@
     if (!gs.length) return null;
     gs.forEach(function (g) { g.items.forEach(function (it) {
       var hay = norm(it.name + ' ' + it.desc), nm = norm(it.name), s = 0;
-      words.forEach(function (w) { if (w.length > 2 && hay.indexOf(w) >= 0) s += nm.indexOf(w) >= 0 ? 3 : 1; });
+      words.forEach(function (w) { if (w.length > 1 && (w.length > 2 ? hay.indexOf(w) >= 0 : (' ' + hay + ' ').indexOf(' ' + w + ' ') >= 0)) s += nm.indexOf(w) >= 0 ? 3 : 1; });
       if (s > bs) { bs = s; best = it; }
     }); });
     if (best && bs >= 3 && ask) {
