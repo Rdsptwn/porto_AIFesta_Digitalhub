@@ -148,12 +148,12 @@
     },
     {
      "name": "Poster dan feed Instagram",
-     "price": 75000,
+     "price": 60000,
      "from": true,
      "unit": "per desain",
      "desc": "Poster, feed, atau story sesuai brand.",
      "bullets": [
-      "Paket 12 desain Rp 750.000",
+      "Paket 12 desain Rp 600.000",
       "1 kali revisi per desain"
      ]
     }
@@ -169,7 +169,7 @@
      "price": 100000,
      "from": true,
      "unit": "per desain",
-     "desc": "Spanduk, banner, atau backdrop untuk usaha, acara, atau promo.",
+     "desc": "Spanduk atau banner untuk usaha, acara, atau promo. Backdrop dan baliho mulai Rp 250.000.",
      "bullets": [
       "Ukuran bebas, file siap cetak",
       "2 kali revisi",
@@ -190,10 +190,10 @@
     },
     {
      "name": "Brosur dan flyer",
-     "price": 100000,
+     "price": 150000,
      "from": true,
      "unit": "per desain",
-     "desc": "Satu sisi, atau dua sisi mulai Rp 150.000.",
+     "desc": "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000.",
      "bullets": [
       "Ukuran A4, A5, atau lipat tiga",
       "Foto dan teks dari klien",
@@ -214,7 +214,7 @@
     },
     {
      "name": "Stiker dan label kemasan",
-     "price": 100000,
+     "price": 150000,
      "from": true,
      "unit": "per desain",
      "desc": "Stiker produk, label kemasan, atau stiker promo.",
@@ -245,12 +245,12 @@
    "items": [
     {
      "name": "Compro PDF atau presentasi",
-     "price": 750000,
+     "price": 1000000,
      "from": true,
      "unit": "sekali bayar",
      "desc": "Satu format saja, PDF atau slide presentasi, memakai logo yang sudah ada.",
      "bullets": [
-      "Sampai 10 halaman atau slide",
+      "Sampai 10 halaman",
       "Tata letak sesuai brand",
       "Teks dan foto dari klien",
       "2 kali revisi",
@@ -274,7 +274,7 @@
     },
     {
      "name": "Compro lengkap",
-     "price": 3500000,
+     "price": 4000000,
      "from": true,
      "unit": "sekali bayar",
      "desc": "PDF dan presentasi sekaligus, plus panduan brand.",
@@ -295,7 +295,7 @@
    "items": [
     {
      "name": "Hapus background",
-     "price": 10000,
+     "price": 15000,
      "from": false,
      "unit": "per foto",
      "desc": "Memotong objek, latar putih atau transparan.",
@@ -318,7 +318,7 @@
     },
     {
      "name": "Retouch potret",
-     "price": 50000,
+     "price": 30000,
      "from": false,
      "unit": "per foto",
      "desc": "Perapian foto orang dengan hasil yang tetap natural.",
@@ -330,7 +330,7 @@
     },
     {
      "name": "Restorasi dan manipulasi foto",
-     "price": 150000,
+     "price": 100000,
      "from": true,
      "unit": "per foto",
      "desc": "Foto lama yang rusak, atau penggabungan beberapa foto.",
@@ -342,14 +342,14 @@
     },
     {
      "name": "Edit video pendek",
-     "price": 250000,
+     "price": 150000,
      "from": true,
      "unit": "per video",
      "desc": "Reels, TikTok, atau Shorts sampai 60 detik.",
      "bullets": [
       "Potong, teks, dan musik",
       "Rasio vertikal",
-      "Paket 4 video Rp 900.000"
+      "Paket 10 video Rp 1.200.000"
      ]
     }
    ]

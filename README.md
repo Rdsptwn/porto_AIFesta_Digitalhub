@@ -70,3 +70,11 @@ Warna: Obsidian `#0D1117`, Pure Oxygen `#F8FAFC`, Cobalt `#0052FF`, Cyan `#00E5F
 
 ## Harga (`data/paket.json`)
 Bagian "Harga" di situs dan jawaban Fesa soal harga dibaca dari `data/paket.json`. Ubah angka di sana saja. Semua angka adalah **usulan awal**, disusun dari perbandingan vendor Bekasi, Jakarta, dan Jawa Barat, belum pernah dipakai ke klien. Biaya domain dan hosting Hostinger per klien belum diverifikasi.
+
+### Acuan harga (dicek 16 Des 2026, harga "mulai dari" di halaman vendor)
+Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasilkan temukan khusus Bekasi/Tambun, jadi ini harga pasar nasional, bukan survei lokal.
+- Desain (JasaDesain.co.id): banner Rp150rb, brosur Rp200rb, kartu nama Rp100rb, kemasan Rp150rb, backdrop/baliho Rp250rb, logo Rp249rb, feed IG Rp400rb per 9. Aprint Media: kartu nama Rp35rb, banner/spanduk Rp50rb, brosur Rp150rb, logo Rp500rb.
+- Logo (apridesain.id): Rp350rb / Rp700rb / Rp2jt (dengan manual), maskot Rp1,5jt.
+- Compro: apridesain Rp99-159rb per halaman (min. 6); nexavora Rp500rb (6 hal) / Rp1,5jt (12 hal) / Rp3jt (20 hal, PDF + presentasi).
+- Edit foto (Gitech Studio): retouch ringan Rp10-25rb, edit produk Rp12-35rb, ganti background Rp15-30rb, manipulasi Rp50-150rb.
+- Edit video (Kampus Creative): Rp100-150rb per video, minimal 10 video per paket.
