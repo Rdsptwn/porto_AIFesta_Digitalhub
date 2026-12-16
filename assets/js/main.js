@@ -80,6 +80,26 @@
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';
   }
 
+  /* ---------- harga ---------- */
+  function rp(n) { return 'Rp ' + Number(n).toLocaleString('id-ID'); }
+  function renderPaket(P, site) {
+    var box = $('paket'); if (!box || !P || !P.groups) return;
+    var wa = String((site && site.wa) || '').replace(/\D/g, '');
+    box.innerHTML = P.groups.map(function (g) {
+      var cards = g.items.map(function (it) {
+        var msg = encodeURIComponent('Halo AIFesta Digital Hub, saya tertarik dengan ' + it.name + '. Boleh tanya detailnya?');
+        var cta = wa ? '<a class="btn btn-sm" href="https://wa.me/' + wa + '?text=' + msg + '" target="_blank" rel="noopener noreferrer">Tanya lewat WhatsApp</a>' : '';
+        return '<article class="pk' + (it.pop ? ' pop' : '') + '">' + (it.pop ? '<span class="pk-flag">Paling dipilih</span>' : '') +
+          '<h4>' + esc(it.name) + '</h4>' +
+          '<p class="pk-price">' + (it.from ? '<small>mulai</small> ' : '') + '<b>' + rp(it.price) + '</b> <small>' + esc(it.unit) + '</small></p>' +
+          '<p class="pk-desc">' + esc(it.desc) + '</p>' +
+          '<ul>' + (it.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + cta + '</article>';
+      }).join('');
+      return '<div class="pk-group"><h3 class="h-sm">' + esc(g.title) + '</h3><p class="pk-gnote">' + esc(g.note || '') + '</p><div class="pk-grid">' + cards + '</div></div>';
+    }).join('');
+    var n = $('paketNote'); if (n) n.innerHTML = (P.catatan || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+  }
+
   /* ---------- layar monitor 3D ---------- */
   function showScreen(i, manual) {
     if (!items.length) return;
@@ -434,5 +454,10 @@
   }).catch(function () {
     $('grid').innerHTML = '<p class="empty">Daftar karya gagal dimuat. Buka situs ini lewat GitHub Pages atau server lokal, bukan dengan klik dua kali file HTML.</p>';
   });
-  loadJson('data/site.json').then(renderContact).catch(function () { renderContact({}); });
+  loadJson('data/site.json').then(function (s) {
+    renderContact(s);
+    return loadJson('data/paket.json').then(function (P) { renderPaket(P, s); }).catch(function () {
+      var b = $('paket'); if (b) b.innerHTML = '<p class="empty">Daftar harga belum bisa dimuat. Hubungi kami lewat bagian Kontak.</p>';
+    });
+  }).catch(function () { renderContact({}); });
 })();

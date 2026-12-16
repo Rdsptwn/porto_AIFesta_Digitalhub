@@ -16,8 +16,8 @@
     if (DATA) return Promise.resolve(DATA);
     if (loading) return loading;
     function j(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return {}; }); }
-    loading = Promise.all([j('data/projects.json'), j('data/knowledge.json'), j('data/site.json')]).then(function (a) {
-      DATA = { items: a[0].items || [], kb: a[1].entries || [], site: a[2] || {} }; return DATA;
+    loading = Promise.all([j('data/projects.json'), j('data/knowledge.json'), j('data/site.json'), j('data/paket.json')]).then(function (a) {
+      DATA = { items: a[0].items || [], kb: a[1].entries || [], site: a[2] || {}, paket: a[3] || {} }; return DATA;
     });
     return loading;
   }
@@ -39,11 +39,29 @@
   }
   /* cocok per kata: kata kunci pendek harus persis, yang panjang boleh berimbuhan di belakang (hubungi -> menghubungi tidak, tapi hubungi -> hubungimu ya) */
   function hit(n, k) { var t = ' ' + n; return k.length <= 3 ? (t + ' ').indexOf(' ' + k + ' ') >= 0 : t.indexOf(' ' + k) >= 0; }
+  function rp(n) { return 'Rp ' + Number(n).toLocaleString('id-ID'); }
+  function paketAnswer(n, words) {
+    var gs = (DATA.paket && DATA.paket.groups) || [], ask = /\b(harga|biaya|tarif|berapa|paket|bayar|budget)\b/.test(n), best = null, bs = 0;
+    if (!gs.length) return null;
+    gs.forEach(function (g) { g.items.forEach(function (it) {
+      var hay = norm(it.name + ' ' + it.desc), nm = norm(it.name), s = 0;
+      words.forEach(function (w) { if (w.length > 2 && hay.indexOf(w) >= 0) s += nm.indexOf(w) >= 0 ? 3 : 1; });
+      if (s > bs) { bs = s; best = it; }
+    }); });
+    if (best && bs >= 3 && ask) {
+      return { a: best.name + ': ' + (best.from ? 'mulai ' : '') + rp(best.price) + ' ' + best.unit + '. ' + best.desc + ' Isinya: ' + (best.bullets || []).slice(0, 4).join(', ') + '. Harga final menyesuaikan kebutuhan.', links: [{ t: 'Lihat harga', u: '#harga' }] };
+    }
+    if (ask) {
+      return { a: 'Garis besarnya: ' + gs.map(function (g) { var p = g.items.map(function (i) { return i.price; }); return g.title + ' mulai ' + rp(Math.min.apply(null, p)); }).join('; ') + '. Rinciannya ada di bagian Harga. Sebutkan layanannya (misalnya logo atau edit foto) kalau mau angka yang pas.', links: [{ t: 'Lihat harga', u: '#harga' }] };
+    }
+    return null;
+  }
   function offline(q) {
     var d = DATA, n = norm(q), words = n.split(' ').filter(function (w) { return w.length > 1 && STOP.indexOf(w) < 0; });
     if (!n) return { a: 'Tulis dulu pertanyaannya ya.', links: [] };
     if (/^(hai|halo|hi|hello|hay|selamat pagi|selamat siang|selamat malam)\b/.test(n) && words.length < 3) return { a: 'Halo! Aku Fesa. Tanya apa saja soal AIFesta Digital Hub: layanan, karya, EwoksAcademy, maskot, atau cara memesan.', links: [] };
     if (/\b(makasih|terima kasih|thanks|thx)\b/.test(n)) return { a: 'Sama-sama! Kalau ada lagi yang mau ditanyakan, aku di sini.', links: [] };
+    var pk = paketAnswer(n, words); if (pk) return pk;
     var best = null, bs = 0;
     d.items.forEach(function (p) {
       var hay = norm([p.title, p.short, p.desc, (p.tags || []).join(' '), p.cat, p.id].join(' ')), s = 0;

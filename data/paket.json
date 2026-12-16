@@ -1,0 +1,45 @@
+{
+ "_catatan": "Daftar harga AIFesta Digital Hub. price = rupiah, from = true berarti 'mulai dari', unit = satuan. Ubah angka di sini, situs dan Fesa ikut berubah. Ini usulan awal, sesuaikan sebelum dipakai ke klien.",
+ "catatan": [
+  "Harga 'mulai dari' menyesuaikan jumlah halaman, fitur, dan bahan dari klien.",
+  "Teks, logo, dan foto disediakan klien. Penulisan teks dan foto produk bisa ditambah sebagai layanan terpisah.",
+  "Pembayaran bertahap: uang muka di awal, pelunasan sebelum tayang."
+ ],
+ "groups": [
+  {
+   "id": "web", "title": "Pembuatan web", "note": "Responsif di HP, ada tombol WhatsApp, dan siap dibuka lewat Google.",
+   "items": [
+    {"name": "Landing Page", "price": 1500000, "from": true, "unit": "sekali bayar", "desc": "Satu halaman untuk satu produk, promo, atau jasa.", "bullets": ["1 halaman responsif", "Tombol WhatsApp dan peta", "SEO dasar", "2 kali revisi", "Selesai 3 sampai 5 hari kerja"]},
+    {"name": "Company Profile", "price": 3500000, "from": true, "unit": "sekali bayar", "pop": true, "desc": "Situs perusahaan atau usaha dengan beberapa halaman.", "bullets": ["Sampai 5 halaman", "Galeri dan portofolio", "Formulir kontak dan Google Maps", "SEO dasar", "3 kali revisi", "Selesai 7 sampai 10 hari kerja"]},
+    {"name": "Profile Plus", "price": 6500000, "from": true, "unit": "sekali bayar", "desc": "Situs profil dengan animasi dan interaksi seperti situs AIFesta ini.", "bullets": ["Sampai 8 halaman", "Animasi, maskot, dan elemen interaktif", "Blog atau berita", "Domain dan hosting tahun pertama gratis", "3 kali revisi", "Selesai 10 sampai 14 hari kerja"]},
+    {"name": "Web Custom", "price": 10000000, "from": true, "unit": "sesuai kebutuhan", "desc": "Toko online, sistem pemesanan, dashboard, atau aplikasi web.", "bullets": ["Dibahas lewat konsultasi", "Harga menyesuaikan fitur", "Tahap dan jadwal disepakati di awal"]}
+   ]
+  },
+  {
+   "id": "hosting", "title": "Domain, hosting, dan perawatan", "note": "Supaya situs tetap tayang dan aman.",
+   "items": [
+    {"name": "Domain dan hosting", "price": 750000, "from": false, "unit": "per tahun", "desc": "Domain, hosting, dan SSL dikelola AIFesta Digital Hub.", "bullets": ["Domain .com atau .id", "Hosting dan SSL", "Gratis tahun pertama untuk Profile Plus"]},
+    {"name": "Perawatan bulanan", "price": 300000, "from": false, "unit": "per bulan", "desc": "Pembaruan isi dan pengecekan rutin.", "bullets": ["Sampai 5 perubahan teks atau gambar", "Cek keamanan dan kecepatan", "Cadangan data"]}
+   ]
+  },
+  {
+   "id": "desain", "title": "Desain", "note": "Logo, identitas brand, dan materi media sosial.",
+   "items": [
+    {"name": "Logo", "price": 350000, "from": true, "unit": "sekali bayar", "desc": "Logo dengan dua konsep awal.", "bullets": ["2 konsep", "2 kali revisi", "File PNG dan SVG"]},
+    {"name": "Logo dan panduan brand", "price": 1500000, "from": true, "unit": "sekali bayar", "pop": true, "desc": "Logo plus aturan pemakaiannya.", "bullets": ["Logo dan variasinya", "Warna dan huruf", "Panduan pemakaian", "Contoh mockup"]},
+    {"name": "Identitas brand lengkap", "price": 3500000, "from": true, "unit": "sekali bayar", "desc": "Logo, panduan, maskot karakter, dan mockup merchandise.", "bullets": ["Logo dan panduan brand", "Maskot karakter", "Mockup kartu nama, kaos, dan lainnya", "Media sosial dasar"]},
+    {"name": "Poster dan feed Instagram", "price": 75000, "from": true, "unit": "per desain", "desc": "Poster, feed, atau story sesuai brand.", "bullets": ["Paket 12 desain Rp 750.000", "1 kali revisi per desain"]}
+   ]
+  },
+  {
+   "id": "foto", "title": "Edit foto dan video", "note": "Foto produk, potret, dan konten pendek.",
+   "items": [
+    {"name": "Hapus background", "price": 10000, "from": false, "unit": "per foto", "desc": "Memotong objek, latar putih atau transparan.", "bullets": ["Minimal 5 foto", "Hasil PNG atau JPG"]},
+    {"name": "Retouch foto produk", "price": 25000, "from": false, "unit": "per foto", "desc": "Warna, kebersihan, dan pencahayaan foto produk.", "bullets": ["Koreksi warna dan kontras", "Bersihkan noda dan debu", "Siap untuk marketplace"]},
+    {"name": "Retouch potret", "price": 50000, "from": false, "unit": "per foto", "desc": "Perapian foto orang dengan hasil yang tetap natural.", "bullets": ["Kulit, warna, dan cahaya", "Hasil natural", "1 kali revisi"]},
+    {"name": "Restorasi dan manipulasi foto", "price": 150000, "from": true, "unit": "per foto", "desc": "Foto lama yang rusak, atau penggabungan beberapa foto.", "bullets": ["Perbaikan goresan dan warna", "Penggabungan objek", "Harga tergantung tingkat kerusakan"]},
+    {"name": "Edit video pendek", "price": 250000, "from": true, "unit": "per video", "desc": "Reels, TikTok, atau Shorts sampai 60 detik.", "bullets": ["Potong, teks, dan musik", "Rasio vertikal", "Paket 4 video Rp 900.000"]}
+   ]
+  }
+ ]
+}

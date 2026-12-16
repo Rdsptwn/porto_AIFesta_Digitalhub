@@ -67,3 +67,6 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 ## Brand
 
 Warna: Obsidian `#0D1117`, Pure Oxygen `#F8FAFC`, Cobalt `#0052FF`, Cyan `#00E5FF`, Graphite `#8994A5`. Huruf: Unbounded 700 (wordmark dan judul), Montserrat (teks), JetBrains Mono (label). Aturan lengkap ada di `brand.html`.
+
+## Harga (`data/paket.json`)
+Bagian "Harga" di situs dan jawaban Fesa soal harga dibaca dari `data/paket.json`. Ubah angka di sana saja. Semua angka adalah **usulan awal**, disusun dari perbandingan vendor Bekasi, Jakarta, dan Jawa Barat, belum pernah dipakai ke klien. Biaya domain dan hosting Hostinger per klien belum diverifikasi.
