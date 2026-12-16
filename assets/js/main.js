@@ -84,19 +84,21 @@
   function renderContoh(D) {
     var G = $('contohG'); if (!G || !D || !D.items) return;
     var dm = D.dummy !== false;
-    var sub = $('contohSub'); if (sub) sub.textContent = dm ? 'Gambaran hasil tiap layanan. Semua gambar di bawah ini adalah contoh (dummy), bukan karya klien. Karya sungguhan akan ditambahkan di sini.' : 'Gambaran hasil tiap layanan.';
+    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, dibuat untuk merek fiktif. Karya klien akan ditambahkan di sini.';
     var F = $('contohF'), cur = 'all';
     F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
     function draw() {
       G.innerHTML = D.items.filter(function (x) { return cur === 'all' || x.cat === cur; }).map(function (x) {
-        return '<figure class="cx"><img src="' + esc(x.img) + '" alt="Contoh ' + esc(x.title) + '" loading="lazy" width="800" height="600">' + (dm ? '<span class="cx-tag">Contoh</span>' : '') +
+        return '<figure class="cx"><img src="' + esc(x.img) + '" alt="Contoh ' + esc(x.title) + '" loading="lazy" width="800" height="600">' +
           '<figcaption><b>' + esc(x.title) + '</b><span>' + esc(x.desc) + '</span></figcaption></figure>';
       }).join('');
-      var R = $('ulasanG'), rs = (D.ulasan || []).filter(function (r) { return cur === 'all' || r.cat === cur; });
+      var R = $('ulasanG'), H = $('ulasanH');
+      if (dm) { if (R) R.innerHTML = ''; if (H) H.hidden = true; return; }
+      var rs = (D.ulasan || []).filter(function (r) { return cur === 'all' || r.cat === cur; });
       if (!rs.length) rs = D.ulasan || [];
       R.innerHTML = rs.map(function (r) {
-        return '<blockquote class="rvw"><p class="rvw-st" aria-label="' + r.stars + ' dari 5 bintang">' + '★★★★★'.slice(0, r.stars) + '</p><p>' + esc(r.text) + '</p><footer><b>' + esc(r.name) + '</b> <span>' + esc(r.role) + '</span>' + (dm ? ' <em class="cx-tag">Contoh</em>' : '') + '</footer></blockquote>';
-      }).join('') + (dm ? '<p class="rvw-note">Ulasan di atas dummy untuk tampilan. Akan diganti ulasan klien asli.</p>' : '');
+        return '<blockquote class="rvw"><p class="rvw-st" aria-label="' + r.stars + ' dari 5 bintang">' + '★★★★★'.slice(0, r.stars) + '</p><p>' + esc(r.text) + '</p><footer><b>' + esc(r.name) + '</b> <span>' + esc(r.role) + '</span></footer></blockquote>';
+      }).join('');
     }
     F.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-c]'); if (!b) return; cur = b.getAttribute('data-c');

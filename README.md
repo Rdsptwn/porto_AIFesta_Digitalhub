@@ -80,4 +80,4 @@ Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasi
 - Edit video (Kampus Creative): Rp100-150rb per video, minimal 10 video per paket.
 
 ## Contoh hasil dan ulasan (`data/contoh.json`)
-Bagian "Contoh hasil" dan "Kata klien" **dummy**: 12 gambar SVG di `assets/img/contoh/` dan 8 ulasan karangan, semua diberi label "Contoh" di layar. Bukan klien atau karya sungguhan. Untuk memasang karya asli: ganti `img` dan `title` item, ganti ulasan dengan yang asli (izin klien), lalu ubah `"dummy"` menjadi `false` agar label dan catatan dummy hilang.
+12 gambar di `assets/img/contoh/*.webp` adalah **contoh gaya untuk merek fiktif** (Kopi Senja, Laundry Kilat, Rafi Pratama, dst.), dirender dari HTML/CSS, bukan karya klien. Foto sebelum/sesudah memakai ilustrasi botol, bukan foto asli. Ulasan di `contoh.json` adalah **dummy** dan sengaja tidak ditampilkan selama `"dummy": true`. Setelah ada ulasan klien asli (dengan izin), ganti isinya lalu ubah `dummy` menjadi `false`. Untuk memasang karya asli, ganti `img` dan `title` item.

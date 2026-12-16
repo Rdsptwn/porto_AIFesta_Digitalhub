@@ -1,5 +1,5 @@
 {
- "_catatan": "Semua isi file ini DUMMY untuk tampilan. Nama, ulasan, dan gambar contoh bukan klien atau karya sungguhan. Ganti dengan karya dan ulasan asli, lalu ubah dummy menjadi false.",
+ "_catatan": "Gambar desain adalah contoh gaya untuk merek fiktif (dirender dari HTML/CSS). Ulasan di bawah ini DUMMY dan tidak ditampilkan di situs sampai diganti ulasan klien asli lalu dummy diubah menjadi false. Foto sebelum/sesudah memakai ilustrasi, bukan foto asli.",
  "dummy": true,
  "cats": [
   {
@@ -41,84 +41,84 @@
    "cat": "cv",
    "title": "CV Standar (ATS)",
    "desc": "Satu halaman, rapi, terbaca sistem seleksi.",
-   "img": "assets/img/contoh/cv-ats.svg"
+   "img": "assets/img/contoh/cv-ats.webp"
   },
   {
    "id": "cv-kreatif",
    "cat": "cv",
    "title": "CV Kreatif",
    "desc": "Sidebar berwarna dengan foto dan ikon.",
-   "img": "assets/img/contoh/cv-kreatif.svg"
+   "img": "assets/img/contoh/cv-kreatif.webp"
   },
   {
    "id": "surat-lamaran",
    "cat": "cv",
    "title": "Surat lamaran",
    "desc": "Format resmi, siap dilampirkan bersama CV.",
-   "img": "assets/img/contoh/surat-lamaran.svg"
+   "img": "assets/img/contoh/surat-lamaran.webp"
   },
   {
    "id": "logo",
    "cat": "logo",
    "title": "Logo usaha",
    "desc": "Empat arah gaya logo untuk usaha kecil.",
-   "img": "assets/img/contoh/logo.svg"
+   "img": "assets/img/contoh/logo.webp"
   },
   {
    "id": "kartu-nama",
    "cat": "cetak",
    "title": "Kartu nama",
    "desc": "Depan dan belakang, selaras dengan brand.",
-   "img": "assets/img/contoh/kartu-nama.svg"
+   "img": "assets/img/contoh/kartu-nama.webp"
   },
   {
    "id": "spanduk",
    "cat": "cetak",
    "title": "Spanduk",
    "desc": "Spanduk pembukaan usaha, siap cetak.",
-   "img": "assets/img/contoh/spanduk.svg"
+   "img": "assets/img/contoh/spanduk.webp"
   },
   {
    "id": "x-banner",
    "cat": "cetak",
    "title": "X-banner",
    "desc": "Banner berdiri untuk pameran dan toko.",
-   "img": "assets/img/contoh/x-banner.svg"
+   "img": "assets/img/contoh/x-banner.webp"
   },
   {
    "id": "brosur",
    "cat": "cetak",
    "title": "Brosur lipat tiga",
    "desc": "Daftar layanan, harga, dan tombol hubungi.",
-   "img": "assets/img/contoh/brosur.svg"
+   "img": "assets/img/contoh/brosur.webp"
   },
   {
    "id": "feed-ig",
    "cat": "sosmed",
    "title": "Feed Instagram",
    "desc": "Satu tema warna agar profil terlihat rapi.",
-   "img": "assets/img/contoh/feed-ig.svg"
+   "img": "assets/img/contoh/feed-ig.webp"
   },
   {
    "id": "compro",
    "cat": "compro",
    "title": "Company profile",
    "desc": "Sampul, layanan, dan tim dalam satu dokumen.",
-   "img": "assets/img/contoh/compro.svg"
+   "img": "assets/img/contoh/compro.webp"
   },
   {
    "id": "edit-foto",
    "cat": "foto",
    "title": "Edit foto produk",
    "desc": "Latar bersih, warna dan cahaya dirapikan.",
-   "img": "assets/img/contoh/edit-foto.svg"
+   "img": "assets/img/contoh/edit-foto.webp"
   },
   {
    "id": "video",
    "cat": "video",
    "title": "Video pendek",
    "desc": "Reels dan TikTok dengan hook, teks, dan musik.",
-   "img": "assets/img/contoh/video.svg"
+   "img": "assets/img/contoh/video.webp"
   }
  ],
  "ulasan": [
