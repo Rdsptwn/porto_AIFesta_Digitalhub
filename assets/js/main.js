@@ -52,7 +52,7 @@
   }
 
   function bindFilters() {
-    var btns = document.querySelectorAll('.chipbtn');
+    var btns = document.querySelectorAll('.chipbtn[data-f]');
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         filter = b.getAttribute('data-f');
@@ -71,6 +71,7 @@
 
   function renderContact(s) {
     var ul = $('contact'), out = [];
+    if (!ul) return;
     var wa = String(s.wa || '').replace(/\D/g, '');
     if (wa) out.push('<li><a class="btn" href="https://wa.me/' + wa + '" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>');
     if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push('<li><a class="btn btn-ghost" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></li>');
@@ -477,6 +478,7 @@
   }
 
   function initDuo() {
+    if (!$('duo')) return;
     /* [pembicara f=Fesa k=Festi t=Tido, teks, Tido berbaju profesor?, papan] */
     var L = [
       ['f', 'Halo semuanya! Ada tamu yang lagi lihat karya kita. Festi, Tido, kenalan yuk.', 0, ''],
@@ -518,9 +520,9 @@
     if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(function (es) { vis = es[0].isIntersecting; if (!vis) { clearTimeout(wait); } else if (!typing) schedule(); }).observe($('duo'));
   }
 
-  $('yr').textContent = new Date().getFullYear();
+  if ($('yr')) $('yr').textContent = new Date().getFullYear();
   bindFilters(); initStage(); initFesa(); initTido(); initFesti(); initPlay(); initTilt(); initMagnet(); initReveal(); initDuo();
-  loadJson('data/projects.json').then(function (j) {
+  if ($('grid')) loadJson('data/projects.json').then(function (j) {
     items = (j && j.items) || []; render();
     if (items.length) {
       buildTabs(); showScreen(0, false);

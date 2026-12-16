@@ -101,7 +101,9 @@
     if (links && links.length) {
       var w = document.createElement('div'); w.className = 'fl';
       links.forEach(function (l) {
-        if (!/^(#|brand\.html$|https:\/\/)/.test(l.u)) return;
+        var MAP = { '#tentang': 'tentang.html', '#layanan': 'layanan.html', '#contoh': 'layanan.html#contoh', '#harga': 'harga.html', '#duo': 'maskot.html', '#kontak': 'index.html#kontak', '#karya': 'index.html#karya' };
+        if (MAP[l.u]) l = { t: l.t, u: MAP[l.u] };
+        if (!/^(#|[a-z]+\.html(#[a-z]+)?$|https:\/\/)/.test(l.u)) return;
         var a = document.createElement('a'); a.href = l.u; a.textContent = l.t;
         if (/^https:/.test(l.u)) { a.target = '_blank'; a.rel = 'noopener'; } else a.addEventListener('click', function () { setOpen(false); });
         w.appendChild(a);

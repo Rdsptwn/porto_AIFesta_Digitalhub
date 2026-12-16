@@ -84,3 +84,8 @@ Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasi
 
 ### Tambahan, revisi, dan kalkulator
 `data/paket.json` juga memuat `addons` (halaman tambahan, revisi, perombakan, kilat, dst.), `aturan` (kebijakan revisi dan pembayaran), dan `detail` per paket. Kalkulator "Hitung estimasi" di bagian Harga membaca `addons`. Harga tambahan dan aturan revisi adalah **usulan awal**, belum ada acuan pasar lokal. Tarif kerja per jam Rp 100.000 mengacu kisaran freelancer Rp 110-250 rb per jam (artikel Hostinger) dengan bantuan AI.
+
+## Halaman dan tema
+Situs sekarang multi-halaman: `index.html` (hero, karya, ringkasan, kontak), `layanan.html` (layanan + contoh hasil), `harga.html` (harga + kalkulator), `maskot.html` (taman bermain + Fesa, Festi, Tido), `tentang.html`. Header dan footer disalin di tiap file HTML, jadi ubah menu di kelima file sekaligus. `assets/js/main.js` dipakai bersama dan semua bagiannya aman bila elemennya tidak ada di halaman itu.
+
+Warna ada di `assets/css/theme.css` (token terang dan gelap, dimuat setelah `style.css`). Pilihan mode disimpan di `localStorage` (`aif_theme`), awalnya mengikuti pengaturan perangkat. Monitor 3D dan taman bermain sengaja selalu bertema gelap (`data-theme="dark"`). `brand.html` memuat tema yang sama, tetapi swatch di dalamnya masih warna brand lama.
