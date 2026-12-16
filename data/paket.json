@@ -304,7 +304,8 @@
       "Isi dari data yang kamu kirim",
       "File PDF ringan",
       "2 kali revisi"
-     ]
+     ],
+     "was": 25000
     },
     {
      "name": "CV Kreatif",
@@ -316,7 +317,8 @@
       "Template berwarna, foto dan ikon",
       "File PDF ringan",
       "2 kali revisi"
-     ]
+     ],
+     "was": 35000
     },
     {
      "name": "Paket Lamaran Lengkap",
@@ -330,7 +332,8 @@
       "Surat lamaran",
       "Foto resmi (kemeja putih + dasi, atau jas)",
       "Berkas (ijazah, KTP, dll) digabung jadi 1 PDF"
-     ]
+     ],
+     "was": 50000
     },
     {
      "name": "Tambahan opsional",
