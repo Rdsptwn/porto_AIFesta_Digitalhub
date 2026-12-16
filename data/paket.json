@@ -295,7 +295,7 @@
    "items": [
     {
      "name": "CV Standar (ATS)",
-     "price": 25000,
+     "price": 15000,
      "from": false,
      "unit": "per CV",
      "desc": "Satu halaman, rapi, mudah dibaca sistem seleksi (ATS) dan HRD.",
@@ -308,7 +308,7 @@
     },
     {
      "name": "CV Kreatif",
-     "price": 35000,
+     "price": 25000,
      "from": false,
      "unit": "per CV",
      "desc": "Tampilan lebih berwarna untuk desain, marketing, dan kreator.",
@@ -320,7 +320,7 @@
     },
     {
      "name": "Paket Lamaran Lengkap",
-     "price": 50000,
+     "price": 40000,
      "from": false,
      "unit": "per paket",
      "pop": true,
