@@ -93,3 +93,5 @@ Warna ada di `assets/css/theme.css` (token terang dan gelap, dimuat setelah `sty
 ## Mockup HP dan brand
 - Layar HP di hero memakai `imgM` di `data/projects.json` (`assets/img/ewoks-m.webp`, `learnhub-m.webp`). Itu tangkapan 390x844 dari salinan lokal repo, bukan dari situs yang tayang (situs tayang tidak bisa diakses dari lingkungan ini), jadi bisa sedikit beda dengan aslinya. Karya tanpa `imgM` menampilkan kerangka kosong.
 - Papan brand buatan sendiri ada di `assets/img/brand/` dan dipakai di Karya (status `done` = Selesai, bukan situs tayang), galeri Contoh hasil (kategori Brand), serta strip di Harga dan Tentang.
+
+Karya klien (Des 2026): PT Metal Trindo Jaya dan PPMT Al Kautsar Tambun. Mockup dibuat dari file klien. Nomor HP, alamat, email, dan QR di kartu nama serta halaman kontak compro PT Metal Trindo Jaya sengaja diburamkan untuk tampilan publik. Teks nama peserta di sertifikat dan ID card hanya contoh.

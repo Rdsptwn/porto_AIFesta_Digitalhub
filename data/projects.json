@@ -110,6 +110,39 @@
       "repo": "",
       "img": "assets/img/brand/santai.webp",
       "short": "Santai Coffee"
+    },
+    {
+      "id": "mtj",
+      "title": "PT Metal Trindo Jaya",
+      "desc": "Paket identitas: logo, kartu nama, dan company profile 13 halaman.",
+      "cat": "desain",
+      "status": "done",
+      "tags": [
+        "Logo",
+        "Kartu nama",
+        "Compro"
+      ],
+      "url": "",
+      "repo": "",
+      "img": "assets/img/contoh/mtj-paket.webp",
+      "short": "PT Metal Trindo Jaya"
+    },
+    {
+      "id": "kautsar",
+      "title": "PPMT Al Kautsar Tambun",
+      "desc": "Paket acara Haflah dan Maulid 2026: banner, logo, pin, sertifikat, dan souvenir.",
+      "cat": "desain",
+      "status": "done",
+      "tags": [
+        "Banner",
+        "Pin",
+        "Sertifikat",
+        "Souvenir"
+      ],
+      "url": "",
+      "repo": "",
+      "img": "assets/img/contoh/ak-paket.webp",
+      "short": "PPMT Al Kautsar"
     }
   ]
 }
