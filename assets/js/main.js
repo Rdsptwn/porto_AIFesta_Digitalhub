@@ -119,7 +119,9 @@
         var cta = wa ? '<a class="btn btn-sm" href="https://wa.me/' + wa + '?text=' + msg + '" target="_blank" rel="noopener noreferrer">Tanya lewat WhatsApp</a>' : '';
         return '<article class="pk' + (it.pop ? ' pop' : '') + '">' + (it.pop ? '<span class="pk-flag">Paling dipilih</span>' : '') +
           '<h4>' + esc(it.name) + '</h4>' +
-          '<p class="pk-price">' + (it.from ? '<small>mulai</small> ' : '') + '<b>' + rp(it.price) + '</b> <small>' + esc(it.unit) + '</small>' + (it.was > it.price ? ' <s class="pk-was">' + rp(it.was) + '</s> <span class="pk-off">-' + Math.round((1 - it.price / it.was) * 100) + '%</span>' : '') + '</p>' +
+          '<div class="pk-price">' + (it.from ? '<small class="pk-from">mulai dari</small>' : '<small class="pk-from">harga</small>') +
+          '<div class="pk-amt"><b>' + rp(it.price) + '</b>' + (it.was > it.price ? '<s class="pk-was">' + rp(it.was) + '</s><span class="pk-off">-' + Math.round((1 - it.price / it.was) * 100) + '%</span>' : '') + '</div>' +
+          '<small class="pk-unit">' + esc(it.unit) + '</small></div>' +
           '<p class="pk-desc">' + esc(it.desc) + '</p>' +
           '<ul>' + (it.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + cta + '</article>';
       }).join('');
