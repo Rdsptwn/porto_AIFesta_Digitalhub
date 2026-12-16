@@ -52,20 +52,6 @@
       "short": "LearnHub"
     },
     {
-      "id": "cv-diky",
-      "title": "Company profile jasa las dan neon box",
-      "desc": "Situs profil usaha jasa pengelasan, neon box, dan pembuatan company profile.",
-      "cat": "web",
-      "status": "plan",
-      "tags": [
-        "Company profile"
-      ],
-      "url": "",
-      "repo": "",
-      "img": "",
-      "short": "Compro las"
-    },
-    {
       "id": "kampus-ai",
       "title": "Kampus AI",
       "desc": "Tempat banyak AI punya program studi, dosen, dan proyek masing-masing, lalu berdiskusi satu sama lain. Proyek jangka panjang.",
