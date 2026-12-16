@@ -110,6 +110,48 @@
 
   /* ---------- harga ---------- */
   function rp(n) { return 'Rp ' + Number(n).toLocaleString('id-ID'); }
+  function renderHitung(P, wa) {
+    var box = $('hitung'); if (!box || !P.addons) return;
+    var bases = [];
+    P.groups.forEach(function (g) { g.items.forEach(function (it) { if (g.id !== 'hosting') bases.push({ id: bases.length, g: g.title, it: it }); }); });
+    var opts = '<option value="-1">Tanpa paket dasar (hanya tambahan)</option>';
+    var cur = '', open = false;
+    bases.forEach(function (b) {
+      if (b.g !== cur) { if (open) opts += '</optgroup>'; opts += '<optgroup label="' + esc(b.g) + '">'; cur = b.g; open = true; }
+      opts += '<option value="' + b.id + '">' + esc(b.it.name) + ' (' + (b.it.from ? 'mulai ' : '') + rp(b.it.price) + ')</option>';
+    });
+    if (open) opts += '</optgroup>';
+    var gr = {}, order = [];
+    P.addons.forEach(function (a) { if (!gr[a.group]) { gr[a.group] = []; order.push(a.group); } gr[a.group].push(a); });
+    var list = order.map(function (g) {
+      return '<fieldset class="ad-g"><legend>' + esc(g) + '</legend>' + gr[g].map(function (a) {
+        var pr = a.pct ? '+' + a.pct + '% ' + esc(a.unit) : (a.unit === 'mulai dari' ? 'mulai ' + rp(a.price) : rp(a.price) + ' <small>' + esc(a.unit) + '</small>');
+        return '<div class="ad"><label class="ad-l"><input type="checkbox" data-a="' + esc(a.id) + '"><span class="ad-t"><b>' + esc(a.name) + '</b><small>' + esc(a.desc) + '</small></span><span class="ad-p">' + pr + '</span></label>' +
+          (a.qty ? '<input class="ad-q" type="number" min="1" max="20" value="1" data-q="' + esc(a.id) + '" aria-label="Jumlah ' + esc(a.name) + '">' : '') + '</div>';
+      }).join('') + '</fieldset>';
+    }).join('');
+    box.innerHTML = '<div class="calc-f"><label class="calc-sel"><span>Paket dasar</span><select id="calcBase">' + opts + '</select></label>' + list + '</div>' +
+      '<aside class="calc-s" aria-live="polite"><h4>Ringkasan estimasi</h4><div id="calcRows"></div><div class="calc-t"><span>Total perkiraan</span><b id="calcTot">Rp 0</b></div><p class="calc-n" id="calcNote"></p>' +
+      (wa ? '<a class="btn" id="calcWa" href="#" target="_blank" rel="noopener noreferrer">Kirim estimasi lewat WhatsApp</a>' : '') + '</aside>';
+    function calc() {
+      var bi = +$('calcBase').value, base = bi >= 0 ? bases[bi].it : null, bp = base ? base.price : 0, rows = [], tot = bp, lines = [], fromAny = !!(base && base.from);
+      if (base) { rows.push([base.name, bp]); lines.push('- ' + base.name + (base.from ? ' (mulai ' : ' (') + rp(bp) + ')'); }
+      P.addons.forEach(function (a) {
+        var c = box.querySelector('input[data-a="' + a.id + '"]'); if (!c || !c.checked) return;
+        var q = 1, qi = box.querySelector('input[data-q="' + a.id + '"]'); if (qi) q = Math.max(1, Math.min(20, parseInt(qi.value, 10) || 1));
+        var amt = a.pct ? Math.round(bp * a.pct / 100 / 1000) * 1000 : a.price * q;
+        if (a.pct && !bp) { rows.push([a.name + ' (pilih paket dulu)', 0]); return; }
+        if (a.unit === 'mulai dari') fromAny = true;
+        rows.push([a.name + (q > 1 ? ' x' + q : ''), amt]); tot += amt; lines.push('- ' + a.name + (q > 1 ? ' x' + q : '') + ' (' + rp(amt) + ')');
+      });
+      $('calcRows').innerHTML = rows.length ? rows.map(function (r) { return '<div class="calc-r"><span>' + esc(r[0]) + '</span><b>' + rp(r[1]) + '</b></div>'; }).join('') : '<p class="calc-n">Belum ada yang dipilih.</p>';
+      $('calcTot').textContent = rp(tot);
+      $('calcNote').textContent = fromAny ? 'Ada item "mulai dari", jadi total bisa naik sesuai kebutuhan.' : 'Perkiraan, belum termasuk biaya cetak atau biaya pihak ketiga.';
+      var w = $('calcWa'); if (w) w.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Halo AIFesta Digital Hub, saya hitung estimasi di situs:\n' + (lines.join('\n') || '(belum memilih)') + '\nTotal perkiraan: ' + rp(tot) + '\nBoleh dibahas?');
+    }
+    box.addEventListener('input', calc); box.addEventListener('change', calc); calc();
+  }
+
   function renderPaket(P, site) {
     var box = $('paket'); if (!box || !P || !P.groups) return;
     var wa = String((site && site.wa) || '').replace(/\D/g, '');
@@ -123,10 +165,13 @@
           '<div class="pk-amt"><b>' + rp(it.price) + '</b>' + (it.was > it.price ? '<s class="pk-was">' + rp(it.was) + '</s><span class="pk-off">-' + Math.round((1 - it.price / it.was) * 100) + '%</span>' : '') + '</div>' +
           '<small class="pk-unit">' + esc(it.unit) + '</small></div>' +
           '<p class="pk-desc">' + esc(it.desc) + '</p>' +
-          '<ul>' + (it.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + cta + '</article>';
+          '<ul>' + (it.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' +
+          (it.detail ? '<details class="pk-det"><summary>Lihat detail</summary><dl>' + it.detail.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl></details>' : '') + cta + '</article>';
       }).join('');
       return '<div class="pk-group"><h3 class="h-sm">' + esc(g.title) + '</h3><p class="pk-gnote">' + esc(g.note || '') + '</p><div class="pk-grid">' + cards + '</div></div>';
     }).join('');
+    renderHitung(P, wa);
+    var au = $('aturan'); if (au) au.innerHTML = (P.aturan || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
     var n = $('paketNote'); if (n) n.innerHTML = (P.catatan || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
   }
 

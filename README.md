@@ -81,3 +81,6 @@ Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasi
 
 ## Contoh hasil dan ulasan (`data/contoh.json`)
 12 gambar di `assets/img/contoh/*.webp` adalah **contoh gaya untuk merek fiktif** (Kopi Senja, Laundry Kilat, Rafi Pratama, dst.), dirender dari HTML/CSS, bukan karya klien. Foto sebelum/sesudah memakai ilustrasi botol, bukan foto asli. Ulasan di `contoh.json` adalah **dummy** dan sengaja tidak ditampilkan selama `"dummy": true`. Setelah ada ulasan klien asli (dengan izin), ganti isinya lalu ubah `dummy` menjadi `false`. Untuk memasang karya asli, ganti `img` dan `title` item.
+
+### Tambahan, revisi, dan kalkulator
+`data/paket.json` juga memuat `addons` (halaman tambahan, revisi, perombakan, kilat, dst.), `aturan` (kebijakan revisi dan pembayaran), dan `detail` per paket. Kalkulator "Hitung estimasi" di bagian Harga membaca `addons`. Harga tambahan dan aturan revisi adalah **usulan awal**, belum ada acuan pasar lokal. Tarif kerja per jam Rp 100.000 mengacu kisaran freelancer Rp 110-250 rb per jam (artikel Hostinger) dengan bantuan AI.

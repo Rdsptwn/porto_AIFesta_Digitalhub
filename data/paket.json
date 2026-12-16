@@ -24,6 +24,32 @@
       "SEO dasar",
       "2 kali revisi",
       "Selesai 3 sampai 5 hari kerja"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "3 sampai 5 hari kerja"
+      ],
+      [
+       "Revisi gratis",
+       "2 putaran, dalam 14 hari setelah draf pertama"
+      ],
+      [
+       "Teknologi",
+       "HTML, CSS, dan JavaScript ringan"
+      ],
+      [
+       "Hosting",
+       "Boleh di hosting kamu, atau paket Domain dan hosting kami"
+      ],
+      [
+       "Bahan dari klien",
+       "Teks, logo, dan foto"
+      ],
+      [
+       "Serah terima",
+       "File situs, panduan singkat mengubah teks"
+      ]
      ]
     },
     {
@@ -40,6 +66,32 @@
       "SEO dasar",
       "3 kali revisi",
       "Selesai 7 sampai 10 hari kerja"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "7 sampai 10 hari kerja"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran, dalam 14 hari setelah draf pertama"
+      ],
+      [
+       "Teknologi",
+       "HTML, CSS, JavaScript; bisa ditambah panel admin"
+      ],
+      [
+       "Hosting",
+       "Boleh di hosting kamu, atau paket Domain dan hosting kami"
+      ],
+      [
+       "Bahan dari klien",
+       "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
+      ],
+      [
+       "Serah terima",
+       "File situs, panduan singkat, pelatihan admin 30 menit"
+      ]
      ]
     },
     {
@@ -55,6 +107,32 @@
       "Domain dan hosting tahun pertama gratis",
       "3 kali revisi",
       "Selesai 10 sampai 14 hari kerja"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "10 sampai 14 hari kerja"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran, dalam 14 hari setelah draf pertama"
+      ],
+      [
+       "Teknologi",
+       "HTML, CSS, JavaScript; animasi dan interaksi khusus"
+      ],
+      [
+       "Hosting",
+       "Domain dan hosting tahun pertama gratis"
+      ],
+      [
+       "Bahan dari klien",
+       "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
+      ],
+      [
+       "Serah terima",
+       "File situs, panduan, pelatihan admin 1 jam"
+      ]
      ]
     },
     {
@@ -67,6 +145,32 @@
       "Dibahas lewat konsultasi",
       "Harga menyesuaikan fitur",
       "Tahap dan jadwal disepakati di awal"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "Disepakati setelah konsultasi"
+      ],
+      [
+       "Revisi",
+       "Sesuai kesepakatan per tahap"
+      ],
+      [
+       "Teknologi",
+       "Disesuaikan kebutuhan (mis. Laravel atau Node)"
+      ],
+      [
+       "Hosting",
+       "VPS atau hosting yang cocok"
+      ],
+      [
+       "Pembayaran",
+       "Bertahap per tahap pekerjaan"
+      ],
+      [
+       "Serah terima",
+       "Kode, dokumentasi, dan pelatihan"
+      ]
      ]
     }
    ]
@@ -117,6 +221,28 @@
       "2 konsep",
       "2 kali revisi",
       "File PNG dan SVG"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "3 hari kerja"
+      ],
+      [
+       "Konsep awal",
+       "2 pilihan"
+      ],
+      [
+       "Revisi gratis",
+       "2 putaran"
+      ],
+      [
+       "File",
+       "PNG, SVG, dan PDF"
+      ],
+      [
+       "Hak pakai",
+       "Logo menjadi milik klien setelah lunas"
+      ]
      ]
     },
     {
@@ -131,6 +257,28 @@
       "Warna dan huruf",
       "Panduan pemakaian",
       "Contoh mockup"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "5 sampai 7 hari kerja"
+      ],
+      [
+       "Konsep awal",
+       "3 pilihan"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran"
+      ],
+      [
+       "File",
+       "PNG, SVG, PDF, dan file master"
+      ],
+      [
+       "Panduan brand",
+       "Logo, warna, huruf, dan aturan pemakaian"
+      ]
      ]
     },
     {
@@ -144,6 +292,24 @@
       "Maskot karakter",
       "Mockup kartu nama, kaos, dan lainnya",
       "Media sosial dasar"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "10 sampai 14 hari kerja"
+      ],
+      [
+       "Isi",
+       "Logo, panduan, maskot karakter, mockup, template media sosial"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran"
+      ],
+      [
+       "File",
+       "PNG, SVG, PDF, dan file master"
+      ]
      ]
     },
     {
@@ -255,6 +421,28 @@
       "Teks dan foto dari klien",
       "2 kali revisi",
       "Selesai 3 sampai 5 hari kerja"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "3 sampai 5 hari kerja"
+      ],
+      [
+       "Format",
+       "PDF atau PPTX, pilih satu"
+      ],
+      [
+       "Revisi gratis",
+       "2 putaran"
+      ],
+      [
+       "Bahan dari klien",
+       "Teks dan foto"
+      ],
+      [
+       "File",
+       "PDF ringan dan file sumber"
+      ]
      ]
     },
     {
@@ -270,6 +458,24 @@
       "Compro PDF atau presentasi sampai 12 halaman",
       "Mockup kartu nama, seragam, dan papan nama",
       "3 kali revisi"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "7 sampai 10 hari kerja"
+      ],
+      [
+       "Isi",
+       "Logo, warna dan huruf, compro, mockup"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran"
+      ],
+      [
+       "File",
+       "PDF, PNG, SVG, dan file master"
+      ]
      ]
     },
     {
@@ -284,6 +490,24 @@
       "Sampai 20 halaman",
       "Mockup lengkap dan template media sosial",
       "3 kali revisi"
+     ],
+     "detail": [
+      [
+       "Waktu pengerjaan",
+       "10 sampai 14 hari kerja"
+      ],
+      [
+       "Format",
+       "PDF dan presentasi"
+      ],
+      [
+       "Revisi gratis",
+       "3 putaran"
+      ],
+      [
+       "File",
+       "PDF, PPTX, PNG, SVG, dan file master"
+      ]
      ]
     }
    ]
@@ -416,5 +640,175 @@
     }
    ]
   }
+ ],
+ "addons": [
+  {
+   "id": "hal",
+   "group": "Web",
+   "name": "Halaman tambahan",
+   "price": 300000,
+   "unit": "per halaman",
+   "qty": true,
+   "desc": "Tambah halaman di luar jumlah paket."
+  },
+  {
+   "id": "blog",
+   "group": "Web",
+   "name": "Blog atau berita",
+   "price": 500000,
+   "unit": "sekali bayar",
+   "desc": "Halaman artikel yang bisa kamu tambah sendiri."
+  },
+  {
+   "id": "toko",
+   "group": "Web",
+   "name": "Katalog dan pesan lewat WhatsApp",
+   "price": 1500000,
+   "unit": "sekali bayar",
+   "desc": "Sampai 30 produk, keranjang sederhana, pesanan dikirim ke WhatsApp."
+  },
+  {
+   "id": "bayar",
+   "group": "Web",
+   "name": "Pembayaran online",
+   "price": 1500000,
+   "unit": "sekali bayar",
+   "desc": "Integrasi gerbang pembayaran (biaya transaksi dari penyedia)."
+  },
+  {
+   "id": "bhs",
+   "group": "Web",
+   "name": "Dua bahasa (Indonesia dan Inggris)",
+   "price": 750000,
+   "unit": "per situs",
+   "desc": "Tombol ganti bahasa di seluruh halaman."
+  },
+  {
+   "id": "seo",
+   "group": "Web",
+   "name": "SEO lanjutan",
+   "price": 500000,
+   "unit": "sekali bayar",
+   "desc": "Riset kata kunci, judul dan deskripsi, peta situs."
+  },
+  {
+   "id": "ga",
+   "group": "Web",
+   "name": "Google Analytics dan Search Console",
+   "price": 150000,
+   "unit": "sekali bayar",
+   "desc": "Pasang dan ajarkan membaca laporannya."
+  },
+  {
+   "id": "copy",
+   "group": "Web",
+   "name": "Penulisan teks",
+   "price": 150000,
+   "unit": "per halaman",
+   "qty": true,
+   "desc": "Kami tulis teks halaman dari informasi yang kamu beri."
+  },
+  {
+   "id": "migrasi",
+   "group": "Web",
+   "name": "Pindah dari situs lama",
+   "price": 500000,
+   "unit": "mulai dari",
+   "desc": "Pindah isi dan domain dari situs lama."
+  },
+  {
+   "id": "latih",
+   "group": "Web",
+   "name": "Pelatihan admin",
+   "price": 150000,
+   "unit": "per jam",
+   "qty": true,
+   "desc": "Belajar mengubah isi situs sendiri."
+  },
+  {
+   "id": "revk",
+   "group": "Revisi dan perubahan",
+   "name": "Revisi kecil tambahan",
+   "price": 75000,
+   "unit": "per putaran",
+   "qty": true,
+   "desc": "Ganti teks, warna, gambar, atau posisi, setelah jatah revisi habis."
+  },
+  {
+   "id": "revb",
+   "group": "Revisi dan perubahan",
+   "name": "Revisi besar",
+   "price": 250000,
+   "unit": "per putaran",
+   "qty": true,
+   "desc": "Ubah tata letak satu halaman atau beberapa bagian sekaligus."
+  },
+  {
+   "id": "romb",
+   "group": "Revisi dan perubahan",
+   "name": "Perombakan total",
+   "pct": 50,
+   "unit": "dari harga paket",
+   "desc": "Ganti konsep atau desain dari awal setelah desain disetujui."
+  },
+  {
+   "id": "kilat",
+   "group": "Revisi dan perubahan",
+   "name": "Pengerjaan kilat",
+   "pct": 30,
+   "unit": "dari harga paket",
+   "desc": "Waktu pengerjaan dipangkas sekitar separuh, tergantung jadwal kami."
+  },
+  {
+   "id": "konsep",
+   "group": "Desain",
+   "name": "Konsep logo tambahan",
+   "price": 150000,
+   "unit": "per konsep",
+   "qty": true,
+   "desc": "Satu arah desain baru di luar jatah konsep."
+  },
+  {
+   "id": "versi",
+   "group": "Desain",
+   "name": "Ukuran atau versi tambahan",
+   "price": 25000,
+   "unit": "per ukuran",
+   "qty": true,
+   "desc": "Ubah desain ke ukuran lain, misalnya spanduk jadi story."
+  },
+  {
+   "id": "master",
+   "group": "Desain",
+   "name": "File master (AI, PSD, atau PPTX)",
+   "price": 100000,
+   "unit": "sekali bayar",
+   "desc": "File sumber yang bisa kamu edit sendiri."
+  },
+  {
+   "id": "jam",
+   "group": "Lainnya",
+   "name": "Kerja per jam",
+   "price": 100000,
+   "unit": "per jam",
+   "qty": true,
+   "desc": "Untuk pekerjaan kecil di luar paket, dikerjakan sesuai jam yang disepakati."
+  },
+  {
+   "id": "konsul",
+   "group": "Lainnya",
+   "name": "Konsultasi",
+   "price": 100000,
+   "unit": "per jam",
+   "qty": true,
+   "desc": "Diskusi kebutuhan atau arahan teknis. 15 menit pertama gratis."
+  }
+ ],
+ "aturan": [
+  "Revisi adalah perbaikan di dalam brief awal (teks, warna, posisi, gambar). Jatah revisi tiap paket berlaku 14 hari setelah draf pertama dikirim.",
+  "Perubahan di luar brief, seperti halaman atau fitur baru, dihitung sebagai pekerjaan tambahan sesuai daftar Tambahan.",
+  "Perombakan total berarti mengganti konsep setelah desain disetujui, dihitung sebagian dari harga paket.",
+  "Pekerjaan dimulai setelah uang muka 50%. Pelunasan sebelum file akhir atau situs diserahkan.",
+  "Bahan yang terlambat dikirim bisa menggeser jadwal. Kami kabari kalau itu terjadi."
  ]
 }

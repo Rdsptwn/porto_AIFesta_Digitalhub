@@ -41,15 +41,17 @@
   function hit(n, k) { var t = ' ' + n; return k.length <= 3 ? (t + ' ').indexOf(' ' + k + ' ') >= 0 : t.indexOf(' ' + k) >= 0; }
   function rp(n) { return 'Rp ' + Number(n).toLocaleString('id-ID'); }
   function paketAnswer(n, words) {
-    var gs = (DATA.paket && DATA.paket.groups) || [], ask = /\b(harga|biaya|tarif|berapa|paket|bayar|budget)\b/.test(n), best = null, bs = 0;
+    var gs = ((DATA.paket && DATA.paket.groups) || []).slice(), ask = /\b(harga|biaya|tarif|berapa|paket|bayar|budget)\b/.test(n), best = null, bs = 0;
     if (!gs.length) return null;
+    var ad = (DATA.paket && DATA.paket.addons) || [];
+    if (ad.length) gs = gs.concat([{ title: 'Tambahan', items: ad.map(function (a) { return { name: a.name, price: a.price || 0, pct: a.pct, unit: a.unit, desc: a.desc, from: a.unit === 'mulai dari', bullets: [] }; }) }]);
     gs.forEach(function (g) { g.items.forEach(function (it) {
       var hay = norm(it.name + ' ' + it.desc), nm = norm(it.name), s = 0;
       words.forEach(function (w) { if (w.length > 1 && (w.length > 2 ? hay.indexOf(w) >= 0 : (' ' + hay + ' ').indexOf(' ' + w + ' ') >= 0)) s += nm.indexOf(w) >= 0 ? 3 : 1; });
       if (s > bs) { bs = s; best = it; }
     }); });
     if (best && bs >= 3 && ask) {
-      return { a: best.name + ': ' + (best.from ? 'mulai ' : '') + rp(best.price) + ' ' + best.unit + '. ' + best.desc + ' Isinya: ' + (best.bullets || []).slice(0, 4).join(', ') + '. Harga final menyesuaikan kebutuhan.', links: [{ t: 'Lihat harga', u: '#harga' }] };
+      return { a: best.name + ': ' + (best.pct ? '+' + best.pct + '% ' : (best.from ? 'mulai ' : '') + rp(best.price) + ' ') + best.unit + '. ' + best.desc + (best.bullets && best.bullets.length ? ' Isinya: ' + best.bullets.slice(0, 4).join(', ') + '.' : '') + ' Harga final menyesuaikan kebutuhan.', links: [{ t: 'Lihat harga', u: '#harga' }] };
     }
     if (ask) {
       return { a: 'Garis besarnya: ' + gs.map(function (g) { var p = g.items.map(function (i) { return i.price; }); return g.title + ' mulai ' + rp(Math.min.apply(null, p)); }).join('; ') + '. Rinciannya ada di bagian Harga. Sebutkan layanannya (misalnya logo atau edit foto) kalau mau angka yang pas.', links: [{ t: 'Lihat harga', u: '#harga' }] };
