@@ -1,7 +1,7 @@
 /* Portofolio AIFesta Digital Hub. Data dari data/projects.json dan data/site.json. */
 (function () {
   'use strict';
-  var STATUS = { live: 'Tayang', dev: 'Dikerjakan', plan: 'Rencana' };
+  var STATUS = { live: 'Tayang', dev: 'Dikerjakan', done: 'Selesai', plan: 'Rencana' };
   var CATLBL = { web: 'web', app: 'aplikasi', desain: 'desain', video: 'video' };
   var items = [], filter = 'all', cur = 0, auto = null;
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -85,7 +85,7 @@
   function renderContoh(D) {
     var G = $('contohG'); if (!G || !D || !D.items) return;
     var dm = D.dummy !== false;
-    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, dibuat untuk merek fiktif. Karya klien akan ditambahkan di sini.';
+    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, sebagian brand buatan kami sendiri (kategori Brand), sebagian contoh untuk merek fiktif. Karya klien akan ditambahkan di sini.';
     var F = $('contohF'), cur = 'all';
     F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
     function draw() {
@@ -184,9 +184,11 @@
     $('ms-h').textContent = p.short || p.title;
     var d = String(p.desc || '');
     $('ms-p').textContent = (STATUS[p.status] || 'Rencana') + '. ' + (d.length > 78 ? d.slice(0, 76) + '…' : d);
-    var im = $('ms-img'), safe = p.img && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(p.img);
-    if (safe) { im.src = p.img; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
-    scr.classList.toggle('hasimg', !!safe);
+    var im = $('ms-img'), src = p.img, safe = src && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(src);
+    if (safe) { im.src = src; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
+    scr.classList.toggle('hasimg', !!(p.img && /^assets\/[\w\-./]+$/.test(p.img)));
+    var pm = $('pm-img'), ps = $('pscreen');
+    if (pm) { var mok = p.imgM && /^assets\/[\w\-./]+$/.test(p.imgM); if (mok) { pm.src = p.imgM; pm.alt = 'Tampilan HP ' + p.title; pm.hidden = false; } else { pm.hidden = true; pm.removeAttribute('src'); } ps.classList.toggle('hasimg', !!mok); }
     $('now').textContent = p.title;
     if (!reduce) { scr.classList.remove('swap'); void scr.offsetWidth; scr.classList.add('swap'); }
     document.querySelectorAll('.tab').forEach(function (t, k) { t.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });

@@ -105,7 +105,7 @@ h1 em{font-style:normal;background:linear-gradient(120deg,var(--co),var(--cy));-
 
 /* menu */
 .menu{display:flex;align-items:center;gap:6px}
-.menu-btn,.menu-contact{display:none}
+.menu-btn,.nav .links .menu-contact{display:none}
 .menu-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--sl);color:var(--ox);cursor:pointer;align-items:center;justify-content:center;flex:none}
 .menu-btn svg{width:22px;height:22px}
 @media (max-width:760px){

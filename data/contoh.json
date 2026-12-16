@@ -1,182 +1,221 @@
 {
- "_catatan": "Gambar desain adalah contoh gaya untuk merek fiktif (dirender dari HTML/CSS). Ulasan di bawah ini DUMMY dan tidak ditampilkan di situs sampai diganti ulasan klien asli lalu dummy diubah menjadi false. Foto sebelum/sesudah memakai ilustrasi, bukan foto asli.",
- "dummy": true,
- "cats": [
-  {
-   "id": "all",
-   "label": "Semua"
-  },
-  {
-   "id": "cv",
-   "label": "CV dan lamaran"
-  },
-  {
-   "id": "logo",
-   "label": "Logo"
-  },
-  {
-   "id": "cetak",
-   "label": "Cetak"
-  },
-  {
-   "id": "sosmed",
-   "label": "Media sosial"
-  },
-  {
-   "id": "compro",
-   "label": "Compro"
-  },
-  {
-   "id": "foto",
-   "label": "Foto"
-  },
-  {
-   "id": "video",
-   "label": "Video"
-  }
- ],
- "items": [
-  {
-   "id": "cv-ats",
-   "cat": "cv",
-   "title": "CV Standar (ATS)",
-   "desc": "Satu halaman, rapi, terbaca sistem seleksi.",
-   "img": "assets/img/contoh/cv-ats.webp"
-  },
-  {
-   "id": "cv-kreatif",
-   "cat": "cv",
-   "title": "CV Kreatif",
-   "desc": "Sidebar berwarna dengan foto dan ikon.",
-   "img": "assets/img/contoh/cv-kreatif.webp"
-  },
-  {
-   "id": "surat-lamaran",
-   "cat": "cv",
-   "title": "Surat lamaran",
-   "desc": "Format resmi, siap dilampirkan bersama CV.",
-   "img": "assets/img/contoh/surat-lamaran.webp"
-  },
-  {
-   "id": "logo",
-   "cat": "logo",
-   "title": "Logo usaha",
-   "desc": "Empat arah gaya logo untuk usaha kecil.",
-   "img": "assets/img/contoh/logo.webp"
-  },
-  {
-   "id": "kartu-nama",
-   "cat": "cetak",
-   "title": "Kartu nama",
-   "desc": "Depan dan belakang, selaras dengan brand.",
-   "img": "assets/img/contoh/kartu-nama.webp"
-  },
-  {
-   "id": "spanduk",
-   "cat": "cetak",
-   "title": "Spanduk",
-   "desc": "Spanduk pembukaan usaha, siap cetak.",
-   "img": "assets/img/contoh/spanduk.webp"
-  },
-  {
-   "id": "x-banner",
-   "cat": "cetak",
-   "title": "X-banner",
-   "desc": "Banner berdiri untuk pameran dan toko.",
-   "img": "assets/img/contoh/x-banner.webp"
-  },
-  {
-   "id": "brosur",
-   "cat": "cetak",
-   "title": "Brosur lipat tiga",
-   "desc": "Daftar layanan, harga, dan tombol hubungi.",
-   "img": "assets/img/contoh/brosur.webp"
-  },
-  {
-   "id": "feed-ig",
-   "cat": "sosmed",
-   "title": "Feed Instagram",
-   "desc": "Satu tema warna agar profil terlihat rapi.",
-   "img": "assets/img/contoh/feed-ig.webp"
-  },
-  {
-   "id": "compro",
-   "cat": "compro",
-   "title": "Company profile",
-   "desc": "Sampul, layanan, dan tim dalam satu dokumen.",
-   "img": "assets/img/contoh/compro.webp"
-  },
-  {
-   "id": "edit-foto",
-   "cat": "foto",
-   "title": "Edit foto produk",
-   "desc": "Latar bersih, warna dan cahaya dirapikan.",
-   "img": "assets/img/contoh/edit-foto.webp"
-  },
-  {
-   "id": "video",
-   "cat": "video",
-   "title": "Video pendek",
-   "desc": "Reels dan TikTok dengan hook, teks, dan musik.",
-   "img": "assets/img/contoh/video.webp"
-  }
- ],
- "ulasan": [
-  {
-   "name": "Dina (contoh)",
-   "role": "Pencari kerja",
-   "cat": "cv",
-   "stars": 5,
-   "text": "Prosesnya cepat, CV-nya rapi dan langsung kupakai melamar."
-  },
-  {
-   "name": "Bagas (contoh)",
-   "role": "Fresh graduate",
-   "cat": "cv",
-   "stars": 5,
-   "text": "Dibantu dari nol, ada surat lamaran dan foto resmi sekalian. Praktis."
-  },
-  {
-   "name": "Warung Kopi Contoh",
-   "role": "Pemilik usaha",
-   "cat": "logo",
-   "stars": 5,
-   "text": "Logonya sederhana tapi gampang diingat. Revisi dilayani."
-  },
-  {
-   "name": "Toko Contoh Jaya",
-   "role": "Pemilik toko",
-   "cat": "cetak",
-   "stars": 5,
-   "text": "Spanduk dan brosurnya jelas dibaca dari jauh. File siap cetak."
-  },
-  {
-   "name": "Laundry Contoh",
-   "role": "Pemilik usaha",
-   "cat": "sosmed",
-   "stars": 5,
-   "text": "Feed Instagram jadi seragam. Pelanggan lebih mudah mengenali."
-  },
-  {
-   "name": "CV Contoh Bersama",
-   "role": "Kontraktor",
-   "cat": "compro",
-   "stars": 5,
-   "text": "Compro-nya langsung kami pakai untuk proposal tender."
-  },
-  {
-   "name": "Lina (contoh)",
-   "role": "Penjual online",
-   "cat": "foto",
-   "stars": 5,
-   "text": "Foto produk jadi bersih dan cerah, cocok untuk marketplace."
-  },
-  {
-   "name": "Rama (contoh)",
-   "role": "Kreator",
-   "cat": "video",
-   "stars": 5,
-   "text": "Videonya enak ditonton, teks dan musiknya pas."
-  }
- ]
+  "_catatan": "Gambar desain adalah contoh gaya untuk merek fiktif (dirender dari HTML/CSS). Ulasan di bawah ini DUMMY dan tidak ditampilkan di situs sampai diganti ulasan klien asli lalu dummy diubah menjadi false. Foto sebelum/sesudah memakai ilustrasi, bukan foto asli.",
+  "dummy": true,
+  "cats": [
+    {
+      "id": "all",
+      "label": "Semua"
+    },
+    {
+      "id": "cv",
+      "label": "CV dan lamaran"
+    },
+    {
+      "id": "logo",
+      "label": "Logo"
+    },
+    {
+      "id": "brand",
+      "label": "Brand"
+    },
+    {
+      "id": "cetak",
+      "label": "Cetak"
+    },
+    {
+      "id": "sosmed",
+      "label": "Media sosial"
+    },
+    {
+      "id": "compro",
+      "label": "Compro"
+    },
+    {
+      "id": "foto",
+      "label": "Foto"
+    },
+    {
+      "id": "video",
+      "label": "Video"
+    }
+  ],
+  "items": [
+    {
+      "id": "brand-serra",
+      "cat": "brand",
+      "title": "Serra Studio",
+      "desc": "Identitas studio kreatif: logotipe, tipografi, kartu nama, tote bag, mobil.",
+      "img": "assets/img/brand/serra.webp"
+    },
+    {
+      "id": "brand-aifesta-ui",
+      "cat": "brand",
+      "title": "AIFesta: konstruksi logo dan UI",
+      "desc": "Logotipe geometris, sistem warna, mockup situs, HP, dan komponen antarmuka.",
+      "img": "assets/img/brand/aif-ui.webp"
+    },
+    {
+      "id": "brand-aifesta-kartu",
+      "cat": "brand",
+      "title": "AIFesta: stationery dan merchandise",
+      "desc": "Kartu nama, presentasi A4, kaos, tote bag, dan tipografi.",
+      "img": "assets/img/brand/aif-kartu.webp"
+    },
+    {
+      "id": "brand-aifesta-redesain",
+      "cat": "brand",
+      "title": "AIFesta: identitas dan redesain",
+      "desc": "Hierarki merek, tipografi, warna, favicon, dan aplikasi pada kendaraan.",
+      "img": "assets/img/brand/aif-redesain.webp"
+    },
+    {
+      "id": "brand-santai",
+      "cat": "brand",
+      "title": "Santai Coffee",
+      "desc": "Brand guideline kedai kopi: logo, maskot, palet warna, kemasan, dan signage.",
+      "img": "assets/img/brand/santai.webp"
+    },
+    {
+      "id": "cv-ats",
+      "cat": "cv",
+      "title": "CV Standar (ATS)",
+      "desc": "Satu halaman, rapi, terbaca sistem seleksi.",
+      "img": "assets/img/contoh/cv-ats.webp"
+    },
+    {
+      "id": "cv-kreatif",
+      "cat": "cv",
+      "title": "CV Kreatif",
+      "desc": "Sidebar berwarna dengan foto dan ikon.",
+      "img": "assets/img/contoh/cv-kreatif.webp"
+    },
+    {
+      "id": "surat-lamaran",
+      "cat": "cv",
+      "title": "Surat lamaran",
+      "desc": "Format resmi, siap dilampirkan bersama CV.",
+      "img": "assets/img/contoh/surat-lamaran.webp"
+    },
+    {
+      "id": "logo",
+      "cat": "logo",
+      "title": "Logo usaha",
+      "desc": "Empat arah gaya logo untuk usaha kecil.",
+      "img": "assets/img/contoh/logo.webp"
+    },
+    {
+      "id": "kartu-nama",
+      "cat": "cetak",
+      "title": "Kartu nama",
+      "desc": "Depan dan belakang, selaras dengan brand.",
+      "img": "assets/img/contoh/kartu-nama.webp"
+    },
+    {
+      "id": "spanduk",
+      "cat": "cetak",
+      "title": "Spanduk",
+      "desc": "Spanduk pembukaan usaha, siap cetak.",
+      "img": "assets/img/contoh/spanduk.webp"
+    },
+    {
+      "id": "x-banner",
+      "cat": "cetak",
+      "title": "X-banner",
+      "desc": "Banner berdiri untuk pameran dan toko.",
+      "img": "assets/img/contoh/x-banner.webp"
+    },
+    {
+      "id": "brosur",
+      "cat": "cetak",
+      "title": "Brosur lipat tiga",
+      "desc": "Daftar layanan, harga, dan tombol hubungi.",
+      "img": "assets/img/contoh/brosur.webp"
+    },
+    {
+      "id": "feed-ig",
+      "cat": "sosmed",
+      "title": "Feed Instagram",
+      "desc": "Satu tema warna agar profil terlihat rapi.",
+      "img": "assets/img/contoh/feed-ig.webp"
+    },
+    {
+      "id": "compro",
+      "cat": "compro",
+      "title": "Company profile",
+      "desc": "Sampul, layanan, dan tim dalam satu dokumen.",
+      "img": "assets/img/contoh/compro.webp"
+    },
+    {
+      "id": "edit-foto",
+      "cat": "foto",
+      "title": "Edit foto produk",
+      "desc": "Latar bersih, warna dan cahaya dirapikan.",
+      "img": "assets/img/contoh/edit-foto.webp"
+    },
+    {
+      "id": "video",
+      "cat": "video",
+      "title": "Video pendek",
+      "desc": "Reels dan TikTok dengan hook, teks, dan musik.",
+      "img": "assets/img/contoh/video.webp"
+    }
+  ],
+  "ulasan": [
+    {
+      "name": "Dina (contoh)",
+      "role": "Pencari kerja",
+      "cat": "cv",
+      "stars": 5,
+      "text": "Prosesnya cepat, CV-nya rapi dan langsung kupakai melamar."
+    },
+    {
+      "name": "Bagas (contoh)",
+      "role": "Fresh graduate",
+      "cat": "cv",
+      "stars": 5,
+      "text": "Dibantu dari nol, ada surat lamaran dan foto resmi sekalian. Praktis."
+    },
+    {
+      "name": "Warung Kopi Contoh",
+      "role": "Pemilik usaha",
+      "cat": "logo",
+      "stars": 5,
+      "text": "Logonya sederhana tapi gampang diingat. Revisi dilayani."
+    },
+    {
+      "name": "Toko Contoh Jaya",
+      "role": "Pemilik toko",
+      "cat": "cetak",
+      "stars": 5,
+      "text": "Spanduk dan brosurnya jelas dibaca dari jauh. File siap cetak."
+    },
+    {
+      "name": "Laundry Contoh",
+      "role": "Pemilik usaha",
+      "cat": "sosmed",
+      "stars": 5,
+      "text": "Feed Instagram jadi seragam. Pelanggan lebih mudah mengenali."
+    },
+    {
+      "name": "CV Contoh Bersama",
+      "role": "Kontraktor",
+      "cat": "compro",
+      "stars": 5,
+      "text": "Compro-nya langsung kami pakai untuk proposal tender."
+    },
+    {
+      "name": "Lina (contoh)",
+      "role": "Penjual online",
+      "cat": "foto",
+      "stars": 5,
+      "text": "Foto produk jadi bersih dan cerah, cocok untuk marketplace."
+    },
+    {
+      "name": "Rama (contoh)",
+      "role": "Kreator",
+      "cat": "video",
+      "stars": 5,
+      "text": "Videonya enak ditonton, teks dan musiknya pas."
+    }
+  ]
 }

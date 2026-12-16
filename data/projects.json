@@ -1,5 +1,5 @@
 {
-  "_catatan": "Tambah karya baru dengan menyalin satu blok di bawah. cat: web | app | desain | video. status: live | dev | plan. Kolom url, repo, img boleh dikosongkan. img = path gambar, misalnya assets/img/ewoks.webp. short = nama pendek untuk tombol pilih layar di beranda (opsional).",
+  "_catatan": "Tambah karya baru dengan menyalin satu blok di bawah. cat: web | app | desain | video. status: live | dev | plan | done (selesai, bukan situs tayang). Kolom url, repo, img boleh dikosongkan. img = path gambar, misalnya assets/img/ewoks.webp. short = nama pendek untuk tombol pilih layar di beranda (opsional).",
   "items": [
     {
       "id": "ewoks",
@@ -16,6 +16,7 @@
       "url": "https://rdsptwn.github.io/EAProInvesting/",
       "repo": "",
       "img": "assets/img/ewoks.webp",
+      "imgM": "assets/img/ewoks-m.webp",
       "short": "EwoksAcademy"
     },
     {
@@ -47,6 +48,7 @@
       "url": "https://rdsptwn.github.io/AIFesta-LearnHub/#/",
       "repo": "",
       "img": "assets/img/learnhub.webp",
+      "imgM": "assets/img/learnhub-m.webp",
       "short": "LearnHub"
     },
     {
@@ -77,6 +79,51 @@
       "repo": "",
       "img": "",
       "short": "Kampus AI"
+    },
+    {
+      "id": "brand-aifesta",
+      "title": "AIFesta Digital Hub (identitas)",
+      "desc": "Logo, sistem warna, tipografi, mockup situs, stationery, dan merchandise.",
+      "cat": "desain",
+      "status": "done",
+      "tags": [
+        "Brand",
+        "Desain"
+      ],
+      "url": "",
+      "repo": "",
+      "img": "assets/img/brand/aif-ui.webp",
+      "short": "Brand AIFesta"
+    },
+    {
+      "id": "brand-serra",
+      "title": "Serra Studio (brand)",
+      "desc": "Identitas studio kreatif: logotipe, kartu nama, tote bag, dan mobil.",
+      "cat": "desain",
+      "status": "done",
+      "tags": [
+        "Brand",
+        "Desain"
+      ],
+      "url": "",
+      "repo": "",
+      "img": "assets/img/brand/serra.webp",
+      "short": "Serra Studio"
+    },
+    {
+      "id": "brand-santai",
+      "title": "Santai Coffee (brand)",
+      "desc": "Brand guideline kedai kopi: logo, maskot, palet, kemasan, dan signage.",
+      "cat": "desain",
+      "status": "done",
+      "tags": [
+        "Brand",
+        "Desain"
+      ],
+      "url": "",
+      "repo": "",
+      "img": "assets/img/brand/santai.webp",
+      "short": "Santai Coffee"
     }
   ]
 }

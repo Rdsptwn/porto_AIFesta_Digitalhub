@@ -89,3 +89,7 @@ Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasi
 Situs sekarang multi-halaman: `index.html` (hero, karya, ringkasan, kontak), `layanan.html` (layanan + contoh hasil), `harga.html` (harga + kalkulator), `maskot.html` (taman bermain + Fesa, Festi, Tido), `tentang.html`. Header dan footer disalin di tiap file HTML, jadi ubah menu di kelima file sekaligus. `assets/js/main.js` dipakai bersama dan semua bagiannya aman bila elemennya tidak ada di halaman itu.
 
 Warna ada di `assets/css/theme.css` (token terang dan gelap, dimuat setelah `style.css`). Pilihan mode disimpan di `localStorage` (`aif_theme`), awalnya mengikuti pengaturan perangkat. Monitor 3D dan taman bermain sengaja selalu bertema gelap (`data-theme="dark"`). `brand.html` memuat tema yang sama, tetapi swatch di dalamnya masih warna brand lama.
+
+## Mockup HP dan brand
+- Layar HP di hero memakai `imgM` di `data/projects.json` (`assets/img/ewoks-m.webp`, `learnhub-m.webp`). Itu tangkapan 390x844 dari salinan lokal repo, bukan dari situs yang tayang (situs tayang tidak bisa diakses dari lingkungan ini), jadi bisa sedikit beda dengan aslinya. Karya tanpa `imgM` menampilkan kerangka kosong.
+- Papan brand buatan sendiri ada di `assets/img/brand/` dan dipakai di Karya (status `done` = Selesai, bukan situs tayang), galeri Contoh hasil (kategori Brand), serta strip di Harga dan Tentang.
