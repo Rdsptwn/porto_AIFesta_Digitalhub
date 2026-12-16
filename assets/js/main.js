@@ -31,12 +31,14 @@
     if (host) links += '<a class="pc-host" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(host) + ' <span aria-hidden="true">↗</span></a>';
     if (safeUrl(p.repo)) links += '<a href="' + esc(p.repo) + '" target="_blank" rel="noopener noreferrer">Lihat kode</a>';
     var st = STATUS[p.status] || 'Rencana';
-    return '<article class="pc">' + img + '<div class="pc-body">' +
+    var sd = p.studi ? ' data-studi="' + esc(p.studi) + '"' : '';
+    var more = p.studi ? '<button type="button" class="pc-more" data-studi="' + esc(p.studi) + '">Lihat detail dan penjelasan</button>' : '';
+    return '<article class="pc"' + sd + '>' + img + '<div class="pc-body">' +
       '<div class="pc-top"><h3>' + esc(p.title) + '</h3><span class="badge ' + esc(p.status) + '">' + st + '</span></div>' +
       '<p class="pc-meta">' + esc(cap(CATLBL[p.cat] || p.cat || '')) + (p.tags && p.tags[0] && p.tags[0].toLowerCase() !== String(CATLBL[p.cat] || p.cat).toLowerCase() ? ' · ' + esc(p.tags[0]) : '') + '</p>' +
       '<p>' + esc(p.desc) + '</p>' +
       (tags ? '<ul class="tags" aria-label="Topik">' + tags + '</ul>' : '') +
-      (links ? '<div class="pc-links">' + links + '</div>' : '') + '</div></article>';
+      (links ? '<div class="pc-links">' + links + '</div>' : '') + more + '</div></article>';
   }
 
   function render() {
@@ -90,7 +92,8 @@
     F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
     function draw() {
       G.innerHTML = D.items.filter(function (x) { return cur === 'all' || x.cat === cur; }).map(function (x) {
-        return '<figure class="cx"><img src="' + esc(x.img) + '" alt="Contoh ' + esc(x.title) + '" loading="lazy" width="800" height="600">' +
+        var at = x.studi ? ' data-studi="' + esc(x.studi) + '"' : ' data-simple="' + esc(x.img) + '" data-t="' + esc(x.title) + '" data-d="' + esc(x.desc) + '"';
+        return '<figure class="cx" tabindex="0" role="button" aria-label="Buka ' + esc(x.title) + '"' + at + '><img src="' + esc(x.img) + '" alt="Contoh ' + esc(x.title) + '" loading="lazy" width="800" height="600">' +
           '<figcaption><b>' + esc(x.title) + '</b><span>' + esc(x.desc) + '</span></figcaption></figure>';
       }).join('');
       var R = $('ulasanG'), H = $('ulasanH');

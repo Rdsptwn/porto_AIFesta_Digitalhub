@@ -79,7 +79,8 @@
       "url": "",
       "repo": "",
       "img": "assets/img/brand/aif-ui.webp",
-      "short": "Brand AIFesta"
+      "short": "Brand AIFesta",
+      "studi": "aifesta"
     },
     {
       "id": "brand-serra",
@@ -94,7 +95,8 @@
       "url": "",
       "repo": "",
       "img": "assets/img/brand/serra.webp",
-      "short": "Serra Studio"
+      "short": "Serra Studio",
+      "studi": "serra"
     },
     {
       "id": "brand-santai",
@@ -109,7 +111,8 @@
       "url": "",
       "repo": "",
       "img": "assets/img/brand/santai.webp",
-      "short": "Santai Coffee"
+      "short": "Santai Coffee",
+      "studi": "santai"
     },
     {
       "id": "mtj",
@@ -125,7 +128,8 @@
       "url": "",
       "repo": "",
       "img": "assets/img/contoh/mtj-paket.webp",
-      "short": "PT Metal Trindo Jaya"
+      "short": "PT Metal Trindo Jaya",
+      "studi": "mtj"
     },
     {
       "id": "kautsar",
@@ -142,7 +146,8 @@
       "url": "",
       "repo": "",
       "img": "assets/img/contoh/ak-paket.webp",
-      "short": "PPMT Al Kautsar"
+      "short": "PPMT Al Kautsar",
+      "studi": "kautsar"
     }
   ]
 }

@@ -45,84 +45,96 @@
       "cat": "logo",
       "title": "Logo PT Metal Trindo Jaya",
       "desc": "Logo utama, versi gelap, satu warna, dan ikon.",
-      "img": "assets/img/contoh/mtj-logo.webp"
+      "img": "assets/img/contoh/mtj-logo.webp",
+      "studi": "mtj#1"
     },
     {
       "id": "mtj-kartu",
       "cat": "cetak",
       "title": "Kartu nama PT Metal Trindo Jaya",
       "desc": "Kartu nama sisi depan dan sisi dalam.",
-      "img": "assets/img/contoh/mtj-kartu.webp"
+      "img": "assets/img/contoh/mtj-kartu.webp",
+      "studi": "mtj#2"
     },
     {
       "id": "mtj-compro",
       "cat": "compro",
       "title": "Company profile PT Metal Trindo Jaya",
       "desc": "13 halaman: tentang, visi, misi, produk, dan mesin.",
-      "img": "assets/img/contoh/mtj-compro.webp"
+      "img": "assets/img/contoh/mtj-compro.webp",
+      "studi": "mtj#5"
     },
     {
       "id": "ak-banner",
       "cat": "cetak",
       "title": "Banner Haflah Attasyakur",
       "desc": "Banner acara PPMT Al Kautsar Tambun.",
-      "img": "assets/img/contoh/ak-banner.webp"
+      "img": "assets/img/contoh/ak-banner.webp",
+      "studi": "kautsar#1"
     },
     {
       "id": "ak-pin",
       "cat": "cetak",
       "title": "Pin Haflah Attasyakur",
       "desc": "Pin 5,8 cm dengan kartu kemasan.",
-      "img": "assets/img/contoh/ak-pin.webp"
+      "img": "assets/img/contoh/ak-pin.webp",
+      "studi": "kautsar#4"
     },
     {
       "id": "ak-sertifikat",
       "cat": "cetak",
       "title": "Sertifikat Haflah Attasyakur",
       "desc": "Sertifikat A4 lanskap (teks pada gambar hanya contoh).",
-      "img": "assets/img/contoh/ak-sertifikat.webp"
+      "img": "assets/img/contoh/ak-sertifikat.webp",
+      "studi": "kautsar#6"
     },
     {
       "id": "ak-souvenir",
       "cat": "brand",
       "title": "Souvenir PPMT Al Kautsar",
       "desc": "Totebag, mug, buku catatan, tali ID, dan stiker.",
-      "img": "assets/img/contoh/ak-souvenir.webp"
+      "img": "assets/img/contoh/ak-souvenir.webp",
+      "studi": "kautsar#8"
     },
     {
       "id": "brand-serra",
       "cat": "brand",
       "title": "Serra Studio",
       "desc": "Identitas studio kreatif: logotipe, tipografi, kartu nama, tote bag, mobil.",
-      "img": "assets/img/brand/serra.webp"
+      "img": "assets/img/brand/serra.webp",
+      "studi": "serra#0"
     },
     {
       "id": "brand-aifesta-ui",
       "cat": "brand",
       "title": "AIFesta: konstruksi logo dan UI",
       "desc": "Logotipe geometris, sistem warna, mockup situs, HP, dan komponen antarmuka.",
-      "img": "assets/img/brand/aif-ui.webp"
+      "img": "assets/img/brand/aif-ui.webp",
+      "studi": "aifesta#0"
     },
     {
       "id": "brand-aifesta-kartu",
       "cat": "brand",
       "title": "AIFesta: stationery dan merchandise",
       "desc": "Kartu nama, presentasi A4, kaos, tote bag, dan tipografi.",
-      "img": "assets/img/brand/aif-kartu.webp"
+      "img": "assets/img/brand/aif-kartu.webp",
+      "studi": "aifesta#1"
     },
     {
       "id": "brand-aifesta-redesain",
       "cat": "brand",
       "title": "AIFesta: identitas dan redesain",
       "desc": "Hierarki merek, tipografi, warna, favicon, dan aplikasi pada kendaraan.",
-      "img": "assets/img/brand/aif-redesain.webp"
+      "img": "assets/img/brand/aif-redesain.webp",
+      "studi": "aifesta#2"
     },
     {
       "id": "brand-santai",
       "cat": "brand",
       "title": "Santai Coffee",
       "desc": "Brand guideline kedai kopi: logo, maskot, palet warna, kemasan, dan signage.",
-      "img": "assets/img/brand/santai.webp"
+      "img": "assets/img/brand/santai.webp",
+      "studi": "santai#0"
     },
     {
       "id": "cv-ats",
