@@ -239,6 +239,56 @@
    ]
   },
   {
+   "id": "compro-dok",
+   "title": "Company profile PDF dan presentasi",
+   "note": "Compro dalam bentuk dokumen, tanpa situs. Cocok untuk proposal, tender, dan dikirim lewat WhatsApp atau email.",
+   "items": [
+    {
+     "name": "Compro PDF atau presentasi",
+     "price": 750000,
+     "from": true,
+     "unit": "sekali bayar",
+     "desc": "Satu format saja, PDF atau slide presentasi, memakai logo yang sudah ada.",
+     "bullets": [
+      "Sampai 10 halaman atau slide",
+      "Tata letak sesuai brand",
+      "Teks dan foto dari klien",
+      "2 kali revisi",
+      "Selesai 3 sampai 5 hari kerja"
+     ]
+    },
+    {
+     "name": "Compro + logo baru + mockup",
+     "price": 2000000,
+     "from": true,
+     "unit": "sekali bayar",
+     "pop": true,
+     "desc": "Untuk usaha yang belum punya logo. Satu paket dari logo sampai dokumen.",
+     "bullets": [
+      "Logo baru, 2 konsep",
+      "Warna dan huruf brand",
+      "Compro PDF atau presentasi sampai 12 halaman",
+      "Mockup kartu nama, seragam, dan papan nama",
+      "3 kali revisi"
+     ]
+    },
+    {
+     "name": "Compro lengkap",
+     "price": 3500000,
+     "from": true,
+     "unit": "sekali bayar",
+     "desc": "PDF dan presentasi sekaligus, plus panduan brand.",
+     "bullets": [
+      "Logo dan panduan brand",
+      "Compro PDF dan presentasi",
+      "Sampai 20 halaman",
+      "Mockup lengkap dan template media sosial",
+      "3 kali revisi"
+     ]
+    }
+   ]
+  },
+  {
    "id": "foto",
    "title": "Edit foto dan video",
    "note": "Foto produk, potret, dan konten pendek.",
