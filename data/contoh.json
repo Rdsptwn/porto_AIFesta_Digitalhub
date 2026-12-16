@@ -101,7 +101,7 @@
       "cat": "brand",
       "title": "Serra Studio",
       "desc": "Identitas studio kreatif: logotipe, tipografi, kartu nama, tote bag, mobil.",
-      "img": "assets/img/brand/serra.webp",
+      "img": "assets/img/brand/t-serra.webp",
       "studi": "serra#0"
     },
     {
@@ -109,7 +109,7 @@
       "cat": "brand",
       "title": "AIFesta: konstruksi logo dan UI",
       "desc": "Logotipe geometris, sistem warna, mockup situs, HP, dan komponen antarmuka.",
-      "img": "assets/img/brand/aif-ui.webp",
+      "img": "assets/img/brand/t-aif-ui.webp",
       "studi": "aifesta#0"
     },
     {
@@ -117,7 +117,7 @@
       "cat": "brand",
       "title": "AIFesta: stationery dan merchandise",
       "desc": "Kartu nama, presentasi A4, kaos, tote bag, dan tipografi.",
-      "img": "assets/img/brand/aif-kartu.webp",
+      "img": "assets/img/brand/t-aif-kartu.webp",
       "studi": "aifesta#1"
     },
     {
@@ -125,7 +125,7 @@
       "cat": "brand",
       "title": "AIFesta: identitas dan redesain",
       "desc": "Hierarki merek, tipografi, warna, favicon, dan aplikasi pada kendaraan.",
-      "img": "assets/img/brand/aif-redesain.webp",
+      "img": "assets/img/brand/t-aif-redesain.webp",
       "studi": "aifesta#2"
     },
     {
@@ -133,7 +133,7 @@
       "cat": "brand",
       "title": "Santai Coffee",
       "desc": "Brand guideline kedai kopi: logo, maskot, palet warna, kemasan, dan signage.",
-      "img": "assets/img/brand/santai.webp",
+      "img": "assets/img/brand/t-santai.webp",
       "studi": "santai#0"
     },
     {

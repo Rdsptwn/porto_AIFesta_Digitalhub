@@ -14,17 +14,19 @@
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Detail karya');
     box.innerHTML = '<div class="sd-bg" data-x></div><div class="sd-box"><button type="button" class="sd-close" data-x aria-label="Tutup">×</button>' +
       '<div class="sd-main"><div class="sd-stage"><button type="button" class="sd-nav sd-prev" aria-label="Halaman sebelumnya">‹</button><img class="sd-img" alt=""><button type="button" class="sd-nav sd-next" aria-label="Halaman berikutnya">›</button></div>' +
-      '<p class="sd-cap"></p><div class="sd-thumbs"></div></div>' +
+      '<p class="sd-hint">Klik gambar untuk memperbesar</p><p class="sd-cap"></p><div class="sd-thumbs"></div></div>' +
       '<aside class="sd-side"><h2 class="sd-title"></h2><p class="sd-sub"></p><div class="sd-why"></div><p class="sd-note"></p></aside></div>';
     document.body.appendChild(box);
     box.addEventListener('click', function (e) {
       if (e.target.closest('[data-x]')) return close();
       if (e.target.closest('.sd-prev')) return go(-1);
       if (e.target.closest('.sd-next')) return go(1);
-      var t = e.target.closest('.sd-th'); if (t) show(+t.getAttribute('data-i'));
+      var t = e.target.closest('.sd-th'); if (t) return show(+t.getAttribute('data-i'));
+      if (e.target.closest('.sd-img')) { var z = box.classList.toggle('zoom'); box.querySelector('.sd-stage').scrollTop = 0; box.querySelector('.sd-hint').textContent = z ? 'Klik gambar lagi untuk memperkecil' : 'Klik gambar untuk memperbesar'; }
     });
   }
   function show(i) {
+    box.classList.remove('zoom'); box.querySelector('.sd-hint').textContent = 'Klik gambar untuk memperbesar';
     var P = cur.pages; idx = (i + P.length) % P.length;
     var p = P[idx], im = box.querySelector('.sd-img');
     if (okImg(p.img)) { im.src = p.img; } im.alt = p.cap || cur.title;
