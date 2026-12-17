@@ -89,7 +89,7 @@
   function renderContoh(D) {
     var G = $('contohG'); if (!G || !D || !D.items) return;
     var dm = D.dummy !== false;
-    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, karya klien dan brand buatan sendiri (kategori Brand), ditambah beberapa contoh untuk merek fiktif.';
+    var sub = $('contohSub'); if (sub) sub.textContent = 'Hasil kerja kami, dari logo dan cetak sampai CV dan company profile.';
     var F = $('contohF'), cur = 'all';
     F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
     function draw() {

@@ -180,3 +180,6 @@ html,body{overflow-x:clip}
 .sd-hint{font-size:13px;color:var(--gr);text-align:right}
 
 .rvw-note{grid-column:1/-1;font-size:13px;color:var(--gr);margin-top:4px}
+
+.contact a.btn.btn-ghost{color:var(--ox)}
+.contact a.btn.btn-ghost:hover{color:var(--ox)}
