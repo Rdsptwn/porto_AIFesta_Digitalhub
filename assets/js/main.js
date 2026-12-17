@@ -75,13 +75,13 @@
     var ul = $('contact'), out = [];
     if (!ul) return;
     var wa = String(s.wa || '').replace(/\D/g, '');
-    if (wa) out.push('<li><a class="btn" href="https://wa.me/' + wa + '" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>');
-    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push('<li><a class="btn btn-ghost" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></li>');
+    function btn(label, href, title, ext) { return '<li><a class="btn" href="' + href + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' title="' + esc(title) + '">' + label + '</a></li>'; }
+    if (wa) out.push(btn('WhatsApp', 'https://wa.me/' + wa, 'WhatsApp', true));
+    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push(btn('Email', 'mailto:' + esc(s.email), s.email, false));
     var ig = String(s.instagram || '').replace(/[^\w.]/g, '');
+    if (ig) out.push(btn('Instagram', 'https://instagram.com/' + ig, '@' + ig, true));
     var li = /^https:\/\/(www\.)?linkedin\.com\/in\/[\w\-%]+\/?$/.test(String(s.linkedin || '')) ? s.linkedin : '';
-    if (li) out.push('<li><a class="btn btn-ghost" href="' + li + '" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>');
-    if (ig) out.push('<li><a class="btn btn-ghost" href="https://instagram.com/' + ig + '" target="_blank" rel="noopener noreferrer">@' + ig + '</a></li>');
-    if (s.kota) out.push('<li>' + esc(s.kota) + '</li>');
+    if (li) out.push(btn('LinkedIn', li, 'LinkedIn', true));
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';
   }
 
