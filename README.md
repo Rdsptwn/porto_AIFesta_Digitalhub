@@ -95,5 +95,6 @@ Warna ada di `assets/css/theme.css` (token terang dan gelap, dimuat setelah `sty
 - Papan brand buatan sendiri ada di `assets/img/brand/` dan dipakai di Karya (status `done` = Selesai, bukan situs tayang), galeri Contoh hasil (kategori Brand), serta strip di Harga dan Tentang.
 
 Karya klien (Des 2026): PT Metal Trindo Jaya dan PPMT Al Kautsar Tambun. Mockup dibuat dari file klien. Nomor HP, alamat, email, dan QR di kartu nama serta halaman kontak compro PT Metal Trindo Jaya sengaja diburamkan untuk tampilan publik. Teks nama peserta di sertifikat dan ID card hanya contoh.
+Ulasan klien (Ira, Uly, Adit, Niko) disusun dengan bantuan AI atas persetujuan klien; catatan itu tampil di situs (`ulasanNote` di data/contoh.json).
 
 Detail karya: klik kartu di Karya atau galeri Contoh hasil membuka jendela per halaman. Isi di `data/studi.json` (halaman, keterangan, penjelasan "kenapa desainnya begini") dan gambarnya di `assets/img/studi/`. Penjelasan ditulis dari tampilan hasil akhir; ubah di JSON jika niat desain aslinya berbeda. Logika di `assets/js/studi.js`.

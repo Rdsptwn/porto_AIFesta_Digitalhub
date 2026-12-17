@@ -89,7 +89,7 @@
   function renderContoh(D) {
     var G = $('contohG'); if (!G || !D || !D.items) return;
     var dm = D.dummy !== false;
-    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, sebagian brand buatan kami sendiri (kategori Brand), sebagian contoh untuk merek fiktif. Karya klien akan ditambahkan di sini.';
+    var sub = $('contohSub'); if (sub) sub.textContent = 'Contoh gaya hasil tiap layanan, karya klien dan brand buatan sendiri (kategori Brand), ditambah beberapa contoh untuk merek fiktif.';
     var F = $('contohF'), cur = 'all';
     F.innerHTML = D.cats.map(function (c) { return '<button type="button" class="chipbtn" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === 'all') + '">' + esc(c.label) + '</button>'; }).join('');
     function draw() {
@@ -100,11 +100,11 @@
       }).join('');
       var R = $('ulasanG'), H = $('ulasanH');
       if (dm) { if (R) R.innerHTML = ''; if (H) H.hidden = true; return; }
-      var rs = (D.ulasan || []).filter(function (r) { return cur === 'all' || r.cat === cur; });
+      var rs = (D.ulasan || []).filter(function (r) { return !r.cat || cur === 'all' || r.cat === cur; });
       if (!rs.length) rs = D.ulasan || [];
       R.innerHTML = rs.map(function (r) {
-        return '<blockquote class="rvw"><p class="rvw-st" aria-label="' + r.stars + ' dari 5 bintang">' + '★★★★★'.slice(0, r.stars) + '</p><p>' + esc(r.text) + '</p><footer><b>' + esc(r.name) + '</b> <span>' + esc(r.role) + '</span></footer></blockquote>';
-      }).join('');
+        return '<blockquote class="rvw">' + (r.stars ? '<p class="rvw-st" aria-label="' + r.stars + ' dari 5 bintang">' + '★★★★★'.slice(0, r.stars) + '</p>' : '') + '<p>' + esc(r.text) + '</p><footer><b>' + esc(r.name) + '</b> <span>' + esc(r.role) + '</span></footer></blockquote>';
+      }).join('') + (D.ulasanNote ? '<p class="rvw-note">' + esc(D.ulasanNote) + '</p>' : '');
     }
     F.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-c]'); if (!b) return; cur = b.getAttribute('data-c');

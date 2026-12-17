@@ -178,3 +178,5 @@ html,body{overflow-x:clip}
 .sd.zoom .sd-stage{display:block;overflow:auto}
 .sd.zoom .sd-nav{position:fixed}
 .sd-hint{font-size:13px;color:var(--gr);text-align:right}
+
+.rvw-note{grid-column:1/-1;font-size:13px;color:var(--gr);margin-top:4px}

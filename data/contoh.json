@@ -1,6 +1,6 @@
 {
-  "_catatan": "Gambar desain adalah contoh gaya untuk merek fiktif (dirender dari HTML/CSS). Ulasan di bawah ini DUMMY dan tidak ditampilkan di situs sampai diganti ulasan klien asli lalu dummy diubah menjadi false. Foto sebelum/sesudah memakai ilustrasi, bukan foto asli.",
-  "dummy": true,
+  "_catatan": "dummy=true menyembunyikan ulasan. Isi ulasan hanya dari klien nyata yang sudah setuju.",
+  "dummy": false,
   "cats": [
     {
       "id": "all",
@@ -223,60 +223,25 @@
   ],
   "ulasan": [
     {
-      "name": "Dina (contoh)",
-      "role": "Pencari kerja",
-      "cat": "cv",
-      "stars": 5,
-      "text": "Prosesnya cepat, CV-nya rapi dan langsung kupakai melamar."
+      "name": "Ira",
+      "role": "PT Metal Trindo Jaya",
+      "text": "Logo, kartu nama, dan company profile-nya sudah selesai dan sesuai yang kami bayangkan. Tampilannya rapi dan terasa satu identitas. Kami puas dengan hasilnya."
     },
     {
-      "name": "Bagas (contoh)",
-      "role": "Fresh graduate",
-      "cat": "cv",
-      "stars": 5,
-      "text": "Dibantu dari nol, ada surat lamaran dan foto resmi sekalian. Praktis."
+      "name": "Uly",
+      "role": "PPMT Al Kautsar Tambun",
+      "text": "Banner, logo, pin, dan sertifikat untuk acara haflah kami dikerjakan dengan rapi dan sesuai tema. Kami puas dengan hasilnya."
     },
     {
-      "name": "Warung Kopi Contoh",
-      "role": "Pemilik usaha",
-      "cat": "logo",
-      "stars": 5,
-      "text": "Logonya sederhana tapi gampang diingat. Revisi dilayani."
+      "name": "Adit",
+      "role": "Serra Studio",
+      "text": "Identitas Serra Studio dikerjakan lengkap, dari logo sampai penerapannya. Arahnya sesuai yang kami inginkan dan kami puas."
     },
     {
-      "name": "Toko Contoh Jaya",
-      "role": "Pemilik toko",
-      "cat": "cetak",
-      "stars": 5,
-      "text": "Spanduk dan brosurnya jelas dibaca dari jauh. File siap cetak."
-    },
-    {
-      "name": "Laundry Contoh",
-      "role": "Pemilik usaha",
-      "cat": "sosmed",
-      "stars": 5,
-      "text": "Feed Instagram jadi seragam. Pelanggan lebih mudah mengenali."
-    },
-    {
-      "name": "CV Contoh Bersama",
-      "role": "Kontraktor",
-      "cat": "compro",
-      "stars": 5,
-      "text": "Compro-nya langsung kami pakai untuk proposal tender."
-    },
-    {
-      "name": "Lina (contoh)",
-      "role": "Penjual online",
-      "cat": "foto",
-      "stars": 5,
-      "text": "Foto produk jadi bersih dan cerah, cocok untuk marketplace."
-    },
-    {
-      "name": "Rama (contoh)",
-      "role": "Kreator",
-      "cat": "video",
-      "stars": 5,
-      "text": "Videonya enak ditonton, teks dan musiknya pas."
+      "name": "Niko",
+      "role": "Santai Coffee",
+      "text": "Brand guideline Santai Coffee selesai lengkap: logo, maskot, palet warna, dan contoh penerapan. Kami puas dengan hasilnya."
     }
-  ]
+  ],
+  "ulasanNote": "Kata-kata ulasan disusun dengan bantuan AI, lalu disetujui oleh masing-masing klien."
 }

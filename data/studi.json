@@ -151,7 +151,7 @@
         "d": "Ornamen hijau hanya di sisi kiri, tengahnya lapang untuk nama peserta. Logo dibuat samar sebagai watermark agar tidak menabrak teks, dan ada garis tanda tangan di bawah."
       }
     ],
-    "note": "Teks nama peserta pada sertifikat dan kartu ID hanyalah contoh. Desain souvenir adalah konsep dari aset acara."
+    "note": "Teks nama peserta pada sertifikat hanya contoh. Souvenir adalah konsep dari aset acara, bukan produk yang sudah dicetak."
   },
   "aifesta": {
     "title": "AIFesta Digital Hub (identitas)",
@@ -201,7 +201,7 @@
         "d": "Logotipe dibuat dari huruf S yang tebal dan melengkung. Bentuk itu diulang sebagai pola dan ikon."
       }
     ],
-    "note": "Merek ini buatan sendiri, bukan pesanan klien."
+    "note": "Karya untuk klien (Serra Studio)."
   },
   "santai": {
     "title": "Santai Coffee",
@@ -222,6 +222,6 @@
         "d": "Maskot berkacamata memberi sifat santai pada merek, sesuai namanya, dan bisa dipakai di kemasan, stiker, dan media sosial."
       }
     ],
-    "note": "Merek ini buatan sendiri, bukan pesanan klien."
+    "note": "Karya untuk klien (Santai Coffee)."
   }
 }
