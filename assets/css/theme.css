@@ -183,3 +183,16 @@ html,body{overflow-x:clip}
 
 .contact a.btn.btn-ghost{color:var(--ox)}
 .contact a.btn.btn-ghost:hover{color:var(--ox)}
+
+/* Harga: angka besar tidak boleh keluar dari kartu */
+.pk{min-width:0;padding-left:22px;padding-right:22px}
+.pk-amt b{font-size:clamp(19px,1.75vw,24px);white-space:normal;overflow-wrap:anywhere}
+.pk ul{margin-bottom:20px}
+.pk-cmp{overflow-x:auto;margin:0 0 8px;border:1px solid var(--line);border-radius:14px}
+.pk-cmp table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+.pk-cmp th,.pk-cmp td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.pk-cmp thead th{font-weight:700;color:var(--ox)}
+.pk-cmp tbody tr:last-child td{border-bottom:0}
+.pk-cmp td:first-child{font-weight:600;color:var(--ox)}
+.pk-cmp .us{background:color-mix(in srgb,var(--co) 9%,transparent)}
+.cmp-src{font-size:13px;color:var(--gr);margin:10px 0 0}

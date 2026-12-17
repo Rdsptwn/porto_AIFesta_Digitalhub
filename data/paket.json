@@ -63,7 +63,10 @@
       "Sampai 5 halaman",
       "Galeri dan portofolio",
       "Formulir kontak dan Google Maps",
-      "SEO dasar",
+      "Tombol WhatsApp dan tautan media sosial",
+      "SEO dasar dan SSL",
+      "Panduan pemakaian (PDF)",
+      "Gratis perawatan 1 bulan",
       "3 kali revisi",
       "Selesai 7 sampai 10 hari kerja"
      ],
@@ -90,7 +93,7 @@
       ],
       [
        "Serah terima",
-       "File situs, panduan singkat, pelatihan admin 30 menit"
+       "File situs, panduan PDF, pelatihan admin 30 menit"
       ]
      ]
     },
@@ -102,9 +105,12 @@
      "desc": "Situs profil dengan animasi dan interaksi seperti situs AIFesta ini.",
      "bullets": [
       "Sampai 8 halaman",
-      "Animasi, maskot, dan elemen interaktif",
+      "Animasi dan elemen interaktif",
       "Blog atau berita",
       "Domain dan hosting tahun pertama gratis",
+      "Email dengan nama domain sendiri",
+      "Panduan PDF dan pelatihan admin 1 jam",
+      "Gratis perawatan 3 bulan",
       "3 kali revisi",
       "Selesai 10 sampai 14 hari kerja"
      ],
@@ -131,7 +137,7 @@
       ],
       [
        "Serah terima",
-       "File situs, panduan, pelatihan admin 1 jam"
+       "File situs, panduan PDF, pelatihan admin 1 jam"
       ]
      ]
     },
@@ -143,8 +149,9 @@
      "desc": "Toko online, sistem pemesanan, dashboard, atau aplikasi web.",
      "bullets": [
       "Dibahas lewat konsultasi",
-      "Harga menyesuaikan fitur",
-      "Tahap dan jadwal disepakati di awal"
+      "Harga sesuai fitur",
+      "Tahap dan jadwal disepakati di awal",
+      "Gratis perawatan 3 bulan"
      ],
      "detail": [
       [
@@ -700,6 +707,14 @@
    "desc": "Pasang dan ajarkan membaca laporannya."
   },
   {
+   "id": "maskot",
+   "group": "Web",
+   "name": "Maskot karakter untuk situs",
+   "price": 1000000,
+   "unit": "sekali bayar",
+   "desc": "Maskot buatan khusus yang tampil dan bergerak di situs. Di luar paket, dikerjakan setelah desain situs disetujui."
+  },
+  {
    "id": "copy",
    "group": "Web",
    "name": "Penulisan teks",
@@ -805,10 +820,12 @@
   }
  ],
  "aturan": [
+  "Pekerjaan dimulai setelah uang muka 50% dan bahan dari klien (teks, logo, foto) lengkap. Hari kerja dihitung sejak saat itu.",
+  "Pelunasan 50% setelah pekerjaan selesai dan sebelum file akhir atau situs diserahkan.",
+  "Jadwal dan jumlah halaman dituliskan di surat perjanjian sebelum mulai. Bahan yang terlambat dikirim menggeser jadwal, dan kami kabari kalau itu terjadi.",
   "Revisi adalah perbaikan di dalam brief awal (teks, warna, posisi, gambar). Jatah revisi tiap paket berlaku 14 hari setelah draf pertama dikirim.",
   "Perubahan di luar brief, seperti halaman atau fitur baru, dihitung sebagai pekerjaan tambahan sesuai daftar Tambahan.",
   "Perombakan total berarti mengganti konsep setelah desain disetujui, dihitung sebagian dari harga paket.",
-  "Pekerjaan dimulai setelah uang muka 50%. Pelunasan sebelum file akhir atau situs diserahkan.",
-  "Bahan yang terlambat dikirim bisa menggeser jadwal. Kami kabari kalau itu terjadi."
+  "Domain dan hosting yang gratis di tahun pertama diperpanjang di tahun berikutnya sesuai paket Domain dan hosting. Kamu boleh memindahkannya ke penyedia lain."
  ]
 }
