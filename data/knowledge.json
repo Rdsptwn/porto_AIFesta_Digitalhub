@@ -1,275 +1,309 @@
 {
- "_catatan": "Basis pengetahuan Fesa. Tiap entri: k = kata kunci (huruf kecil), a = jawaban. Jangan menulis data yang belum benar, misalnya harga atau kontak. Karya diambil otomatis dari projects.json dan kontak dari site.json.",
- "entries": [
-  {
-   "id": "siapa",
-   "k": [
-    "aifesta",
-    "digital hub",
-    "profil",
-    "perusahaan",
-    "kamu siapa",
-    "siapa kamu",
-    "siapa fesa",
-    "tentang kalian",
-    "tentang aifesta",
-    "fesa"
-   ],
-   "a": "Aku Fesa, kucing robot maskot AIFesta Digital Hub. AIFesta Digital Hub mengerjakan web, desain, dan karya kreatif. Nama AIFesta gabungan AI dan \"festa\", perayaan kecil setiap sebuah karya selesai dan dipakai orang. Digital Hub artinya satu tempat untuk semua prosesnya, dari ide sampai tayang.",
-   "links": [
+  "_catatan": "Basis pengetahuan Fesa. Tiap entri: k = kata kunci (huruf kecil), a = jawaban. Jangan menulis data yang belum benar, misalnya harga atau kontak. Karya diambil otomatis dari projects.json dan kontak dari site.json.",
+  "entries": [
     {
-     "t": "Bagian Tentang",
-     "u": "#tentang"
-    }
-   ]
-  },
-  {
-   "id": "layanan",
-   "k": [
-    "layanan",
-    "jasa",
-    "bisa bikin",
-    "bisa buat",
-    "menerima",
-    "service",
-    "bikin apa",
-    "kerjain apa",
-    "produk"
-   ],
-   "a": "Layanannya: pembuatan web (landing page, company profile, toko online, aplikasi web), desain (logo, identitas brand, spanduk, banner, brosur, kartu nama, feed Instagram), company profile PDF atau presentasi, CV dan surat lamaran, edit foto, dan edit video pendek. Rincian harga ada di bagian Harga.",
-   "links": [
-    {
-     "t": "Lihat layanan",
-     "u": "#layanan"
-    }
-   ]
-  },
-  {
-   "id": "alur",
-   "k": [
-    "cara kerja",
-    "alur",
-    "proses",
-    "tahap",
-    "langkah",
-    "gimana kerjanya",
-    "brief"
-   ],
-   "a": "Alurnya empat langkah. Brief: kamu ceritakan kebutuhan dan contoh yang kamu suka. Rancang: kami kirim rancangan untuk dicek. Bangun: rancangan yang disetujui dibuat jadi hasil jadi. Rilis: tayang, dites di HP, lalu diserahkan.",
-   "links": [
-    {
-     "t": "Cara kerja",
-     "u": "#layanan"
-    }
-   ]
-  },
-  {
-   "id": "harga",
-   "k": [
-    "harga",
-    "biaya",
-    "tarif",
-    "berapa",
-    "budget",
-    "murah",
-    "bayar",
-    "paket",
-    "langganan"
-   ],
-   "a": "Harga ada di bagian Harga di situs ini, dan harga \"mulai dari\" menyesuaikan kebutuhan. Contohnya: landing page mulai Rp 1.500.000, company profile web mulai Rp 3.500.000, logo mulai Rp 350.000, CV ATS Rp 15.000, edit foto mulai Rp 15.000 per foto. Tanya aku per layanan (misalnya \"harga logo\") untuk rinciannya. AIFesta LearnHub gratis dan tanpa akun.",
-   "links": [
-    {
-     "t": "Kontak",
-     "u": "#kontak"
-    }
-   ]
-  },
-  {
-   "id": "maskot",
-   "k": [
-    "maskot",
-    "tido",
-    "kucing",
-    "robot",
-    "karakter",
-    "mascot",
-    "festi",
-    "kancil",
-    "rusa"
-   ],
-   "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot EwoksAcademy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
-   "links": [
-    {
-     "t": "Fesa & Tido",
-     "u": "#duo"
+      "id": "siapa",
+      "k": [
+        "aifesta",
+        "digital hub",
+        "profil",
+        "perusahaan",
+        "kamu siapa",
+        "siapa kamu",
+        "siapa fesa",
+        "tentang kalian",
+        "tentang aifesta",
+        "fesa"
+      ],
+      "a": "Aku Fesa, kucing robot maskot AIFesta Digital Hub. AIFesta Digital Hub mengerjakan web, desain, dan karya kreatif. Nama AIFesta gabungan AI dan \"festa\", perayaan kecil setiap sebuah karya selesai dan dipakai orang. Digital Hub artinya satu tempat untuk semua prosesnya, dari ide sampai tayang.",
+      "links": [
+        {
+          "t": "Bagian Tentang",
+          "u": "#tentang"
+        }
+      ]
     },
     {
-     "t": "Lembar maskot",
-     "u": "brand.html"
-    }
-   ]
-  },
-  {
-   "id": "brand",
-   "k": [
-    "brand",
-    "warna",
-    "logo",
-    "font",
-    "huruf",
-    "identitas",
-    "panduan",
-    "palet",
-    "tipografi"
-   ],
-   "a": "Warna utama: Obsidian #0D1117, Pure Oxygen #F8FAFC, Cobalt #0052FF, Cyan #00E5FF, dan Graphite #8994A5. Huruf: Unbounded 700 untuk wordmark dan judul, Montserrat untuk teks, JetBrains Mono untuk label. Logonya huruf F miring. Panduan lengkap ada di halaman brand.",
-   "links": [
+      "id": "layanan",
+      "k": [
+        "layanan",
+        "jasa",
+        "bisa bikin",
+        "bisa buat",
+        "menerima",
+        "service",
+        "bikin apa",
+        "kerjain apa",
+        "produk"
+      ],
+      "a": "Layanannya: pembuatan web (landing page, company profile, toko online, aplikasi web), desain (logo, identitas brand, spanduk, banner, brosur, kartu nama, feed Instagram), company profile PDF atau presentasi, CV dan surat lamaran, edit foto, dan edit video pendek. Rincian harga ada di bagian Harga.",
+      "links": [
+        {
+          "t": "Lihat layanan",
+          "u": "#layanan"
+        }
+      ]
+    },
     {
-     "t": "Panduan brand",
-     "u": "brand.html"
-    }
-   ]
-  },
-  {
-   "id": "teknis",
-   "k": [
-    "teknologi",
-    "teknologi apa",
-    "dibuat pakai",
-    "stack",
-    "framework",
-    "hosting",
-    "html",
-    "javascript",
-    "three",
-    "github pages",
-    "css"
-   ],
-   "a": "Situs ini statis: HTML, CSS, dan JavaScript biasa tanpa build, data di berkas JSON, tayang lewat GitHub Pages. Adegan 3D monitor dibuat dengan CSS 3D tanpa library.",
-   "links": []
-  },
-  {
-   "id": "ai",
-   "k": [
-    "pakai ai",
-    "dibuat ai",
-    "dikerjakan ai",
-    "buatan ai",
-    "kecerdasan buatan",
-    "bantuan ai"
-   ],
-   "a": "Karya di sini dikerjakan dengan bantuan AI. Statusnya selalu ditulis apa adanya: yang tayang ditandai Tayang, yang masih jalan ditandai Dikerjakan, yang baru ide ditandai Rencana.",
-   "links": [
+      "id": "alur",
+      "k": [
+        "cara kerja",
+        "alur",
+        "proses",
+        "tahap",
+        "langkah",
+        "gimana kerjanya",
+        "brief"
+      ],
+      "a": "Alurnya empat langkah. Brief: kamu ceritakan kebutuhan dan contoh yang kamu suka. Rancang: kami kirim rancangan untuk dicek. Bangun: rancangan yang disetujui dibuat jadi hasil jadi. Rilis: tayang, dites di HP, lalu diserahkan.",
+      "links": [
+        {
+          "t": "Cara kerja",
+          "u": "#layanan"
+        }
+      ]
+    },
     {
-     "t": "Karya",
-     "u": "#karya"
-    }
-   ]
-  },
-  {
-   "id": "ewoks-fitur",
-   "k": [
-    "ewoks fitur",
-    "fitur ewoks",
-    "isi ewoks",
-    "ewoks bisa apa",
-    "ewoks ngapain",
-    "saham",
-    "investasi",
-    "ihsg",
-    "konglomerat",
-    "watchlist",
-    "bot rekomendasi",
-    "kalkulator",
-    "jurnal",
-    "ipo",
-    "fundamental"
-   ],
-   "a": "EwoksAcademy adalah situs edukasi investasi saham Indonesia. Isinya antara lain peta konglomerat, rekomendasi bot yang dihitung dari candle, watchlist, kalkulator posisi dan pensiun, jurnal trading, data IPO dan fundamental, serta data pasar yang diperbarui otomatis. Sifatnya edukasi, bukan rekomendasi investasi.",
-   "links": [
+      "id": "harga",
+      "k": [
+        "harga",
+        "biaya",
+        "tarif",
+        "berapa",
+        "budget",
+        "murah",
+        "bayar",
+        "paket",
+        "langganan"
+      ],
+      "a": "Harga ada di bagian Harga di situs ini, dan harga \"mulai dari\" menyesuaikan kebutuhan. Contohnya: landing page mulai Rp 1.500.000, company profile web mulai Rp 3.500.000, logo mulai Rp 350.000, CV ATS Rp 15.000, edit foto mulai Rp 15.000 per foto. Tanya aku per layanan (misalnya \"harga logo\") untuk rinciannya. AIFesta LearnHub gratis dan tanpa akun.",
+      "links": [
+        {
+          "t": "Kontak",
+          "u": "#kontak"
+        }
+      ]
+    },
     {
-     "t": "Buka EwoksAcademy",
-     "u": "https://rdsptwn.github.io/EAProInvesting/"
-    }
-   ]
-  },
-  {
-   "id": "saran",
-   "k": [
-    "saham apa",
-    "beli",
-    "jual",
-    "cuan",
-    "untung",
-    "saran investasi",
-    "rekomendasi saham"
-   ],
-   "a": "Aku tidak bisa kasih saran beli atau jual saham. EwoksAcademy sendiri bersifat edukasi, bukan rekomendasi investasi. Kalau mau belajar caranya membaca data pasar, silakan coba EwoksAcademy.",
-   "links": [
+      "id": "maskot",
+      "k": [
+        "maskot",
+        "tido",
+        "kucing",
+        "robot",
+        "karakter",
+        "mascot",
+        "festi",
+        "kancil",
+        "rusa"
+      ],
+      "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot EwoksAcademy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
+      "links": [
+        {
+          "t": "Fesa & Tido",
+          "u": "#duo"
+        },
+        {
+          "t": "Lembar maskot",
+          "u": "brand.html"
+        }
+      ]
+    },
     {
-     "t": "Buka EwoksAcademy",
-     "u": "https://rdsptwn.github.io/EAProInvesting/"
-    }
-   ]
-  },
-  {
-   "id": "learnhub-fitur",
-   "k": [
-    "learnhub",
-    "latihan soal",
-    "soal",
-    "cpns",
-    "skd",
-    "bumn",
-    "toefl",
-    "psikotes",
-    "kraepelin",
-    "cv ats",
-    "belajar",
-    "ujian",
-    "tk",
-    "sd",
-    "smp",
-    "sma",
-    "smk"
-   ],
-   "a": "AIFesta LearnHub adalah situs latihan soal gratis tanpa akun, dari TK sampai tes kerja. Isinya latihan per kelas, simulasi CPNS (SKD TWK, TIU, TKP), tes BUMN, psikotes, TOEFL, pembuat CV ATS, simulator Kraepelin, dan taman bermain untuk anak TK dan SD. Maskotnya Festi si Kancil.",
-   "links": [
+      "id": "brand",
+      "k": [
+        "brand",
+        "warna",
+        "logo",
+        "font",
+        "huruf",
+        "identitas",
+        "panduan",
+        "palet",
+        "tipografi"
+      ],
+      "a": "Warna utama: Obsidian #0D1117, Pure Oxygen #F8FAFC, Cobalt #0052FF, Cyan #00E5FF, dan Graphite #8994A5. Huruf: Unbounded 700 untuk wordmark dan judul, Montserrat untuk teks, JetBrains Mono untuk label. Logonya huruf F miring. Panduan lengkap ada di halaman brand.",
+      "links": [
+        {
+          "t": "Panduan brand",
+          "u": "brand.html"
+        }
+      ]
+    },
     {
-     "t": "Buka LearnHub",
-     "u": "https://rdsptwn.github.io/AIFesta-LearnHub/#/"
-    }
-   ]
-  },
-  {
-   "id": "kontak",
-   "k": [
-    "kontak",
-    "hubungi",
-    "whatsapp",
-    "wa",
-    "email",
-    "instagram",
-    "telepon",
-    "pesan",
-    "alamat",
-    "lokasi",
-    "kota",
-    "order",
-    "pesan jasa",
-    "mulai",
-    "menghubungi",
-    "dihubungi",
-    "nomor",
-    "no hp"
-   ],
-   "a": "@kontak",
-   "links": [
+      "id": "teknis",
+      "k": [
+        "teknologi",
+        "teknologi apa",
+        "dibuat pakai",
+        "stack",
+        "framework",
+        "hosting",
+        "html",
+        "javascript",
+        "three",
+        "github pages",
+        "css"
+      ],
+      "a": "Situs ini statis: HTML, CSS, dan JavaScript biasa tanpa build, data di berkas JSON, tayang lewat GitHub Pages. Adegan 3D monitor dibuat dengan CSS 3D tanpa library.",
+      "links": []
+    },
     {
-     "t": "Bagian kontak",
-     "u": "#kontak"
+      "id": "ai",
+      "k": [
+        "pakai ai",
+        "dibuat ai",
+        "dikerjakan ai",
+        "buatan ai",
+        "kecerdasan buatan",
+        "bantuan ai"
+      ],
+      "a": "Karya di sini dikerjakan dengan bantuan AI. Statusnya selalu ditulis apa adanya: yang tayang ditandai Tayang, yang masih jalan ditandai Dikerjakan, yang baru ide ditandai Rencana.",
+      "links": [
+        {
+          "t": "Karya",
+          "u": "#karya"
+        }
+      ]
+    },
+    {
+      "id": "ewoks-fitur",
+      "k": [
+        "ewoks fitur",
+        "fitur ewoks",
+        "isi ewoks",
+        "ewoks bisa apa",
+        "ewoks ngapain",
+        "saham",
+        "investasi",
+        "ihsg",
+        "konglomerat",
+        "watchlist",
+        "bot rekomendasi",
+        "kalkulator",
+        "jurnal",
+        "ipo",
+        "fundamental"
+      ],
+      "a": "EwoksAcademy adalah situs edukasi investasi saham Indonesia. Isinya antara lain peta konglomerat, rekomendasi bot yang dihitung dari candle, watchlist, kalkulator posisi dan pensiun, jurnal trading, data IPO dan fundamental, serta data pasar yang diperbarui otomatis. Sifatnya edukasi, bukan rekomendasi investasi.",
+      "links": [
+        {
+          "t": "Buka EwoksAcademy",
+          "u": "https://rdsptwn.github.io/EAProInvesting/"
+        }
+      ]
+    },
+    {
+      "id": "saran",
+      "k": [
+        "saham apa",
+        "beli",
+        "jual",
+        "cuan",
+        "untung",
+        "saran investasi",
+        "rekomendasi saham"
+      ],
+      "a": "Aku tidak bisa kasih saran beli atau jual saham. EwoksAcademy sendiri bersifat edukasi, bukan rekomendasi investasi. Kalau mau belajar caranya membaca data pasar, silakan coba EwoksAcademy.",
+      "links": [
+        {
+          "t": "Buka EwoksAcademy",
+          "u": "https://rdsptwn.github.io/EAProInvesting/"
+        }
+      ]
+    },
+    {
+      "id": "learnhub-fitur",
+      "k": [
+        "learnhub",
+        "latihan soal",
+        "soal",
+        "cpns",
+        "skd",
+        "bumn",
+        "toefl",
+        "psikotes",
+        "kraepelin",
+        "cv ats",
+        "belajar",
+        "ujian",
+        "tk",
+        "sd",
+        "smp",
+        "sma",
+        "smk"
+      ],
+      "a": "AIFesta LearnHub adalah situs latihan soal gratis tanpa akun, dari TK sampai tes kerja. Isinya latihan per kelas, simulasi CPNS (SKD TWK, TIU, TKP), tes BUMN, psikotes, TOEFL, pembuat CV ATS, simulator Kraepelin, dan taman bermain untuk anak TK dan SD. Maskotnya Festi si Kancil.",
+      "links": [
+        {
+          "t": "Buka LearnHub",
+          "u": "https://rdsptwn.github.io/AIFesta-LearnHub/#/"
+        }
+      ]
+    },
+    {
+      "id": "kontak",
+      "k": [
+        "kontak",
+        "hubungi",
+        "whatsapp",
+        "wa",
+        "email",
+        "instagram",
+        "telepon",
+        "pesan",
+        "alamat",
+        "lokasi",
+        "kota",
+        "order",
+        "pesan jasa",
+        "mulai",
+        "menghubungi",
+        "dihubungi",
+        "nomor",
+        "no hp"
+      ],
+      "a": "@kontak",
+      "links": [
+        {
+          "t": "Bagian kontak",
+          "u": "#kontak"
+        }
+      ]
+    },
+    {
+      "id": "contoh-karya",
+      "k": [
+        "pernah bikin apa",
+        "pernah buat apa",
+        "pernah bikin",
+        "karya apa",
+        "hasil karya",
+        "contoh karya",
+        "portofolio",
+        "porto",
+        "hasil kerja",
+        "pernah bikin",
+        "klien",
+        "metal trindo",
+        "al kautsar",
+        "kautsar",
+        "souvenir",
+        "pin",
+        "sertifikat",
+        "brand"
+      ],
+      "a": "Beberapa karya yang sudah selesai: paket identitas PT Metal Trindo Jaya (logo, kartu nama, company profile 13 halaman) dan paket acara PPMT Al Kautsar Tambun (banner, logo, pin, sertifikat, souvenir). Ada juga papan brand buatan sendiri: AIFesta Digital Hub, Serra Studio, dan Santai Coffee. Klik kartunya untuk melihat per halaman beserta penjelasan desainnya.",
+      "links": [
+        {
+          "t": "Lihat karya",
+          "u": "#karya"
+        },
+        {
+          "t": "Contoh hasil",
+          "u": "#contoh"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
