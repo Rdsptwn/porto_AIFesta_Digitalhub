@@ -78,6 +78,8 @@
     if (wa) out.push('<li><a class="btn" href="https://wa.me/' + wa + '" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>');
     if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push('<li><a class="btn btn-ghost" href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></li>');
     var ig = String(s.instagram || '').replace(/[^\w.]/g, '');
+    var li = /^https:\/\/(www\.)?linkedin\.com\/in\/[\w\-%]+\/?$/.test(String(s.linkedin || '')) ? s.linkedin : '';
+    if (li) out.push('<li><a class="btn btn-ghost" href="' + li + '" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>');
     if (ig) out.push('<li><a class="btn btn-ghost" href="https://instagram.com/' + ig + '" target="_blank" rel="noopener noreferrer">@' + ig + '</a></li>');
     if (s.kota) out.push('<li>' + esc(s.kota) + '</li>');
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';

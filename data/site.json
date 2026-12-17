@@ -1,8 +1,9 @@
 {
-  "_catatan": "Isi kontak yang mau ditampilkan. Kolom yang kosong tidak ditampilkan di situs. wa = nomor tanpa tanda plus, contoh 628123456789. instagram = nama akun tanpa @. chatApi = alamat Worker Fesa (opsional, lihat worker/README.md). Kosong = Fesa menjawab dari data situs tanpa AI.",
+  "_catatan": "Isi kontak yang mau ditampilkan. Kolom yang kosong tidak ditampilkan di situs. wa = nomor tanpa tanda plus, contoh 628123456789. instagram = nama akun tanpa @. chatApi = alamat Worker Fesa (opsional, lihat worker/README.md). Kosong = Fesa menjawab dari data situs tanpa AI. linkedin = alamat profil lengkap (https://...).",
   "email": "",
   "wa": "6285881837810",
-  "instagram": "",
+  "instagram": "rdsptwn",
   "kota": "",
-  "chatApi": ""
+  "chatApi": "",
+  "linkedin": "https://www.linkedin.com/in/rakaditya-septiawan-b26789131"
 }

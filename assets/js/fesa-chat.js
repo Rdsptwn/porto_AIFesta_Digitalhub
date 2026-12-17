@@ -26,6 +26,7 @@
     if (s.wa) o.push('WhatsApp ' + s.wa);
     if (s.email) o.push('email ' + s.email);
     if (s.instagram) o.push('Instagram @' + s.instagram);
+    if (s.linkedin) o.push('LinkedIn ' + s.linkedin);
     if (s.kota) o.push('berbasis di ' + s.kota);
     return o.length ? 'Kamu bisa hubungi kami lewat ' + o.join(', ') + '.' : 'Kontak resmi belum diisi di situs ini, jadi aku belum bisa kasih nomor atau email. Aku tidak mau mengarang. Coba cek lagi nanti di bagian Kontak.';
   }
