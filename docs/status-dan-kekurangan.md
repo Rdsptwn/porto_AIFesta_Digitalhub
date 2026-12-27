@@ -30,7 +30,7 @@ Diperiksa 27 Des 2026 pada commit `8460f74` (branch main). Yang tertulis "sudah"
 
 ## Catatan
 - Template surat perjanjian belum ditinjau pengacara; klausul pembatalan, hak cipta, dan penyelesaian perselisihan adalah usulan umum.
-- Kartu Karya sekarang 8 item: Ewoks, LearnHub, Kampus AIFesta, 4 karya brand/klien, dan MTJ serta Al Kautsar (RW SUPER dihapus).
+- Kartu Karya sekarang 8 item: Ewoks, LearnHub, Kampus AIFesta, tiga brand (AIFesta, Serra, Santai), serta MTJ dan Al Kautsar (RW SUPER dihapus).
 
 ## Belum dites
 Safari, Firefox, HP asli, dan pratinjau og:image di WhatsApp atau Facebook. Audit pembaca layar juga belum.
