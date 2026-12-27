@@ -201,3 +201,20 @@ html,body{overflow-x:clip}
 .calc-n-b{margin:14px 0 0}
 #aturanRevisi,#aturanBayar,#paketNote{margin-top:12px}
 @media (max-width:860px){.ad-q0{display:none}.calc-s{order:0}}
+
+/* strip CV di depan */
+.cx img{object-fit:cover;object-position:top}
+.cvs-m{overflow:hidden;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.cvs-t{display:flex;width:max-content;animation:cvs calc(var(--n,10)*4s) linear infinite}
+.cvs-m:hover .cvs-t,.cvs-m:focus-within .cvs-t{animation-play-state:paused}
+.cvs-s{display:flex;gap:16px;padding-right:16px;flex:none}
+.cvs-i{margin:0;width:210px;flex:none;cursor:pointer;border-radius:12px;overflow:hidden;background:var(--sl);border:1px solid var(--line)}
+.cvs-i img{display:block;width:100%;height:auto;aspect-ratio:210/297;object-fit:cover;object-position:top}
+.cvs-i figcaption{padding:8px 12px 10px;font-size:13px;font-weight:600;color:var(--ox)}
+.cvs-i:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+@keyframes cvs{to{transform:translateX(-50%)}}
+@media (max-width:560px){.cvs-i{width:160px}}
+@media (prefers-reduced-motion:reduce){.cvs-t{animation:none;width:auto}.cvs-m{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.cvs-s[data-dup]{display:none}}
+.duo-a img{display:block;margin:0 auto;width:100%;max-width:96px;height:auto;image-rendering:pixelated}
+.duo-a a{display:block;border-radius:12px}.duo-a a:focus-visible{outline:3px solid var(--co);outline-offset:4px}
+@media(max-width:760px){.duo{grid-template-columns:repeat(2,1fr);row-gap:22px}.duo-a img{max-width:80px}}

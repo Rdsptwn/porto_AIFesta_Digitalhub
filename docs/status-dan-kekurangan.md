@@ -34,3 +34,8 @@ Diperiksa 27 Des 2026 pada commit `8460f74` (branch main). Yang tertulis "sudah"
 
 ## Belum dites
 Safari, Firefox, HP asli, dan pratinjau og:image di WhatsApp atau Facebook. Audit pembaca layar juga belum.
+
+## Update 27 Des 2026 (malam)
+- Selesai: revisi 26 poin (commit a136fe7); 10 CV klien (11 halaman) dengan data diri diburamkan, tampil sebagai strip geser di halaman depan, galeri "CV dan lamaran", modal detail, dan 10 ulasan atas nama klien; Ayu (Humas Kampus AIFesta) jadi maskot ke-4 di maskot.html dan tentang.html.
+- Perlu dari kamu: konfirmasi izin tertulis tiap klien CV beserta kalimat ulasannya (teks ulasan ditulis oleh AI, tanpa klaim hasil seperti "diterima kerja"); teks TENTANG asli (kirim lewat paste atau file .txt); kata-kata tombol WhatsApp (poin 14); fungsi file Identitas_Brand_AIFESTA_Digital_Hub.pdf.
+- Catatan: gambar Ayu dirender dari sprite piksel di kode game Kampus (warna kulit dan rambut mengikuti kode, bukan ilustrasi resmi). Belum dites di Safari, Firefox, dan HP asli.

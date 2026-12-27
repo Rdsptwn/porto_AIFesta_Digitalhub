@@ -221,7 +221,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--cy)}
 }
 
 /* kolaborasi maskot */
-.duo{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:end;background:var(--sl);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+.duo{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:end;background:var(--sl);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
 .duo-c{margin:0;text-align:center}
 .duo-c>svg{width:100%;max-width:190px;height:auto;overflow:visible;transition:transform .3s}
 .duo-c figcaption{font-family:var(--head);font-size:15px;margin-top:6px}

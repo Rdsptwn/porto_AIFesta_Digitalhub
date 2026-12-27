@@ -137,6 +137,96 @@
       "studi": "santai#0"
     },
     {
+      "id": "cv-alan",
+      "cat": "cv",
+      "title": "CV Alan S.",
+      "desc": "Operator Produksi. Desain dengan foto bulat dan blok warna lembut.",
+      "img": "assets/img/studi/cv/alan-0-t.webp",
+      "studi": "cv#0",
+      "strip": true
+    },
+    {
+      "id": "cv-dede-ats",
+      "cat": "cv",
+      "title": "CV Dede Y.",
+      "desc": "Branch Manager (versi ATS). Satu kolom, teks polos, dan urutan bagian baku, supaya mudah dibaca sistem pelamar kerja (ATS).",
+      "img": "assets/img/studi/cv/dede-ats-0-t.webp",
+      "studi": "cv#1",
+      "strip": true
+    },
+    {
+      "id": "cv-dede-non",
+      "cat": "cv",
+      "title": "CV Dede Y.",
+      "desc": "Branch Manager (versi non-ATS). Isi yang sama dalam tampilan berdesain: kolom samping berwarna dan foto bulat.",
+      "img": "assets/img/studi/cv/dede-non-0-t.webp",
+      "studi": "cv#2",
+      "strip": true
+    },
+    {
+      "id": "cv-diah",
+      "cat": "cv",
+      "title": "CV Diah N.",
+      "desc": "Operator Produksi (Assembling). Kolom samping biru dengan foto di atas, lalu pengalaman dan pendidikan di kolom utama.",
+      "img": "assets/img/studi/cv/diah-0-t.webp",
+      "studi": "cv#3",
+      "strip": true
+    },
+    {
+      "id": "cv-johnson",
+      "cat": "cv",
+      "title": "CV Johnson A.",
+      "desc": "Purchasing dan Admin. CV dua halaman berbahasa Inggris dengan ikon per bagian dan blok keahlian berwarna hijau.",
+      "img": "assets/img/studi/cv/johnson-0-t.webp",
+      "studi": "cv#4",
+      "strip": true
+    },
+    {
+      "id": "cv-khisni",
+      "cat": "cv",
+      "title": "CV Khisni M.",
+      "desc": "Operator Produksi. Latar sudut abu-abu, foto di kolom kiri, pendidikan dan pengalaman di kolom kanan.",
+      "img": "assets/img/studi/cv/khisni-0-t.webp",
+      "studi": "cv#6",
+      "strip": true
+    },
+    {
+      "id": "cv-fathur",
+      "cat": "cv",
+      "title": "CV Fathur R.",
+      "desc": "Operator Produksi. Kolom samping biru-abu dengan foto bulat.",
+      "img": "assets/img/studi/cv/fathur-0-t.webp",
+      "studi": "cv#7",
+      "strip": true
+    },
+    {
+      "id": "cv-nurul",
+      "cat": "cv",
+      "title": "CV Nurul H.",
+      "desc": "Akuntansi dan Operator Produksi. Kelir ungu-magenta dengan foto bulat.",
+      "img": "assets/img/studi/cv/nurul-0-t.webp",
+      "studi": "cv#8",
+      "strip": true
+    },
+    {
+      "id": "cv-rikeu",
+      "cat": "cv",
+      "title": "CV Rikeu N.",
+      "desc": "Operator Produksi. Foto besar di kolom kiri, kolom kontak biru tua, dan teks utama yang lega.",
+      "img": "assets/img/studi/cv/rikeu-0-t.webp",
+      "studi": "cv#9",
+      "strip": true
+    },
+    {
+      "id": "cv-rio",
+      "cat": "cv",
+      "title": "CV Rio S.",
+      "desc": "Operator dan Helper. Header foto gedung dengan foto bulat, lalu profil, keahlian, dan pengalaman dalam satu halaman.",
+      "img": "assets/img/studi/cv/rio-0-t.webp",
+      "studi": "cv#10",
+      "strip": true
+    },
+    {
       "id": "cv-ats",
       "cat": "cv",
       "title": "CV Standar (ATS)",
@@ -241,6 +331,66 @@
       "name": "Niko",
       "role": "Santai Coffee",
       "text": "Santai Coffee jadi punya karakter. Maskotnya lucu, warnanya pas, panduan mereknya jelas. Terima kasih!"
+    },
+    {
+      "name": "Alan S.",
+      "role": "CV, Operator Produksi",
+      "text": "Hasilnya rapi dan enak dibaca. Foto dan susunan pengalamannya pas, jadi CV saya terlihat serius untuk melamar kerja pabrik dan gudang.",
+      "cat": "cv"
+    },
+    {
+      "name": "Dede Y.",
+      "role": "CV, Branch Manager (versi ATS)",
+      "text": "Saya dapat dua versi, satu untuk sistem ATS dan satu yang berdesain. Penjelasannya jelas kapan memakai yang mana. Sangat membantu.",
+      "cat": "cv"
+    },
+    {
+      "name": "Dede Y.",
+      "role": "CV, Branch Manager (versi non-ATS)",
+      "text": "Isi CV sama persis dengan versi ATS tapi tampilannya lebih hidup. Cocok untuk dikirim langsung ke atasan atau HRD.",
+      "cat": "cv"
+    },
+    {
+      "name": "Diah N.",
+      "role": "CV, Operator Produksi (Assembling)",
+      "text": "Desainnya bersih dan fotonya ditempatkan pas. Bagian keahlian dan pengalaman mudah dicari. Terima kasih sudah dibantu.",
+      "cat": "cv"
+    },
+    {
+      "name": "Johnson A.",
+      "role": "CV, Purchasing dan Admin",
+      "text": "CV dua halamannya tertata baik walau pengalaman saya cukup panjang. Pembagian bagiannya jelas dan tidak terasa penuh.",
+      "cat": "cv"
+    },
+    {
+      "name": "Khisni M.",
+      "role": "CV, Operator Produksi",
+      "text": "Pengalaman kerja saya dirapikan jadi mudah dipindai. Tampilannya sederhana tapi profesional, sesuai yang saya mau.",
+      "cat": "cv"
+    },
+    {
+      "name": "Fathur R.",
+      "role": "CV, Operator Produksi",
+      "text": "Warnanya enak dilihat dan fotonya tampil rapi. Keahlian dan organisasi punya tempat sendiri jadi tidak tercampur.",
+      "cat": "cv"
+    },
+    {
+      "name": "Nurul H.",
+      "role": "CV, Akuntansi dan Operator Produksi",
+      "text": "Saya suka warna dan bentuknya, beda dari CV biasa tapi tetap rapi dibaca. Prosesnya juga cepat.",
+      "cat": "cv"
+    },
+    {
+      "name": "Rikeu N.",
+      "role": "CV, Operator Produksi",
+      "text": "Tata letaknya lega dan fotonya besar, jadi kesan pertamanya bagus. Isi CV saya terbaca jelas dari atas sampai bawah.",
+      "cat": "cv"
+    },
+    {
+      "name": "Rio S.",
+      "role": "CV, Operator dan Helper",
+      "text": "Header-nya menarik dan profilnya langsung terlihat. Saya jadi lebih percaya diri waktu mengirim lamaran.",
+      "cat": "cv"
     }
   ],
   "ulasanNote": ""

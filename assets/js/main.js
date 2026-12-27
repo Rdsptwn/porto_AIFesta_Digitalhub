@@ -541,6 +541,17 @@
   }).catch(function () {
     $('grid').innerHTML = '<p class="empty">Daftar karya gagal dimuat. Buka situs ini lewat GitHub Pages atau server lokal, bukan dengan klik dua kali file HTML.</p>';
   });
+  function renderCvStrip(D) {
+    var S = $('cvStrip'); if (!S || !D || !D.items) return;
+    var its = D.items.filter(function (x) { return x.strip; });
+    if (!its.length) { S.parentNode.hidden = true; return; }
+    var set = its.map(function (x) {
+      return '<figure class="cvs-i" tabindex="0" role="button" aria-label="Buka ' + esc(x.title) + '" data-studi="' + esc(x.studi) + '"><img src="' + esc(x.img) + '" alt="' + esc(x.title) + '" loading="lazy" width="420" height="594"><figcaption>' + esc(x.title) + '</figcaption></figure>';
+    }).join('');
+    S.innerHTML = '<div class="cvs-t"><div class="cvs-s">' + set + '</div><div class="cvs-s" data-dup aria-hidden="true">' + set.replace(/tabindex="0" role="button"/g, 'tabindex="-1"') + '</div></div>';
+    S.querySelector('.cvs-t').style.setProperty('--n', its.length);
+  }
+  loadJson('data/contoh.json').then(renderCvStrip).catch(function () {});
   loadJson('data/contoh.json').then(renderContoh).catch(function () { var g = $('contohG'); if (g) g.innerHTML = '<p class="empty">Contoh hasil belum bisa dimuat.</p>'; });
   loadJson('data/site.json').then(function (s) {
     renderContact(s);

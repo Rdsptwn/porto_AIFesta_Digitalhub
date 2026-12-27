@@ -223,5 +223,70 @@
       }
     ],
     "note": "Karya untuk klien (Santai Coffee)."
+  },
+  "cv": {
+    "title": "Contoh CV klien",
+    "sub": "CV untuk pelamar kerja di berbagai bidang. Nama, kontak, alamat, dan tanggal lahir disamarkan atas izin klien. Foto dan desain dibiarkan terlihat.",
+    "pages": [
+      {
+        "img": "assets/img/studi/cv/alan-0.webp",
+        "cap": "CV Alan S., Operator Produksi. Desain dengan foto bulat dan blok warna lembut. Pengalaman kerja ditata dalam kotak per perusahaan."
+      },
+      {
+        "img": "assets/img/studi/cv/dede-ats-0.webp",
+        "cap": "CV Dede Y., Branch Manager (versi ATS). Satu kolom, teks polos, dan urutan bagian baku, supaya mudah dibaca sistem pelamar kerja (ATS)."
+      },
+      {
+        "img": "assets/img/studi/cv/dede-non-0.webp",
+        "cap": "CV Dede Y., Branch Manager (versi non-ATS). Isi yang sama dalam tampilan berdesain: kolom samping berwarna dan foto bulat."
+      },
+      {
+        "img": "assets/img/studi/cv/diah-0.webp",
+        "cap": "CV Diah N., Operator Produksi (Assembling). Kolom samping biru dengan foto di atas, lalu pengalaman dan pendidikan di kolom utama."
+      },
+      {
+        "img": "assets/img/studi/cv/johnson-0.webp",
+        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 1 dari 2. CV dua halaman berbahasa Inggris dengan ikon per bagian dan blok keahlian berwarna hijau."
+      },
+      {
+        "img": "assets/img/studi/cv/johnson-1.webp",
+        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 2 dari 2. Lanjutan: pendidikan, kursus, organisasi, dan keahlian."
+      },
+      {
+        "img": "assets/img/studi/cv/khisni-0.webp",
+        "cap": "CV Khisni M., Operator Produksi. Latar sudut abu-abu, foto di kolom kiri, pendidikan dan pengalaman di kolom kanan."
+      },
+      {
+        "img": "assets/img/studi/cv/fathur-0.webp",
+        "cap": "CV Fathur R., Operator Produksi. Kolom samping biru-abu dengan foto bulat. Keahlian dan pengalaman organisasi mudah ditemukan."
+      },
+      {
+        "img": "assets/img/studi/cv/nurul-0.webp",
+        "cap": "CV Nurul H., Akuntansi dan Operator Produksi. Kelir ungu-magenta dengan foto bulat. Pengalaman dan latar pendidikan dipisah jelas."
+      },
+      {
+        "img": "assets/img/studi/cv/rikeu-0.webp",
+        "cap": "CV Rikeu N., Operator Produksi. Foto besar di kolom kiri, kolom kontak biru tua, dan teks utama yang lega."
+      },
+      {
+        "img": "assets/img/studi/cv/rio-0.webp",
+        "cap": "CV Rio S., Operator dan Helper. Header foto gedung dengan foto bulat, lalu profil, keahlian, dan pengalaman dalam satu halaman."
+      }
+    ],
+    "why": [
+      {
+        "t": "Satu halaman, mudah dipindai",
+        "d": "Perekrut sering hanya melihat CV beberapa detik. Judul bagian dan urutannya dibuat konsisten supaya yang dicari cepat ketemu."
+      },
+      {
+        "t": "Foto dan warna dipilih per orang",
+        "d": "Foto ditempatkan sesuai tata letak, dan warna disesuaikan dengan bidang kerja dan selera pemilik CV."
+      },
+      {
+        "t": "Versi ATS bila perlu",
+        "d": "Untuk lamaran lewat portal, tersedia versi polos satu kolom yang mudah dibaca sistem. Contohnya pada CV Dede."
+      }
+    ],
+    "note": "Data diri klien disamarkan atas izin klien."
   }
 }
