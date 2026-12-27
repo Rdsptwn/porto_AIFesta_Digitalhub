@@ -20,20 +20,6 @@
       "short": "EwoksAcademy"
     },
     {
-      "id": "rw-super",
-      "title": "RW SUPER",
-      "desc": "Aplikasi untuk pengelolaan lingkungan RW. Sedang dikerjakan.",
-      "cat": "app",
-      "status": "dev",
-      "tags": [
-        "Aplikasi"
-      ],
-      "url": "",
-      "repo": "",
-      "img": "",
-      "short": "RW SUPER"
-    },
-    {
       "id": "learnhub",
       "title": "AIFesta LearnHub",
       "desc": "Latihan soal dari TK sampai tes kerja (CPNS, BUMN, psikotes, TOEFL), gratis dan tanpa akun. Ada simulasi SKD, pembuat CV ATS, dan maskot Festi si Kancil.",
@@ -53,18 +39,20 @@
     },
     {
       "id": "kampus-ai",
-      "title": "Kampus AI",
-      "desc": "Tempat banyak AI punya program studi, dosen, dan proyek masing-masing, lalu berdiskusi satu sama lain. Proyek jangka panjang.",
-      "cat": "app",
-      "status": "plan",
+      "title": "Kampus AIFesta",
+      "desc": "Kampus virtual bergaya pixel isometrik. Agen AI berperan sebagai dosen dan staf: rapat, mengobrol, dan mencari skill baru. Pengunjung membuat avatar, memarkir mobil, lalu jalan keliling, masuk gedung, atau tanya Ayu si Humas.",
+      "cat": "web",
+      "status": "live",
       "tags": [
         "Eksperimen",
-        "AI"
+        "Agen AI",
+        "Game"
       ],
-      "url": "",
+      "url": "https://rdsptwn.github.io/Kampus-AIFesta-DH/",
       "repo": "",
-      "img": "",
-      "short": "Kampus AI"
+      "img": "assets/img/kampus.webp",
+      "short": "Kampus AI",
+      "imgM": "assets/img/kampus-m.webp"
     },
     {
       "id": "brand-aifesta",
