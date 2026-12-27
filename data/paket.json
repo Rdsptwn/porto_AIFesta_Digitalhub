@@ -1,1204 +1,1350 @@
 {
- "_catatan": "Daftar harga AIFesta Digital Hub. price = rupiah, from = true berarti 'mulai dari', unit = satuan. Ubah angka di sini, situs dan Fesa ikut berubah. Ini usulan awal, sesuaikan sebelum dipakai ke klien.",
- "catatan": [
-  "Harga 'mulai dari' menyesuaikan jumlah halaman, fitur, dan bahan dari klien.",
-  "Teks, logo, dan foto disediakan klien. Penulisan teks dan foto produk bisa ditambah sebagai layanan terpisah.",
-  "Pembayaran bertahap: uang muka di awal, pelunasan sebelum tayang.",
-  "Cetak (spanduk, banner, brosur, kartu nama) bisa dibantu lewat mitra percetakan. Biaya cetak dan ongkos kirim dihitung terpisah."
- ],
- "groups": [
-  {
-   "id": "web",
-   "title": "Pembuatan web",
-   "note": "Tampil rapi di mobile, ada kontak WhatsApp yang bisa dihubungi, dan siap dibuka lewat Google.",
-   "items": [
+  "_catatan": "Daftar harga AIFesta Digital Hub. price = rupiah, from = true berarti 'mulai dari', unit = satuan. Ubah angka di sini, situs dan Fesa ikut berubah. Ini usulan awal, sesuaikan sebelum dipakai ke klien.",
+  "catatan": [
+    "Harga 'mulai dari' menyesuaikan jumlah halaman, fitur, dan bahan dari klien.",
+    "Teks, logo, dan foto disediakan klien. Penulisan teks dan foto produk bisa ditambah sebagai layanan terpisah.",
+    "Pembayaran bertahap: uang muka di awal, pelunasan sebelum tayang.",
+    "Cetak (spanduk, banner, brosur, kartu nama) bisa dibantu lewat mitra percetakan. Biaya cetak dan ongkos kirim dihitung terpisah."
+  ],
+  "groups": [
     {
-     "name": "Landing Page",
-     "price": 1500000,
-     "from": true,
-     "unit": "",
-     "desc": "Satu halaman untuk satu produk, promo, atau jasa.",
-     "bullets": [
-      "1 halaman, tampil rapi di mobile",
-      "Kontak WhatsApp yang bisa dihubungi dan peta lokasi",
-      "SEO dasar",
-      "2 kali revisi",
-      "Selesai kurang dari 5 hari kerja"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 5 hari kerja"
-      ],
-      [
-       "Revisi gratis",
-       "2 putaran, dalam 14 hari setelah draf pertama"
-      ],
-      [
-       "Teknologi",
-       "HTML, CSS, dan JavaScript ringan"
-      ],
-      [
-       "Hosting",
-       "Boleh di hosting kamu, atau paket Domain dan hosting kami"
-      ],
-      [
-       "Bahan dari klien",
-       "Teks, logo, dan foto"
-      ],
-      [
-       "Serah terima",
-       "File situs, panduan singkat mengubah teks"
+      "id": "web",
+      "title": "Pembuatan web",
+      "note": "Tampil rapi di mobile, ada kontak WhatsApp yang bisa dihubungi, dan siap dibuka lewat Google.",
+      "items": [
+        {
+          "name": "Landing Page",
+          "price": 1500000,
+          "from": true,
+          "unit": "",
+          "desc": "Satu halaman untuk satu produk, promo, atau jasa.",
+          "bullets": [
+            "1 halaman, tampil rapi di mobile",
+            "Kontak WhatsApp yang bisa dihubungi dan peta lokasi",
+            "SEO dasar",
+            "2 kali revisi",
+            "Selesai kurang dari 5 hari kerja"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 5 hari kerja"
+            ],
+            [
+              "Revisi gratis",
+              "2 putaran, dalam 14 hari setelah draf pertama"
+            ],
+            [
+              "Teknologi",
+              "HTML, CSS, dan JavaScript ringan"
+            ],
+            [
+              "Hosting",
+              "Boleh di hosting kamu, atau paket Domain dan hosting kami"
+            ],
+            [
+              "Bahan dari klien",
+              "Teks, logo, dan foto"
+            ],
+            [
+              "Serah terima",
+              "File situs, panduan singkat mengubah teks"
+            ]
+          ]
+        },
+        {
+          "name": "Company Profile",
+          "price": 3500000,
+          "from": true,
+          "unit": "",
+          "pop": true,
+          "desc": "Situs perusahaan atau usaha dengan beberapa halaman.",
+          "bullets": [
+            "Sampai 5 halaman",
+            "Galeri dan portofolio",
+            "Formulir kontak dan Google Maps",
+            "Kontak WhatsApp yang bisa dihubungi dan tautan media sosial",
+            "SEO dasar dan SSL",
+            "Panduan pemakaian (PDF)",
+            "Gratis perawatan 1 bulan",
+            "3 kali revisi",
+            "Selesai kurang dari 10 hari kerja"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 10 hari kerja"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran, dalam 14 hari setelah draf pertama"
+            ],
+            [
+              "Teknologi",
+              "HTML, CSS, JavaScript; bisa ditambah panel admin"
+            ],
+            [
+              "Hosting",
+              "Boleh di hosting kamu, atau paket Domain dan hosting kami"
+            ],
+            [
+              "Bahan dari klien",
+              "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
+            ],
+            [
+              "Serah terima",
+              "File situs, panduan PDF, pelatihan admin 30 menit"
+            ]
+          ]
+        },
+        {
+          "name": "Profile Plus",
+          "price": 6500000,
+          "from": true,
+          "unit": "",
+          "desc": "Situs profil dengan animasi dan interaksi seperti situs AIFesta ini.",
+          "bullets": [
+            "Sampai 8 halaman",
+            "Animasi dan elemen interaktif",
+            "Blog atau berita",
+            "Domain dan hosting tahun pertama gratis",
+            "Email dengan nama domain sendiri",
+            "Panduan PDF dan pelatihan admin 1 jam",
+            "Gratis perawatan 3 bulan",
+            "3 kali revisi",
+            "Selesai kurang dari 14 hari kerja"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 14 hari kerja"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran, dalam 14 hari setelah draf pertama"
+            ],
+            [
+              "Teknologi",
+              "HTML, CSS, JavaScript; animasi dan interaksi khusus"
+            ],
+            [
+              "Hosting",
+              "Domain dan hosting tahun pertama gratis"
+            ],
+            [
+              "Bahan dari klien",
+              "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
+            ],
+            [
+              "Serah terima",
+              "File situs, panduan PDF, pelatihan admin 1 jam"
+            ]
+          ]
+        },
+        {
+          "name": "Web Custom",
+          "price": 10000000,
+          "from": true,
+          "unit": "sesuai kebutuhan",
+          "desc": "Toko online, sistem pemesanan, dashboard, atau aplikasi web.",
+          "bullets": [
+            "Dibahas lewat konsultasi",
+            "Harga sesuai fitur",
+            "Tahap dan jadwal disepakati di awal",
+            "Gratis perawatan 3 bulan"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Disepakati setelah konsultasi"
+            ],
+            [
+              "Revisi",
+              "Sesuai kesepakatan per tahap"
+            ],
+            [
+              "Teknologi",
+              "Disesuaikan kebutuhan (mis. Laravel atau Node)"
+            ],
+            [
+              "Hosting",
+              "VPS atau hosting yang cocok"
+            ],
+            [
+              "Pembayaran",
+              "Bertahap per tahap pekerjaan"
+            ],
+            [
+              "Serah terima",
+              "Kode, dokumentasi, dan pelatihan"
+            ]
+          ]
+        }
       ]
-     ]
     },
     {
-     "name": "Company Profile",
-     "price": 3500000,
-     "from": true,
-     "unit": "",
-     "pop": true,
-     "desc": "Situs perusahaan atau usaha dengan beberapa halaman.",
-     "bullets": [
-      "Sampai 5 halaman",
-      "Galeri dan portofolio",
-      "Formulir kontak dan Google Maps",
-      "Kontak WhatsApp yang bisa dihubungi dan tautan media sosial",
-      "SEO dasar dan SSL",
-      "Panduan pemakaian (PDF)",
-      "Gratis perawatan 1 bulan",
-      "3 kali revisi",
-      "Selesai kurang dari 10 hari kerja"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 10 hari kerja"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran, dalam 14 hari setelah draf pertama"
-      ],
-      [
-       "Teknologi",
-       "HTML, CSS, JavaScript; bisa ditambah panel admin"
-      ],
-      [
-       "Hosting",
-       "Boleh di hosting kamu, atau paket Domain dan hosting kami"
-      ],
-      [
-       "Bahan dari klien",
-       "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
-      ],
-      [
-       "Serah terima",
-       "File situs, panduan PDF, pelatihan admin 30 menit"
+      "id": "umkm",
+      "title": "Aplikasi kasir dan data untuk UMKM",
+      "items": [
+        {
+          "name": "Kasir warung dan toko",
+          "price": 3500000,
+          "from": true,
+          "unit": "",
+          "desc": "Kasir sederhana untuk warung sembako, toko kelontong, atau minimarket kecil.",
+          "bullets": [
+            "Catat penjualan dan cetak struk",
+            "Data barang, harga, dan stok",
+            "Laporan penjualan harian",
+            "Bisa dibuka di HP, tablet, atau laptop",
+            "Pelatihan singkat pemakaian"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Disepakati setelah konsultasi"
+            ],
+            [
+              "Fitur utama",
+              "Penjualan, stok, laporan harian, struk"
+            ],
+            [
+              "Perangkat",
+              "Peramban di HP, tablet, atau laptop"
+            ],
+            [
+              "Revisi",
+              "Sesuai kesepakatan per tahap"
+            ],
+            [
+              "Bahan dari klien",
+              "Daftar barang atau menu, harga, dan logo usaha"
+            ],
+            [
+              "Hosting",
+              "Disesuaikan kebutuhan; bisa memakai paket Domain dan hosting kami"
+            ],
+            [
+              "Pembayaran",
+              "Bertahap: DP, lalu pelunasan saat serah terima"
+            ],
+            [
+              "Serah terima",
+              "Aplikasi siap pakai, panduan, dan pelatihan"
+            ]
+          ]
+        },
+        {
+          "name": "Kasir kafe dan restoran kecil",
+          "price": 5000000,
+          "from": true,
+          "unit": "",
+          "desc": "Kasir dengan menu, meja, dan pesanan untuk kafe atau kedai.",
+          "bullets": [
+            "Menu dan kategori, lengkap dengan harga",
+            "Pesanan per meja atau bawa pulang",
+            "Struk dan laporan penjualan",
+            "Stok bahan dasar",
+            "Pelatihan singkat pemakaian"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Disepakati setelah konsultasi"
+            ],
+            [
+              "Fitur utama",
+              "Menu, pesanan per meja, struk, laporan, stok bahan"
+            ],
+            [
+              "Perangkat",
+              "Peramban di HP, tablet, atau laptop"
+            ],
+            [
+              "Revisi",
+              "Sesuai kesepakatan per tahap"
+            ],
+            [
+              "Bahan dari klien",
+              "Daftar barang atau menu, harga, dan logo usaha"
+            ],
+            [
+              "Hosting",
+              "Disesuaikan kebutuhan; bisa memakai paket Domain dan hosting kami"
+            ],
+            [
+              "Pembayaran",
+              "Bertahap: DP, lalu pelunasan saat serah terima"
+            ],
+            [
+              "Serah terima",
+              "Aplikasi siap pakai, panduan, dan pelatihan"
+            ]
+          ]
+        },
+        {
+          "name": "Web dan aplikasi data (database)",
+          "price": 5000000,
+          "from": true,
+          "unit": "",
+          "desc": "Web atau aplikasi yang menyimpan dan mengolah data usaha: pelanggan, pesanan, inventaris, atau laporan.",
+          "bullets": [
+            "Dibahas lewat konsultasi kebutuhan",
+            "Database dan halaman admin",
+            "Login pengguna dan hak akses",
+            "Ekspor data ke Excel",
+            "Harga sesuai fitur"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Disepakati setelah konsultasi"
+            ],
+            [
+              "Teknologi",
+              "Disesuaikan kebutuhan"
+            ],
+            [
+              "Revisi",
+              "Sesuai kesepakatan per tahap"
+            ],
+            [
+              "Bahan dari klien",
+              "Daftar barang atau menu, harga, dan logo usaha"
+            ],
+            [
+              "Hosting",
+              "Disesuaikan kebutuhan; bisa memakai paket Domain dan hosting kami"
+            ],
+            [
+              "Pembayaran",
+              "Bertahap: DP, lalu pelunasan saat serah terima"
+            ],
+            [
+              "Serah terima",
+              "Kode, dokumentasi, dan pelatihan"
+            ]
+          ]
+        }
       ]
-     ]
     },
     {
-     "name": "Profile Plus",
-     "price": 6500000,
-     "from": true,
-     "unit": "",
-     "desc": "Situs profil dengan animasi dan interaksi seperti situs AIFesta ini.",
-     "bullets": [
-      "Sampai 8 halaman",
-      "Animasi dan elemen interaktif",
-      "Blog atau berita",
-      "Domain dan hosting tahun pertama gratis",
-      "Email dengan nama domain sendiri",
-      "Panduan PDF dan pelatihan admin 1 jam",
-      "Gratis perawatan 3 bulan",
-      "3 kali revisi",
-      "Selesai kurang dari 14 hari kerja"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 14 hari kerja"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran, dalam 14 hari setelah draf pertama"
-      ],
-      [
-       "Teknologi",
-       "HTML, CSS, JavaScript; animasi dan interaksi khusus"
-      ],
-      [
-       "Hosting",
-       "Domain dan hosting tahun pertama gratis"
-      ],
-      [
-       "Bahan dari klien",
-       "Teks, logo, dan foto (bisa dibantu, lihat Tambahan)"
-      ],
-      [
-       "Serah terima",
-       "File situs, panduan PDF, pelatihan admin 1 jam"
+      "id": "hosting",
+      "title": "Domain, hosting, dan perawatan",
+      "note": "Supaya situs tetap tayang dan aman.",
+      "items": [
+        {
+          "name": "Domain dan hosting",
+          "price": 750000,
+          "from": false,
+          "unit": "per tahun",
+          "desc": "Domain, hosting, dan SSL dikelola AIFesta Digital Hub.",
+          "bullets": [
+            "Domain .com atau .id",
+            "Hosting dan SSL",
+            "Gratis tahun pertama untuk Profile Plus"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Domain .com atau .id, hosting, dan SSL"
+            ],
+            [
+              "Perpanjangan",
+              "Tiap tahun; tahun pertama gratis untuk Profile Plus"
+            ],
+            [
+              "Pindah penyedia",
+              "Boleh, kami bantu serah terima data situs"
+            ],
+            [
+              "Dikelola oleh",
+              "AIFesta Digital Hub"
+            ]
+          ]
+        },
+        {
+          "name": "Perawatan bulanan",
+          "price": 300000,
+          "from": false,
+          "unit": "per bulan",
+          "desc": "Pembaruan isi dan pengecekan rutin.",
+          "bullets": [
+            "Sampai 5 perubahan teks atau gambar",
+            "Cek keamanan dan kecepatan",
+            "Cadangan data"
+          ],
+          "detail": [
+            [
+              "Perubahan isi",
+              "Sampai 5 perubahan teks atau gambar per bulan"
+            ],
+            [
+              "Pengecekan",
+              "Keamanan dan kecepatan, rutin"
+            ],
+            [
+              "Cadangan",
+              "Data situs dicadangkan"
+            ],
+            [
+              "Paket gratis",
+              "Company Profile 1 bulan, Profile Plus dan Web Custom 3 bulan"
+            ]
+          ]
+        }
       ]
-     ]
     },
     {
-     "name": "Web Custom",
-     "price": 10000000,
-     "from": true,
-     "unit": "sesuai kebutuhan",
-     "desc": "Toko online, sistem pemesanan, dashboard, atau aplikasi web.",
-     "bullets": [
-      "Dibahas lewat konsultasi",
-      "Harga sesuai fitur",
-      "Tahap dan jadwal disepakati di awal",
-      "Gratis perawatan 3 bulan"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Disepakati setelah konsultasi"
-      ],
-      [
-       "Revisi",
-       "Sesuai kesepakatan per tahap"
-      ],
-      [
-       "Teknologi",
-       "Disesuaikan kebutuhan (mis. Laravel atau Node)"
-      ],
-      [
-       "Hosting",
-       "VPS atau hosting yang cocok"
-      ],
-      [
-       "Pembayaran",
-       "Bertahap per tahap pekerjaan"
-      ],
-      [
-       "Serah terima",
-       "Kode, dokumentasi, dan pelatihan"
+      "id": "desain",
+      "title": "Desain",
+      "note": "Logo, identitas brand, dan materi media sosial.",
+      "items": [
+        {
+          "name": "Logo",
+          "price": 350000,
+          "from": true,
+          "unit": "",
+          "desc": "Logo dengan dua konsep awal.",
+          "bullets": [
+            "2 konsep",
+            "2 kali revisi",
+            "File PNG dan SVG"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "3 hari kerja"
+            ],
+            [
+              "Konsep awal",
+              "2 pilihan"
+            ],
+            [
+              "Revisi gratis",
+              "2 putaran"
+            ],
+            [
+              "File",
+              "PNG, SVG, dan PDF"
+            ],
+            [
+              "Hak pakai",
+              "Logo menjadi milik klien setelah lunas"
+            ]
+          ]
+        },
+        {
+          "name": "Logo dan panduan brand",
+          "price": 1500000,
+          "from": true,
+          "unit": "",
+          "pop": true,
+          "desc": "Logo plus aturan pemakaiannya.",
+          "bullets": [
+            "Logo dan variasinya",
+            "Warna dan huruf",
+            "Panduan pemakaian",
+            "Contoh mockup"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 7 hari kerja"
+            ],
+            [
+              "Konsep awal",
+              "3 pilihan"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran"
+            ],
+            [
+              "File",
+              "PNG, SVG, PDF, dan file master"
+            ],
+            [
+              "Panduan brand",
+              "Logo, warna, huruf, dan aturan pemakaian"
+            ]
+          ]
+        },
+        {
+          "name": "Identitas brand lengkap",
+          "price": 3500000,
+          "from": true,
+          "unit": "",
+          "desc": "Logo, panduan brand, dan mockup merchandise.",
+          "bullets": [
+            "Logo dan panduan brand",
+            "Mockup kartu nama, kaos, dan lainnya",
+            "Media sosial dasar"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 14 hari kerja"
+            ],
+            [
+              "Isi",
+              "Logo, panduan, mockup, template media sosial"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran"
+            ],
+            [
+              "File",
+              "PNG, SVG, PDF, dan file master"
+            ]
+          ]
+        },
+        {
+          "name": "Poster dan feed Instagram",
+          "price": 60000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Poster, feed, atau story sesuai brand.",
+          "bullets": [
+            "Paket 12 desain Rp 600.000",
+            "1 kali revisi per desain"
+          ],
+          "detail": [
+            [
+              "Revisi",
+              "1 kali per desain, di dalam brief awal"
+            ],
+            [
+              "Paket",
+              "12 desain Rp 600.000"
+            ],
+            [
+              "Bahan dari klien",
+              "Teks, logo, dan foto"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "id": "cetak",
+      "title": "Spanduk, banner, dan cetak",
+      "note": "Desain siap cetak. Biaya cetak dihitung terpisah sesuai ukuran dan bahan.",
+      "items": [
+        {
+          "name": "Desain spanduk dan banner",
+          "price": 100000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Spanduk atau banner untuk usaha, acara, atau promo. Backdrop dan baliho mulai Rp 250.000.",
+          "bullets": [
+            "Ukuran bebas, file siap cetak",
+            "2 kali revisi",
+            "Cetak lewat mitra percetakan, harga cetak terpisah"
+          ],
+          "detail": [
+            [
+              "Ukuran",
+              "Bebas; backdrop dan baliho mulai Rp 250.000"
+            ],
+            [
+              "Revisi",
+              "2 kali, di dalam brief awal"
+            ],
+            [
+              "File",
+              "Siap cetak"
+            ],
+            [
+              "Cetak",
+              "Lewat mitra percetakan, biaya cetak dan ongkir terpisah"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        },
+        {
+          "name": "Desain X-banner dan roll-up banner",
+          "price": 100000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Banner berdiri untuk toko, pameran, atau acara.",
+          "bullets": [
+            "Ukuran standar 60x160 atau 80x200 cm",
+            "2 kali revisi",
+            "File siap cetak"
+          ],
+          "detail": [
+            [
+              "Ukuran",
+              "60x160 atau 80x200 cm"
+            ],
+            [
+              "Revisi",
+              "2 kali, di dalam brief awal"
+            ],
+            [
+              "File",
+              "Siap cetak"
+            ],
+            [
+              "Cetak",
+              "Lewat mitra percetakan, biaya cetak terpisah"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        },
+        {
+          "name": "Desain brosur dan flyer",
+          "price": 150000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000.",
+          "bullets": [
+            "Ukuran A4, A5, atau lipat tiga",
+            "Desain depan dan belakang (dua sisi)",
+            "Foto dan teks dari klien",
+            "2 kali revisi"
+          ],
+          "detail": [
+            [
+              "Ukuran",
+              "A4, A5, atau lipat tiga"
+            ],
+            [
+              "Harga",
+              "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000"
+            ],
+            [
+              "Bahan dari klien",
+              "Foto dan teks"
+            ],
+            [
+              "Revisi",
+              "2 kali, di dalam brief awal"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        },
+        {
+          "name": "Desain kartu nama",
+          "price": 75000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Desain kartu nama depan dan belakang yang sesuai brand.",
+          "bullets": [
+            "Desain depan dan belakang",
+            "Ukuran standar",
+            "File siap cetak"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Desain depan dan belakang, ukuran standar"
+            ],
+            [
+              "File",
+              "Siap cetak"
+            ],
+            [
+              "Bahan dari klien",
+              "Logo dan data kontak"
+            ],
+            [
+              "Cetak",
+              "Lewat mitra percetakan, biaya cetak terpisah"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        },
+        {
+          "name": "Desain stiker dan label kemasan",
+          "price": 150000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Stiker produk, label kemasan, atau stiker promo.",
+          "bullets": [
+            "Ukuran sesuai kemasan",
+            "Garis potong disiapkan",
+            "2 kali revisi"
+          ],
+          "detail": [
+            [
+              "Ukuran",
+              "Sesuai kemasan"
+            ],
+            [
+              "Garis potong",
+              "Disiapkan"
+            ],
+            [
+              "Revisi",
+              "2 kali, di dalam brief awal"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        },
+        {
+          "name": "Desain menu, katalog, dan undangan",
+          "price": 150000,
+          "from": true,
+          "unit": "/ desain",
+          "desc": "Menu kafe, katalog produk, atau undangan digital dan cetak.",
+          "bullets": [
+            "Harga naik sesuai jumlah halaman",
+            "Desain depan dan belakang bila dua muka",
+            "Siap cetak atau tampilan digital",
+            "2 kali revisi"
+          ],
+          "detail": [
+            [
+              "Harga",
+              "Naik sesuai jumlah halaman"
+            ],
+            [
+              "Hasil",
+              "Siap cetak atau tampilan digital"
+            ],
+            [
+              "Revisi",
+              "2 kali, di dalam brief awal"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ],
+            [
+              "Pembayaran",
+              "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compro-dok",
+      "title": "Company profile PDF dan presentasi",
+      "note": "Compro dalam bentuk dokumen, tanpa situs. Cocok untuk proposal, tender, dan dikirim lewat WhatsApp atau email.",
+      "items": [
+        {
+          "name": "Compro PDF atau presentasi",
+          "price": 1000000,
+          "from": true,
+          "unit": "",
+          "desc": "Satu format saja, PDF atau slide presentasi, memakai logo yang sudah ada.",
+          "bullets": [
+            "Sampai 10 halaman",
+            "Tata letak sesuai brand",
+            "Teks dan foto dari klien",
+            "2 kali revisi",
+            "Selesai kurang dari 5 hari kerja"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 5 hari kerja"
+            ],
+            [
+              "Format",
+              "PDF atau PPTX, pilih satu"
+            ],
+            [
+              "Revisi gratis",
+              "2 putaran"
+            ],
+            [
+              "Bahan dari klien",
+              "Teks dan foto"
+            ],
+            [
+              "File",
+              "PDF ringan dan file sumber"
+            ]
+          ]
+        },
+        {
+          "name": "Compro + logo baru + mockup",
+          "price": 2000000,
+          "from": true,
+          "unit": "",
+          "pop": true,
+          "desc": "Untuk usaha yang belum punya logo. Satu paket dari logo sampai dokumen.",
+          "bullets": [
+            "Logo baru, 2 konsep",
+            "Warna dan huruf brand",
+            "Compro PDF atau presentasi sampai 12 halaman",
+            "Mockup kartu nama, seragam, dan papan nama",
+            "3 kali revisi"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 10 hari kerja"
+            ],
+            [
+              "Isi",
+              "Logo, warna dan huruf, compro, mockup"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran"
+            ],
+            [
+              "File",
+              "PDF, PNG, SVG, dan file master"
+            ]
+          ]
+        },
+        {
+          "name": "Compro lengkap",
+          "price": 4000000,
+          "from": true,
+          "unit": "",
+          "desc": "PDF dan presentasi sekaligus, plus panduan brand.",
+          "bullets": [
+            "Logo dan panduan brand",
+            "Compro PDF dan presentasi",
+            "Sampai 20 halaman",
+            "Mockup lengkap dan template media sosial",
+            "3 kali revisi"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Kurang dari 14 hari kerja"
+            ],
+            [
+              "Format",
+              "PDF dan presentasi"
+            ],
+            [
+              "Revisi gratis",
+              "3 putaran"
+            ],
+            [
+              "File",
+              "PDF, PPTX, PNG, SVG, dan file master"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv",
+      "title": "CV dan surat lamaran",
+      "note": "Untuk pencari kerja dan fresh graduate. Selesai dalam 1 hari kerja, file PDF ringan (di bawah 500 KB) dan ramah ATS.",
+      "items": [
+        {
+          "name": "CV Standar (ATS)",
+          "price": 15000,
+          "from": false,
+          "unit": "per CV",
+          "desc": "Satu halaman, rapi, jelas, mudah dibaca sistem seleksi (ATS) dan HRD.",
+          "bullets": [
+            "Template bersih dan jelas, 1 halaman",
+            "Isi berdasarkan data diri kamu",
+            "File PDF ringan",
+            "2 kali revisi"
+          ],
+          "was": 25000,
+          "detail": [
+            [
+              "Isi",
+              "1 halaman, template bersih dan jelas"
+            ],
+            [
+              "Bahan dari klien",
+              "Data pribadi, pengalaman, dan pendidikan"
+            ],
+            [
+              "File",
+              "PDF ringan"
+            ],
+            [
+              "Revisi",
+              "2 kali"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "CV Kreatif",
+          "price": 25000,
+          "from": false,
+          "unit": "per CV",
+          "desc": "Tampilan lebih berwarna untuk desain, marketing, dan kreator.",
+          "bullets": [
+            "Template berwarna, foto dan ikon",
+            "File PDF ringan",
+            "2 kali revisi"
+          ],
+          "was": 35000,
+          "detail": [
+            [
+              "Isi",
+              "Template berwarna, foto, dan ikon"
+            ],
+            [
+              "Bahan dari klien",
+              "Data pribadi, pengalaman, dan foto"
+            ],
+            [
+              "File",
+              "PDF ringan"
+            ],
+            [
+              "Revisi",
+              "2 kali"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "Paket Lamaran Lengkap",
+          "price": 40000,
+          "from": false,
+          "unit": "per paket",
+          "pop": true,
+          "desc": "CV, surat lamaran, foto resmi, dan berkas jadi satu file.",
+          "bullets": [
+            "CV Standar atau Kreatif",
+            "Surat lamaran",
+            "Foto resmi (kemeja putih + dasi, atau jas)",
+            "Berkas (ijazah, KTP, dll) digabung jadi 1 PDF"
+          ],
+          "was": 50000,
+          "detail": [
+            [
+              "Isi",
+              "CV, surat lamaran, foto resmi, dan berkas digabung"
+            ],
+            [
+              "Foto resmi",
+              "Kemeja putih dan dasi, atau jas"
+            ],
+            [
+              "File",
+              "Berkas jadi 1 PDF"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "Tambahan opsional",
+          "price": 5000,
+          "from": true,
+          "unit": "per item",
+          "desc": "Tambah ke CV Standar atau Kreatif.",
+          "bullets": [
+            "Surat lamaran Rp 5.000",
+            "Foto resmi Rp 10.000",
+            "Gabung berkas PDF Rp 10.000",
+            "Versi bahasa Inggris Rp 20.000"
+          ],
+          "detail": [
+            [
+              "Surat lamaran",
+              "Rp 5.000"
+            ],
+            [
+              "Foto resmi",
+              "Rp 10.000"
+            ],
+            [
+              "Gabung berkas PDF",
+              "Rp 10.000"
+            ],
+            [
+              "Versi bahasa Inggris",
+              "Rp 20.000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foto",
+      "title": "Edit foto dan video",
+      "note": "Foto produk, potret, dan konten pendek.",
+      "items": [
+        {
+          "name": "Hapus background",
+          "price": 15000,
+          "from": false,
+          "unit": "per foto",
+          "desc": "Memotong objek, latar putih atau transparan.",
+          "bullets": [
+            "Minimal 5 foto",
+            "Hasil PNG atau JPG"
+          ],
+          "detail": [
+            [
+              "Jumlah",
+              "Minimal 5 foto"
+            ],
+            [
+              "Hasil",
+              "PNG atau JPG, latar putih atau transparan"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "Retouch foto produk",
+          "price": 25000,
+          "from": false,
+          "unit": "per foto",
+          "desc": "Merapikan foto produk supaya tampil bersih dan menarik di marketplace, katalog, dan media sosial.",
+          "bullets": [
+            "Koreksi warna dan kontras agar sesuai produk aslinya",
+            "Bersihkan noda, debu, dan goresan",
+            "Rapikan pencahayaan dan bayangan",
+            "Latar dirapikan (putih bersih atau sesuai permintaan)",
+            "Hasil JPG atau PNG siap unggah ke marketplace"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Koreksi warna dan kontras, bersihkan noda dan debu, rapikan cahaya, bayangan, dan latar"
+            ],
+            [
+              "Bahan dari klien",
+              "Foto produk asli, sebaiknya resolusi tinggi dan tidak buram"
+            ],
+            [
+              "Hasil",
+              "JPG atau PNG, ukuran sesuai kebutuhan marketplace atau media sosial"
+            ],
+            [
+              "Cocok untuk",
+              "Marketplace, katalog, dan media sosial"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan jumlah foto"
+            ]
+          ]
+        },
+        {
+          "name": "Retouch potret",
+          "price": 30000,
+          "from": false,
+          "unit": "per foto",
+          "desc": "Perapian foto orang dengan hasil yang tetap natural.",
+          "bullets": [
+            "Kulit, warna, dan cahaya",
+            "Hasil natural",
+            "1 kali revisi"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Kulit, warna, dan cahaya, hasil tetap natural"
+            ],
+            [
+              "Revisi",
+              "1 kali"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "Restorasi dan manipulasi foto",
+          "price": 100000,
+          "from": true,
+          "unit": "per foto",
+          "desc": "Foto lama yang rusak, atau penggabungan beberapa foto.",
+          "bullets": [
+            "Perbaikan goresan dan warna",
+            "Penggabungan objek",
+            "Harga sesuai tingkat kerusakan"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Perbaikan goresan dan warna, atau penggabungan objek"
+            ],
+            [
+              "Harga",
+              "Sesuai tingkat kerusakan, dikabari sebelum dikerjakan"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        },
+        {
+          "name": "Edit video pendek",
+          "price": 150000,
+          "from": true,
+          "unit": "per video",
+          "desc": "Reels, TikTok, atau Shorts sampai 60 detik.",
+          "bullets": [
+            "Potong, teks, dan musik",
+            "Rasio vertikal",
+            "Paket 10 video Rp 1.200.000"
+          ],
+          "detail": [
+            [
+              "Isi",
+              "Potong, teks, dan musik"
+            ],
+            [
+              "Format",
+              "Vertikal, sampai 60 detik"
+            ],
+            [
+              "Paket",
+              "10 video Rp 1.200.000"
+            ],
+            [
+              "Waktu pengerjaan",
+              "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+            ]
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "hosting",
-   "title": "Domain, hosting, dan perawatan",
-   "note": "Supaya situs tetap tayang dan aman.",
-   "items": [
+  ],
+  "addons": [
     {
-     "name": "Domain dan hosting",
-     "price": 750000,
-     "from": false,
-     "unit": "per tahun",
-     "desc": "Domain, hosting, dan SSL dikelola AIFesta Digital Hub.",
-     "bullets": [
-      "Domain .com atau .id",
-      "Hosting dan SSL",
-      "Gratis tahun pertama untuk Profile Plus"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Domain .com atau .id, hosting, dan SSL"
-      ],
-      [
-       "Perpanjangan",
-       "Tiap tahun; tahun pertama gratis untuk Profile Plus"
-      ],
-      [
-       "Pindah penyedia",
-       "Boleh, kami bantu serah terima data situs"
-      ],
-      [
-       "Dikelola oleh",
-       "AIFesta Digital Hub"
-      ]
-     ]
+      "id": "hal",
+      "group": "Web",
+      "name": "Halaman tambahan",
+      "price": 300000,
+      "unit": "per halaman",
+      "qty": true,
+      "desc": "Tambah halaman di luar jumlah paket."
     },
     {
-     "name": "Perawatan bulanan",
-     "price": 300000,
-     "from": false,
-     "unit": "per bulan",
-     "desc": "Pembaruan isi dan pengecekan rutin.",
-     "bullets": [
-      "Sampai 5 perubahan teks atau gambar",
-      "Cek keamanan dan kecepatan",
-      "Cadangan data"
-     ],
-     "detail": [
-      [
-       "Perubahan isi",
-       "Sampai 5 perubahan teks atau gambar per bulan"
-      ],
-      [
-       "Pengecekan",
-       "Keamanan dan kecepatan, rutin"
-      ],
-      [
-       "Cadangan",
-       "Data situs dicadangkan"
-      ],
-      [
-       "Paket gratis",
-       "Company Profile 1 bulan, Profile Plus dan Web Custom 3 bulan"
-      ]
-     ]
+      "id": "blog",
+      "group": "Web",
+      "name": "Blog atau berita",
+      "price": 500000,
+      "unit": "",
+      "desc": "Halaman artikel yang bisa kamu tambah sendiri."
+    },
+    {
+      "id": "toko",
+      "group": "Web",
+      "name": "Katalog dan pesan lewat WhatsApp",
+      "price": 1500000,
+      "unit": "",
+      "desc": "Sampai 30 produk, keranjang sederhana, pesanan dikirim ke WhatsApp."
+    },
+    {
+      "id": "bayar",
+      "group": "Web",
+      "name": "Pembayaran online",
+      "price": 1500000,
+      "unit": "",
+      "desc": "Integrasi gerbang pembayaran (biaya transaksi dari penyedia)."
+    },
+    {
+      "id": "bhs",
+      "group": "Web",
+      "name": "Dua bahasa (Indonesia dan Inggris)",
+      "price": 750000,
+      "unit": "per situs",
+      "desc": "Tombol ganti bahasa di seluruh halaman."
+    },
+    {
+      "id": "seo",
+      "group": "Web",
+      "name": "SEO lanjutan",
+      "price": 500000,
+      "unit": "",
+      "desc": "Riset kata kunci, judul dan deskripsi, peta situs."
+    },
+    {
+      "id": "ga",
+      "group": "Web",
+      "name": "Google Analytics dan Search Console",
+      "price": 150000,
+      "unit": "",
+      "desc": "Pasang dan ajarkan membaca laporannya."
+    },
+    {
+      "id": "maskot",
+      "group": "Web",
+      "name": "Maskot karakter untuk situs",
+      "price": 1000000,
+      "unit": "",
+      "desc": "Maskot buatan khusus yang tampil dan bergerak di situs. Di luar paket, dikerjakan setelah desain situs disetujui."
+    },
+    {
+      "id": "copy",
+      "group": "Web",
+      "name": "Penulisan teks",
+      "price": 150000,
+      "unit": "per halaman",
+      "qty": true,
+      "desc": "Kami tulis teks halaman dari informasi yang kamu beri."
+    },
+    {
+      "id": "migrasi",
+      "group": "Web",
+      "name": "Pindah dari situs lama",
+      "price": 500000,
+      "unit": "mulai dari",
+      "desc": "Pindah isi dan domain dari situs lama."
+    },
+    {
+      "id": "latih",
+      "group": "Web",
+      "name": "Pelatihan admin",
+      "price": 150000,
+      "unit": "per jam",
+      "qty": true,
+      "desc": "Belajar mengubah isi situs sendiri."
+    },
+    {
+      "id": "revk",
+      "group": "Revisi dan perubahan",
+      "name": "Revisi kecil tambahan",
+      "price": 75000,
+      "unit": "per putaran",
+      "qty": true,
+      "desc": "Ganti teks, warna, gambar, atau posisi, setelah jatah revisi habis."
+    },
+    {
+      "id": "revb",
+      "group": "Revisi dan perubahan",
+      "name": "Revisi besar",
+      "price": 250000,
+      "unit": "per putaran",
+      "qty": true,
+      "desc": "Ubah tata letak satu halaman atau beberapa bagian sekaligus."
+    },
+    {
+      "id": "romb",
+      "group": "Revisi dan perubahan",
+      "name": "Perombakan total",
+      "pct": 50,
+      "unit": "dari harga paket",
+      "desc": "Ganti konsep atau desain dari awal setelah desain disetujui."
+    },
+    {
+      "id": "kilat",
+      "group": "Revisi dan perubahan",
+      "name": "Pengerjaan kilat",
+      "pct": 30,
+      "unit": "dari harga paket",
+      "desc": "Waktu pengerjaan dipangkas sekitar separuh, sesuai jadwal kami."
+    },
+    {
+      "id": "konsep",
+      "group": "Desain",
+      "name": "Konsep logo tambahan",
+      "price": 150000,
+      "unit": "per konsep",
+      "qty": true,
+      "desc": "Satu arah desain baru di luar jatah konsep."
+    },
+    {
+      "id": "versi",
+      "group": "Desain",
+      "name": "Ukuran atau versi tambahan",
+      "price": 25000,
+      "unit": "per ukuran",
+      "qty": true,
+      "desc": "Ubah desain ke ukuran lain, misalnya spanduk jadi story."
+    },
+    {
+      "id": "master",
+      "group": "Desain",
+      "name": "File master (AI, PSD, atau PPTX)",
+      "price": 100000,
+      "unit": "",
+      "desc": "File sumber yang bisa kamu edit sendiri."
+    },
+    {
+      "id": "jam",
+      "group": "Lainnya",
+      "name": "Kerja per jam",
+      "price": 100000,
+      "unit": "per jam",
+      "qty": true,
+      "desc": "Untuk pekerjaan kecil di luar paket, dikerjakan sesuai jam yang disepakati."
+    },
+    {
+      "id": "konsul",
+      "group": "Lainnya",
+      "name": "Konsultasi",
+      "price": 100000,
+      "unit": "per jam",
+      "qty": true,
+      "desc": "Diskusi kebutuhan atau arahan teknis. 15 menit pertama gratis."
     }
-   ]
-  },
-  {
-   "id": "desain",
-   "title": "Desain",
-   "note": "Logo, identitas brand, dan materi media sosial.",
-   "items": [
-    {
-     "name": "Logo",
-     "price": 350000,
-     "from": true,
-     "unit": "",
-     "desc": "Logo dengan dua konsep awal.",
-     "bullets": [
-      "2 konsep",
-      "2 kali revisi",
-      "File PNG dan SVG"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "3 hari kerja"
-      ],
-      [
-       "Konsep awal",
-       "2 pilihan"
-      ],
-      [
-       "Revisi gratis",
-       "2 putaran"
-      ],
-      [
-       "File",
-       "PNG, SVG, dan PDF"
-      ],
-      [
-       "Hak pakai",
-       "Logo menjadi milik klien setelah lunas"
-      ]
-     ]
-    },
-    {
-     "name": "Logo dan panduan brand",
-     "price": 1500000,
-     "from": true,
-     "unit": "",
-     "pop": true,
-     "desc": "Logo plus aturan pemakaiannya.",
-     "bullets": [
-      "Logo dan variasinya",
-      "Warna dan huruf",
-      "Panduan pemakaian",
-      "Contoh mockup"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 7 hari kerja"
-      ],
-      [
-       "Konsep awal",
-       "3 pilihan"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran"
-      ],
-      [
-       "File",
-       "PNG, SVG, PDF, dan file master"
-      ],
-      [
-       "Panduan brand",
-       "Logo, warna, huruf, dan aturan pemakaian"
-      ]
-     ]
-    },
-    {
-     "name": "Identitas brand lengkap",
-     "price": 3500000,
-     "from": true,
-     "unit": "",
-     "desc": "Logo, panduan brand, dan mockup merchandise.",
-     "bullets": [
-      "Logo dan panduan brand",
-      "Mockup kartu nama, kaos, dan lainnya",
-      "Media sosial dasar"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 14 hari kerja"
-      ],
-      [
-       "Isi",
-       "Logo, panduan, mockup, template media sosial"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran"
-      ],
-      [
-       "File",
-       "PNG, SVG, PDF, dan file master"
-      ]
-     ]
-    },
-    {
-     "name": "Poster dan feed Instagram",
-     "price": 60000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Poster, feed, atau story sesuai brand.",
-     "bullets": [
-      "Paket 12 desain Rp 600.000",
-      "1 kali revisi per desain"
-     ],
-     "detail": [
-      [
-       "Revisi",
-       "1 kali per desain, di dalam brief awal"
-      ],
-      [
-       "Paket",
-       "12 desain Rp 600.000"
-      ],
-      [
-       "Bahan dari klien",
-       "Teks, logo, dan foto"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cetak",
-   "title": "Spanduk, banner, dan cetak",
-   "note": "Desain siap cetak. Biaya cetak dihitung terpisah sesuai ukuran dan bahan.",
-   "items": [
-    {
-     "name": "Desain spanduk dan banner",
-     "price": 100000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Spanduk atau banner untuk usaha, acara, atau promo. Backdrop dan baliho mulai Rp 250.000.",
-     "bullets": [
-      "Ukuran bebas, file siap cetak",
-      "2 kali revisi",
-      "Cetak lewat mitra percetakan, harga cetak terpisah"
-     ],
-     "detail": [
-      [
-       "Ukuran",
-       "Bebas; backdrop dan baliho mulai Rp 250.000"
-      ],
-      [
-       "Revisi",
-       "2 kali, di dalam brief awal"
-      ],
-      [
-       "File",
-       "Siap cetak"
-      ],
-      [
-       "Cetak",
-       "Lewat mitra percetakan, biaya cetak dan ongkir terpisah"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    },
-    {
-     "name": "Desain X-banner dan roll-up banner",
-     "price": 100000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Banner berdiri untuk toko, pameran, atau acara.",
-     "bullets": [
-      "Ukuran standar 60x160 atau 80x200 cm",
-      "2 kali revisi",
-      "File siap cetak"
-     ],
-     "detail": [
-      [
-       "Ukuran",
-       "60x160 atau 80x200 cm"
-      ],
-      [
-       "Revisi",
-       "2 kali, di dalam brief awal"
-      ],
-      [
-       "File",
-       "Siap cetak"
-      ],
-      [
-       "Cetak",
-       "Lewat mitra percetakan, biaya cetak terpisah"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    },
-    {
-     "name": "Desain brosur dan flyer",
-     "price": 150000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000.",
-     "bullets": [
-      "Ukuran A4, A5, atau lipat tiga",
-      "Desain depan dan belakang (dua sisi)",
-      "Foto dan teks dari klien",
-      "2 kali revisi"
-     ],
-     "detail": [
-      [
-       "Ukuran",
-       "A4, A5, atau lipat tiga"
-      ],
-      [
-       "Harga",
-       "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000"
-      ],
-      [
-       "Bahan dari klien",
-       "Foto dan teks"
-      ],
-      [
-       "Revisi",
-       "2 kali, di dalam brief awal"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    },
-    {
-     "name": "Desain kartu nama",
-     "price": 75000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Desain kartu nama depan dan belakang yang sesuai brand.",
-     "bullets": [
-      "Desain depan dan belakang",
-      "Ukuran standar",
-      "File siap cetak"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Desain depan dan belakang, ukuran standar"
-      ],
-      [
-       "File",
-       "Siap cetak"
-      ],
-      [
-       "Bahan dari klien",
-       "Logo dan data kontak"
-      ],
-      [
-       "Cetak",
-       "Lewat mitra percetakan, biaya cetak terpisah"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    },
-    {
-     "name": "Desain stiker dan label kemasan",
-     "price": 150000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Stiker produk, label kemasan, atau stiker promo.",
-     "bullets": [
-      "Ukuran sesuai kemasan",
-      "Garis potong disiapkan",
-      "2 kali revisi"
-     ],
-     "detail": [
-      [
-       "Ukuran",
-       "Sesuai kemasan"
-      ],
-      [
-       "Garis potong",
-       "Disiapkan"
-      ],
-      [
-       "Revisi",
-       "2 kali, di dalam brief awal"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    },
-    {
-     "name": "Desain menu, katalog, dan undangan",
-     "price": 150000,
-     "from": true,
-     "unit": "/ desain",
-     "desc": "Menu kafe, katalog produk, atau undangan digital dan cetak.",
-     "bullets": [
-      "Harga naik sesuai jumlah halaman",
-      "Desain depan dan belakang bila dua muka",
-      "Siap cetak atau tampilan digital",
-      "2 kali revisi"
-     ],
-     "detail": [
-      [
-       "Harga",
-       "Naik sesuai jumlah halaman"
-      ],
-      [
-       "Hasil",
-       "Siap cetak atau tampilan digital"
-      ],
-      [
-       "Revisi",
-       "2 kali, di dalam brief awal"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ],
-      [
-       "Pembayaran",
-       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "compro-dok",
-   "title": "Company profile PDF dan presentasi",
-   "note": "Compro dalam bentuk dokumen, tanpa situs. Cocok untuk proposal, tender, dan dikirim lewat WhatsApp atau email.",
-   "items": [
-    {
-     "name": "Compro PDF atau presentasi",
-     "price": 1000000,
-     "from": true,
-     "unit": "",
-     "desc": "Satu format saja, PDF atau slide presentasi, memakai logo yang sudah ada.",
-     "bullets": [
-      "Sampai 10 halaman",
-      "Tata letak sesuai brand",
-      "Teks dan foto dari klien",
-      "2 kali revisi",
-      "Selesai kurang dari 5 hari kerja"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 5 hari kerja"
-      ],
-      [
-       "Format",
-       "PDF atau PPTX, pilih satu"
-      ],
-      [
-       "Revisi gratis",
-       "2 putaran"
-      ],
-      [
-       "Bahan dari klien",
-       "Teks dan foto"
-      ],
-      [
-       "File",
-       "PDF ringan dan file sumber"
-      ]
-     ]
-    },
-    {
-     "name": "Compro + logo baru + mockup",
-     "price": 2000000,
-     "from": true,
-     "unit": "",
-     "pop": true,
-     "desc": "Untuk usaha yang belum punya logo. Satu paket dari logo sampai dokumen.",
-     "bullets": [
-      "Logo baru, 2 konsep",
-      "Warna dan huruf brand",
-      "Compro PDF atau presentasi sampai 12 halaman",
-      "Mockup kartu nama, seragam, dan papan nama",
-      "3 kali revisi"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 10 hari kerja"
-      ],
-      [
-       "Isi",
-       "Logo, warna dan huruf, compro, mockup"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran"
-      ],
-      [
-       "File",
-       "PDF, PNG, SVG, dan file master"
-      ]
-     ]
-    },
-    {
-     "name": "Compro lengkap",
-     "price": 4000000,
-     "from": true,
-     "unit": "",
-     "desc": "PDF dan presentasi sekaligus, plus panduan brand.",
-     "bullets": [
-      "Logo dan panduan brand",
-      "Compro PDF dan presentasi",
-      "Sampai 20 halaman",
-      "Mockup lengkap dan template media sosial",
-      "3 kali revisi"
-     ],
-     "detail": [
-      [
-       "Waktu pengerjaan",
-       "Kurang dari 14 hari kerja"
-      ],
-      [
-       "Format",
-       "PDF dan presentasi"
-      ],
-      [
-       "Revisi gratis",
-       "3 putaran"
-      ],
-      [
-       "File",
-       "PDF, PPTX, PNG, SVG, dan file master"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cv",
-   "title": "CV dan surat lamaran",
-   "note": "Untuk pencari kerja dan fresh graduate. Selesai dalam 1 hari kerja, file PDF ringan (di bawah 500 KB) dan ramah ATS.",
-   "items": [
-    {
-     "name": "CV Standar (ATS)",
-     "price": 15000,
-     "from": false,
-     "unit": "per CV",
-     "desc": "Satu halaman, rapi, jelas, mudah dibaca sistem seleksi (ATS) dan HRD.",
-     "bullets": [
-      "Template bersih dan jelas, 1 halaman",
-      "Isi berdasarkan data diri kamu",
-      "File PDF ringan",
-      "2 kali revisi"
-     ],
-     "was": 25000,
-     "detail": [
-      [
-       "Isi",
-       "1 halaman, template bersih dan jelas"
-      ],
-      [
-       "Bahan dari klien",
-       "Data pribadi, pengalaman, dan pendidikan"
-      ],
-      [
-       "File",
-       "PDF ringan"
-      ],
-      [
-       "Revisi",
-       "2 kali"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "CV Kreatif",
-     "price": 25000,
-     "from": false,
-     "unit": "per CV",
-     "desc": "Tampilan lebih berwarna untuk desain, marketing, dan kreator.",
-     "bullets": [
-      "Template berwarna, foto dan ikon",
-      "File PDF ringan",
-      "2 kali revisi"
-     ],
-     "was": 35000,
-     "detail": [
-      [
-       "Isi",
-       "Template berwarna, foto, dan ikon"
-      ],
-      [
-       "Bahan dari klien",
-       "Data pribadi, pengalaman, dan foto"
-      ],
-      [
-       "File",
-       "PDF ringan"
-      ],
-      [
-       "Revisi",
-       "2 kali"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "Paket Lamaran Lengkap",
-     "price": 40000,
-     "from": false,
-     "unit": "per paket",
-     "pop": true,
-     "desc": "CV, surat lamaran, foto resmi, dan berkas jadi satu file.",
-     "bullets": [
-      "CV Standar atau Kreatif",
-      "Surat lamaran",
-      "Foto resmi (kemeja putih + dasi, atau jas)",
-      "Berkas (ijazah, KTP, dll) digabung jadi 1 PDF"
-     ],
-     "was": 50000,
-     "detail": [
-      [
-       "Isi",
-       "CV, surat lamaran, foto resmi, dan berkas digabung"
-      ],
-      [
-       "Foto resmi",
-       "Kemeja putih dan dasi, atau jas"
-      ],
-      [
-       "File",
-       "Berkas jadi 1 PDF"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "Tambahan opsional",
-     "price": 5000,
-     "from": true,
-     "unit": "per item",
-     "desc": "Tambah ke CV Standar atau Kreatif.",
-     "bullets": [
-      "Surat lamaran Rp 5.000",
-      "Foto resmi Rp 10.000",
-      "Gabung berkas PDF Rp 10.000",
-      "Versi bahasa Inggris Rp 20.000"
-     ],
-     "detail": [
-      [
-       "Surat lamaran",
-       "Rp 5.000"
-      ],
-      [
-       "Foto resmi",
-       "Rp 10.000"
-      ],
-      [
-       "Gabung berkas PDF",
-       "Rp 10.000"
-      ],
-      [
-       "Versi bahasa Inggris",
-       "Rp 20.000"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "foto",
-   "title": "Edit foto dan video",
-   "note": "Foto produk, potret, dan konten pendek.",
-   "items": [
-    {
-     "name": "Hapus background",
-     "price": 15000,
-     "from": false,
-     "unit": "per foto",
-     "desc": "Memotong objek, latar putih atau transparan.",
-     "bullets": [
-      "Minimal 5 foto",
-      "Hasil PNG atau JPG"
-     ],
-     "detail": [
-      [
-       "Jumlah",
-       "Minimal 5 foto"
-      ],
-      [
-       "Hasil",
-       "PNG atau JPG, latar putih atau transparan"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "Retouch foto produk",
-     "price": 25000,
-     "from": false,
-     "unit": "per foto",
-     "desc": "Merapikan foto produk supaya tampil bersih dan menarik di marketplace, katalog, dan media sosial.",
-     "bullets": [
-      "Koreksi warna dan kontras agar sesuai produk aslinya",
-      "Bersihkan noda, debu, dan goresan",
-      "Rapikan pencahayaan dan bayangan",
-      "Latar dirapikan (putih bersih atau sesuai permintaan)",
-      "Hasil JPG atau PNG siap unggah ke marketplace"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Koreksi warna dan kontras, bersihkan noda dan debu, rapikan cahaya, bayangan, dan latar"
-      ],
-      [
-       "Bahan dari klien",
-       "Foto produk asli, sebaiknya resolusi tinggi dan tidak buram"
-      ],
-      [
-       "Hasil",
-       "JPG atau PNG, ukuran sesuai kebutuhan marketplace atau media sosial"
-      ],
-      [
-       "Cocok untuk",
-       "Marketplace, katalog, dan media sosial"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan jumlah foto"
-      ]
-     ]
-    },
-    {
-     "name": "Retouch potret",
-     "price": 30000,
-     "from": false,
-     "unit": "per foto",
-     "desc": "Perapian foto orang dengan hasil yang tetap natural.",
-     "bullets": [
-      "Kulit, warna, dan cahaya",
-      "Hasil natural",
-      "1 kali revisi"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Kulit, warna, dan cahaya, hasil tetap natural"
-      ],
-      [
-       "Revisi",
-       "1 kali"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "Restorasi dan manipulasi foto",
-     "price": 100000,
-     "from": true,
-     "unit": "per foto",
-     "desc": "Foto lama yang rusak, atau penggabungan beberapa foto.",
-     "bullets": [
-      "Perbaikan goresan dan warna",
-      "Penggabungan objek",
-      "Harga sesuai tingkat kerusakan"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Perbaikan goresan dan warna, atau penggabungan objek"
-      ],
-      [
-       "Harga",
-       "Sesuai tingkat kerusakan, dikabari sebelum dikerjakan"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    },
-    {
-     "name": "Edit video pendek",
-     "price": 150000,
-     "from": true,
-     "unit": "per video",
-     "desc": "Reels, TikTok, atau Shorts sampai 60 detik.",
-     "bullets": [
-      "Potong, teks, dan musik",
-      "Rasio vertikal",
-      "Paket 10 video Rp 1.200.000"
-     ],
-     "detail": [
-      [
-       "Isi",
-       "Potong, teks, dan musik"
-      ],
-      [
-       "Format",
-       "Vertikal, sampai 60 detik"
-      ],
-      [
-       "Paket",
-       "10 video Rp 1.200.000"
-      ],
-      [
-       "Waktu pengerjaan",
-       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
-      ]
-     ]
-    }
-   ]
-  }
- ],
- "addons": [
-  {
-   "id": "hal",
-   "group": "Web",
-   "name": "Halaman tambahan",
-   "price": 300000,
-   "unit": "per halaman",
-   "qty": true,
-   "desc": "Tambah halaman di luar jumlah paket."
-  },
-  {
-   "id": "blog",
-   "group": "Web",
-   "name": "Blog atau berita",
-   "price": 500000,
-   "unit": "",
-   "desc": "Halaman artikel yang bisa kamu tambah sendiri."
-  },
-  {
-   "id": "toko",
-   "group": "Web",
-   "name": "Katalog dan pesan lewat WhatsApp",
-   "price": 1500000,
-   "unit": "",
-   "desc": "Sampai 30 produk, keranjang sederhana, pesanan dikirim ke WhatsApp."
-  },
-  {
-   "id": "bayar",
-   "group": "Web",
-   "name": "Pembayaran online",
-   "price": 1500000,
-   "unit": "",
-   "desc": "Integrasi gerbang pembayaran (biaya transaksi dari penyedia)."
-  },
-  {
-   "id": "bhs",
-   "group": "Web",
-   "name": "Dua bahasa (Indonesia dan Inggris)",
-   "price": 750000,
-   "unit": "per situs",
-   "desc": "Tombol ganti bahasa di seluruh halaman."
-  },
-  {
-   "id": "seo",
-   "group": "Web",
-   "name": "SEO lanjutan",
-   "price": 500000,
-   "unit": "",
-   "desc": "Riset kata kunci, judul dan deskripsi, peta situs."
-  },
-  {
-   "id": "ga",
-   "group": "Web",
-   "name": "Google Analytics dan Search Console",
-   "price": 150000,
-   "unit": "",
-   "desc": "Pasang dan ajarkan membaca laporannya."
-  },
-  {
-   "id": "maskot",
-   "group": "Web",
-   "name": "Maskot karakter untuk situs",
-   "price": 1000000,
-   "unit": "",
-   "desc": "Maskot buatan khusus yang tampil dan bergerak di situs. Di luar paket, dikerjakan setelah desain situs disetujui."
-  },
-  {
-   "id": "copy",
-   "group": "Web",
-   "name": "Penulisan teks",
-   "price": 150000,
-   "unit": "per halaman",
-   "qty": true,
-   "desc": "Kami tulis teks halaman dari informasi yang kamu beri."
-  },
-  {
-   "id": "migrasi",
-   "group": "Web",
-   "name": "Pindah dari situs lama",
-   "price": 500000,
-   "unit": "mulai dari",
-   "desc": "Pindah isi dan domain dari situs lama."
-  },
-  {
-   "id": "latih",
-   "group": "Web",
-   "name": "Pelatihan admin",
-   "price": 150000,
-   "unit": "per jam",
-   "qty": true,
-   "desc": "Belajar mengubah isi situs sendiri."
-  },
-  {
-   "id": "revk",
-   "group": "Revisi dan perubahan",
-   "name": "Revisi kecil tambahan",
-   "price": 75000,
-   "unit": "per putaran",
-   "qty": true,
-   "desc": "Ganti teks, warna, gambar, atau posisi, setelah jatah revisi habis."
-  },
-  {
-   "id": "revb",
-   "group": "Revisi dan perubahan",
-   "name": "Revisi besar",
-   "price": 250000,
-   "unit": "per putaran",
-   "qty": true,
-   "desc": "Ubah tata letak satu halaman atau beberapa bagian sekaligus."
-  },
-  {
-   "id": "romb",
-   "group": "Revisi dan perubahan",
-   "name": "Perombakan total",
-   "pct": 50,
-   "unit": "dari harga paket",
-   "desc": "Ganti konsep atau desain dari awal setelah desain disetujui."
-  },
-  {
-   "id": "kilat",
-   "group": "Revisi dan perubahan",
-   "name": "Pengerjaan kilat",
-   "pct": 30,
-   "unit": "dari harga paket",
-   "desc": "Waktu pengerjaan dipangkas sekitar separuh, sesuai jadwal kami."
-  },
-  {
-   "id": "konsep",
-   "group": "Desain",
-   "name": "Konsep logo tambahan",
-   "price": 150000,
-   "unit": "per konsep",
-   "qty": true,
-   "desc": "Satu arah desain baru di luar jatah konsep."
-  },
-  {
-   "id": "versi",
-   "group": "Desain",
-   "name": "Ukuran atau versi tambahan",
-   "price": 25000,
-   "unit": "per ukuran",
-   "qty": true,
-   "desc": "Ubah desain ke ukuran lain, misalnya spanduk jadi story."
-  },
-  {
-   "id": "master",
-   "group": "Desain",
-   "name": "File master (AI, PSD, atau PPTX)",
-   "price": 100000,
-   "unit": "",
-   "desc": "File sumber yang bisa kamu edit sendiri."
-  },
-  {
-   "id": "jam",
-   "group": "Lainnya",
-   "name": "Kerja per jam",
-   "price": 100000,
-   "unit": "per jam",
-   "qty": true,
-   "desc": "Untuk pekerjaan kecil di luar paket, dikerjakan sesuai jam yang disepakati."
-  },
-  {
-   "id": "konsul",
-   "group": "Lainnya",
-   "name": "Konsultasi",
-   "price": 100000,
-   "unit": "per jam",
-   "qty": true,
-   "desc": "Diskusi kebutuhan atau arahan teknis. 15 menit pertama gratis."
-  }
- ],
- "aturanRevisi": [
-  "Revisi adalah perbaikan di dalam brief awal (teks, warna, posisi, gambar). Jatah revisi tiap paket berlaku 14 hari setelah draf pertama dikirim.",
-  "Perubahan di luar brief, seperti halaman atau fitur baru, dihitung sebagai pekerjaan tambahan sesuai daftar Tambahan.",
-  "Perombakan total berarti mengganti konsep setelah desain disetujui, dihitung sebagian dari harga paket."
- ],
- "aturanBayar": [
-  "Pekerjaan dimulai setelah uang muka 50% dan bahan dari klien (teks, logo, foto) lengkap. Hari kerja dihitung sejak saat itu.",
-  "Pelunasan 50% setelah pekerjaan selesai dan sebelum file akhir atau situs diserahkan.",
-  "Jadwal dan jumlah halaman dituliskan di surat perjanjian sebelum mulai. Bahan yang terlambat dikirim menggeser jadwal, dan kami kabari kalau itu terjadi.",
-  "Domain dan hosting yang gratis di tahun pertama diperpanjang di tahun berikutnya sesuai paket Domain dan hosting. Kamu boleh memindahkannya ke penyedia lain."
- ]
+  ],
+  "aturanRevisi": [
+    "Revisi adalah perbaikan di dalam brief awal (teks, warna, posisi, gambar). Jatah revisi tiap paket berlaku 14 hari setelah draf pertama dikirim.",
+    "Perubahan di luar brief, seperti halaman atau fitur baru, dihitung sebagai pekerjaan tambahan sesuai daftar Tambahan.",
+    "Perombakan total berarti mengganti konsep setelah desain disetujui, dihitung sebagian dari harga paket."
+  ],
+  "aturanBayar": [
+    "Pekerjaan dimulai setelah uang muka 50% dan bahan dari klien (teks, logo, foto) lengkap. Hari kerja dihitung sejak saat itu.",
+    "Pelunasan 50% setelah pekerjaan selesai dan sebelum file akhir atau situs diserahkan.",
+    "Jadwal dan jumlah halaman dituliskan di surat perjanjian sebelum mulai. Bahan yang terlambat dikirim menggeser jadwal, dan kami kabari kalau itu terjadi.",
+    "Domain dan hosting yang gratis di tahun pertama diperpanjang di tahun berikutnya sesuai paket Domain dan hosting. Kamu boleh memindahkannya ke penyedia lain."
+  ]
 }
