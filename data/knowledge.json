@@ -34,9 +34,10 @@
         "service",
         "bikin apa",
         "kerjain apa",
-        "produk"
+        "produk",
+        "aplikasi"
       ],
-      "a": "Layanannya: pembuatan web (landing page, company profile, toko online, aplikasi web), desain (logo, identitas brand, spanduk, banner, brosur, kartu nama, feed Instagram), company profile PDF atau presentasi, CV dan surat lamaran, edit foto, dan edit video pendek. Rincian harga ada di bagian Harga.",
+      "a": "Layanannya: pembuatan web (landing page, company profile, toko online, aplikasi web), desain (logo, identitas brand, spanduk, banner, brosur, kartu nama, feed Instagram), company profile PDF atau presentasi, CV dan surat lamaran, edit foto, edit video pendek, dan aplikasi untuk UMKM dan sekolah (kasir toko, minimarket, dan kafe, aplikasi database, serta PPDB). Rincian harga ada di bagian Harga.",
       "links": [
         {
           "t": "Lihat layanan",
@@ -302,6 +303,43 @@
         {
           "t": "Contoh hasil",
           "u": "#contoh"
+        }
+      ]
+    },
+    {
+      "id": "aplikasi-umkm",
+      "k": [
+        "kasir",
+        "aplikasi kasir",
+        "pos",
+        "minimarket",
+        "warung",
+        "sembako",
+        "toko",
+        "kafe",
+        "cafe",
+        "umkm",
+        "stok",
+        "struk",
+        "database",
+        "aplikasi data",
+        "ppdb",
+        "p2db",
+        "penerimaan siswa",
+        "siswa baru",
+        "peserta didik",
+        "pendaftaran siswa",
+        "sekolah"
+      ],
+      "a": "Ada layanan aplikasi untuk UMKM dan sekolah. Kasir warung dan toko (sembako, kelontong, minimarket kecil) mulai Rp 3.500.000: catat penjualan, cetak struk, stok, dan laporan harian. Kasir kafe dan restoran kecil mulai Rp 5.000.000: menu, pesanan per meja, struk, dan laporan. Aplikasi PPDB sekolah mulai Rp 7.500.000: pendaftaran online calon siswa, unggah berkas, verifikasi oleh panitia, pengumuman, dan rekap data. Ada juga web dan aplikasi database mulai Rp 5.000.000. Harga akhir menyesuaikan fitur lewat konsultasi.",
+      "links": [
+        {
+          "t": "Lihat harga",
+          "u": "#harga"
+        },
+        {
+          "t": "Hubungi kami",
+          "u": "#kontak"
         }
       ]
     }

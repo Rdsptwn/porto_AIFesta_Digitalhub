@@ -184,7 +184,7 @@
     },
     {
       "id": "umkm",
-      "title": "Aplikasi kasir dan data untuk UMKM",
+      "title": "Aplikasi untuk UMKM dan sekolah",
       "items": [
         {
           "name": "Kasir warung dan toko",
@@ -279,6 +279,54 @@
             [
               "Serah terima",
               "Aplikasi siap pakai, panduan, dan pelatihan"
+            ]
+          ]
+        },
+        {
+          "name": "Aplikasi PPDB sekolah",
+          "price": 7500000,
+          "from": true,
+          "unit": "",
+          "desc": "Penerimaan peserta didik baru (PPDB) online untuk sekolah.",
+          "bullets": [
+            "Formulir pendaftaran online untuk calon siswa",
+            "Unggah berkas dan data orang tua",
+            "Verifikasi berkas dan daftar pendaftar oleh panitia",
+            "Pengumuman hasil seleksi",
+            "Rekap dan ekspor data ke Excel"
+          ],
+          "detail": [
+            [
+              "Waktu pengerjaan",
+              "Disepakati setelah konsultasi"
+            ],
+            [
+              "Alur seleksi",
+              "Disesuaikan aturan sekolah (jalur, kuota, dan jadwal)"
+            ],
+            [
+              "Perangkat",
+              "Peramban di HP atau laptop"
+            ],
+            [
+              "Revisi",
+              "Sesuai kesepakatan per tahap"
+            ],
+            [
+              "Bahan dari klien",
+              "Aturan seleksi, daftar berkas, dan logo sekolah"
+            ],
+            [
+              "Hosting",
+              "Disesuaikan kebutuhan; bisa memakai paket Domain dan hosting kami"
+            ],
+            [
+              "Pembayaran",
+              "Bertahap: DP, lalu pelunasan saat serah terima"
+            ],
+            [
+              "Serah terima",
+              "Aplikasi siap pakai, panduan, dan pelatihan panitia"
             ]
           ]
         },
