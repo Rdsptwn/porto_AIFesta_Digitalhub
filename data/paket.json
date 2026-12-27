@@ -197,6 +197,24 @@
       "Domain .com atau .id",
       "Hosting dan SSL",
       "Gratis tahun pertama untuk Profile Plus"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Domain .com atau .id, hosting, dan SSL"
+      ],
+      [
+       "Perpanjangan",
+       "Tiap tahun; tahun pertama gratis untuk Profile Plus"
+      ],
+      [
+       "Pindah penyedia",
+       "Boleh, kami bantu serah terima data situs"
+      ],
+      [
+       "Dikelola oleh",
+       "AIFesta Digital Hub"
+      ]
      ]
     },
     {
@@ -209,6 +227,24 @@
       "Sampai 5 perubahan teks atau gambar",
       "Cek keamanan dan kecepatan",
       "Cadangan data"
+     ],
+     "detail": [
+      [
+       "Perubahan isi",
+       "Sampai 5 perubahan teks atau gambar per bulan"
+      ],
+      [
+       "Pengecekan",
+       "Keamanan dan kecepatan, rutin"
+      ],
+      [
+       "Cadangan",
+       "Data situs dicadangkan"
+      ],
+      [
+       "Paket gratis",
+       "Company Profile 1 bulan, Profile Plus dan Web Custom 3 bulan"
+      ]
      ]
     }
    ]
@@ -328,6 +364,28 @@
      "bullets": [
       "Paket 12 desain Rp 600.000",
       "1 kali revisi per desain"
+     ],
+     "detail": [
+      [
+       "Revisi",
+       "1 kali per desain, di dalam brief awal"
+      ],
+      [
+       "Paket",
+       "12 desain Rp 600.000"
+      ],
+      [
+       "Bahan dari klien",
+       "Teks, logo, dan foto"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     }
    ]
@@ -347,6 +405,32 @@
       "Ukuran bebas, file siap cetak",
       "2 kali revisi",
       "Cetak lewat mitra percetakan, harga cetak terpisah"
+     ],
+     "detail": [
+      [
+       "Ukuran",
+       "Bebas; backdrop dan baliho mulai Rp 250.000"
+      ],
+      [
+       "Revisi",
+       "2 kali, di dalam brief awal"
+      ],
+      [
+       "File",
+       "Siap cetak"
+      ],
+      [
+       "Cetak",
+       "Lewat mitra percetakan, biaya cetak dan ongkir terpisah"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     },
     {
@@ -359,6 +443,32 @@
       "Ukuran standar 60x160 atau 80x200 cm",
       "2 kali revisi",
       "File siap cetak"
+     ],
+     "detail": [
+      [
+       "Ukuran",
+       "60x160 atau 80x200 cm"
+      ],
+      [
+       "Revisi",
+       "2 kali, di dalam brief awal"
+      ],
+      [
+       "File",
+       "Siap cetak"
+      ],
+      [
+       "Cetak",
+       "Lewat mitra percetakan, biaya cetak terpisah"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     },
     {
@@ -371,6 +481,32 @@
       "Ukuran A4, A5, atau lipat tiga",
       "Foto dan teks dari klien",
       "2 kali revisi"
+     ],
+     "detail": [
+      [
+       "Ukuran",
+       "A4, A5, atau lipat tiga"
+      ],
+      [
+       "Harga",
+       "Satu sisi mulai Rp 150.000, dua sisi mulai Rp 250.000"
+      ],
+      [
+       "Bahan dari klien",
+       "Foto dan teks"
+      ],
+      [
+       "Revisi",
+       "2 kali, di dalam brief awal"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     },
     {
@@ -383,6 +519,32 @@
       "Ukuran standar",
       "Depan dan belakang",
       "File siap cetak"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Depan dan belakang, ukuran standar"
+      ],
+      [
+       "File",
+       "Siap cetak"
+      ],
+      [
+       "Bahan dari klien",
+       "Logo dan data kontak"
+      ],
+      [
+       "Cetak",
+       "Lewat mitra percetakan, biaya cetak terpisah"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     },
     {
@@ -395,6 +557,28 @@
       "Ukuran sesuai kemasan",
       "Garis potong disiapkan",
       "2 kali revisi"
+     ],
+     "detail": [
+      [
+       "Ukuran",
+       "Sesuai kemasan"
+      ],
+      [
+       "Garis potong",
+       "Disiapkan"
+      ],
+      [
+       "Revisi",
+       "2 kali, di dalam brief awal"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     },
     {
@@ -407,6 +591,28 @@
       "Harga naik sesuai jumlah halaman",
       "Siap cetak atau dibagikan lewat WhatsApp",
       "2 kali revisi"
+     ],
+     "detail": [
+      [
+       "Harga",
+       "Naik sesuai jumlah halaman"
+      ],
+      [
+       "Hasil",
+       "Siap cetak atau dibagikan lewat WhatsApp"
+      ],
+      [
+       "Revisi",
+       "2 kali, di dalam brief awal"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ],
+      [
+       "Pembayaran",
+       "Uang muka 50% di awal, pelunasan sebelum file diserahkan"
+      ]
      ]
     }
    ]
@@ -536,7 +742,29 @@
       "File PDF ringan",
       "2 kali revisi"
      ],
-     "was": 25000
+     "was": 25000,
+     "detail": [
+      [
+       "Isi",
+       "1 halaman, template bersih"
+      ],
+      [
+       "Bahan dari klien",
+       "Data pribadi, pengalaman, dan pendidikan"
+      ],
+      [
+       "File",
+       "PDF ringan"
+      ],
+      [
+       "Revisi",
+       "2 kali"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
+     ]
     },
     {
      "name": "CV Kreatif",
@@ -549,7 +777,29 @@
       "File PDF ringan",
       "2 kali revisi"
      ],
-     "was": 35000
+     "was": 35000,
+     "detail": [
+      [
+       "Isi",
+       "Template berwarna, foto, dan ikon"
+      ],
+      [
+       "Bahan dari klien",
+       "Data pribadi, pengalaman, dan foto"
+      ],
+      [
+       "File",
+       "PDF ringan"
+      ],
+      [
+       "Revisi",
+       "2 kali"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
+     ]
     },
     {
      "name": "Paket Lamaran Lengkap",
@@ -564,7 +814,25 @@
       "Foto resmi (kemeja putih + dasi, atau jas)",
       "Berkas (ijazah, KTP, dll) digabung jadi 1 PDF"
      ],
-     "was": 50000
+     "was": 50000,
+     "detail": [
+      [
+       "Isi",
+       "CV, surat lamaran, foto resmi, dan berkas digabung"
+      ],
+      [
+       "Foto resmi",
+       "Kemeja putih dan dasi, atau jas"
+      ],
+      [
+       "File",
+       "Berkas jadi 1 PDF"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
+     ]
     },
     {
      "name": "Tambahan opsional",
@@ -577,6 +845,24 @@
       "Foto resmi Rp 10.000",
       "Gabung berkas PDF Rp 10.000",
       "Versi bahasa Inggris Rp 20.000"
+     ],
+     "detail": [
+      [
+       "Surat lamaran",
+       "Rp 5.000"
+      ],
+      [
+       "Foto resmi",
+       "Rp 10.000"
+      ],
+      [
+       "Gabung berkas PDF",
+       "Rp 10.000"
+      ],
+      [
+       "Versi bahasa Inggris",
+       "Rp 20.000"
+      ]
      ]
     }
    ]
@@ -595,6 +881,20 @@
      "bullets": [
       "Minimal 5 foto",
       "Hasil PNG atau JPG"
+     ],
+     "detail": [
+      [
+       "Jumlah",
+       "Minimal 5 foto"
+      ],
+      [
+       "Hasil",
+       "PNG atau JPG, latar putih atau transparan"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
      ]
     },
     {
@@ -607,6 +907,20 @@
       "Koreksi warna dan kontras",
       "Bersihkan noda dan debu",
       "Siap untuk marketplace"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Koreksi warna dan kontras, bersihkan noda dan debu"
+      ],
+      [
+       "Cocok untuk",
+       "Marketplace dan media sosial"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
      ]
     },
     {
@@ -619,6 +933,20 @@
       "Kulit, warna, dan cahaya",
       "Hasil natural",
       "1 kali revisi"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Kulit, warna, dan cahaya, hasil tetap natural"
+      ],
+      [
+       "Revisi",
+       "1 kali"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
      ]
     },
     {
@@ -631,6 +959,20 @@
       "Perbaikan goresan dan warna",
       "Penggabungan objek",
       "Harga tergantung tingkat kerusakan"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Perbaikan goresan dan warna, atau penggabungan objek"
+      ],
+      [
+       "Harga",
+       "Tergantung tingkat kerusakan, dikabari sebelum dikerjakan"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
      ]
     },
     {
@@ -643,6 +985,24 @@
       "Potong, teks, dan musik",
       "Rasio vertikal",
       "Paket 10 video Rp 1.200.000"
+     ],
+     "detail": [
+      [
+       "Isi",
+       "Potong, teks, dan musik"
+      ],
+      [
+       "Format",
+       "Vertikal, sampai 60 detik"
+      ],
+      [
+       "Paket",
+       "10 video Rp 1.200.000"
+      ],
+      [
+       "Waktu pengerjaan",
+       "Disepakati saat pesan, menyesuaikan antrean dan kelengkapan bahan"
+      ]
      ]
     }
    ]

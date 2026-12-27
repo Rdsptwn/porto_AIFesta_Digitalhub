@@ -69,7 +69,7 @@ Tayang gratis: di GitHub, Settings, Pages, pilih branch `main` dan folder `/ (ro
 Warna: Obsidian `#0D1117`, Pure Oxygen `#F8FAFC`, Cobalt `#0052FF`, Cyan `#00E5FF`, Graphite `#8994A5`. Huruf: Unbounded 700 (wordmark dan judul), Montserrat (teks), JetBrains Mono (label). Aturan lengkap ada di `brand.html`.
 
 ## Harga (`data/paket.json`)
-Bagian "Harga" di situs dan jawaban Fesa soal harga dibaca dari `data/paket.json`. Ubah angka di sana saja. Semua angka adalah **usulan awal**, disusun dari perbandingan vendor Bekasi, Jakarta, dan Jawa Barat, belum pernah dipakai ke klien. Biaya domain dan hosting Hostinger per klien belum diverifikasi.
+Bagian "Harga" di situs dan jawaban Fesa soal harga dibaca dari `data/paket.json`. Ubah angka di sana saja. Semua angka adalah **usulan awal**, belum pernah dipakai ke klien. Sebagai acuan: kisaran pasar 2026 dari [Next IT](https://next-it.co.id/blog/berapa-biaya-buat-website-profesional-di-2026-panduan-lengkap-untuk-pemilik-bisnis) (landing page Rp 3-8 jt, company profile Rp 8-25 jt, toko online Rp 25-100 jt, aplikasi custom Rp 100-500 jt) dan satu proposal agensi 2020 sebagai contoh isi paket. Harga paket web kita di bawah kisaran itu; Web Custom "mulai Rp 10 jt" hanya cocok untuk fitur sederhana. Maskot di situs adalah tambahan berbayar (Rp 1.000.000, usulan), bukan bagian paket. Biaya domain dan hosting Hostinger per klien belum diverifikasi.
 
 ### Acuan harga (dicek 16 Des 2026, harga "mulai dari" di halaman vendor)
 Semua vendor ini berjualan online ke seluruh Indonesia. Tidak ada yang kuberhasilkan temukan khusus Bekasi/Tambun, jadi ini harga pasar nasional, bukan survei lokal.
@@ -98,3 +98,9 @@ Karya klien (Des 2026): PT Metal Trindo Jaya dan PPMT Al Kautsar Tambun. Mockup 
 Ulasan klien (Ira, Uly, Adit, Niko) di data/contoh.json, sudah disetujui klien.
 
 Detail karya: klik kartu di Karya atau galeri Contoh hasil membuka jendela per halaman. Isi di `data/studi.json` (halaman, keterangan, penjelasan "kenapa desainnya begini") dan gambarnya di `assets/img/studi/`. Penjelasan ditulis dari tampilan hasil akhir; ubah di JSON jika niat desain aslinya berbeda. Logika di `assets/js/studi.js`.
+
+## SEO dan berbagi tautan
+Semua halaman punya `canonical`, `og:*`, dan `twitter:card` (gambar `assets/img/og.jpg`, 1200x630). Ada `robots.txt`, `sitemap.xml`, dan `404.html`. Alamat dasar yang dipakai: https://rdsptwn.github.io/porto_AIFesta_Digitalhub/. Kalau situs pindah domain (mis. Hostinger), ganti alamat itu di semua halaman, `robots.txt`, dan `sitemap.xml`. Gambar og belum dites lewat pratinjau WhatsApp atau Facebook.
+
+## Karya: Kampus AIFesta
+Gambar kartu (`assets/img/kampus.webp`, `kampus-m.webp`) diambil dari repo Kampus-AIFesta-DH yang dijalankan lokal, dengan nama tamu netral. RW SUPER sudah dihapus dari daftar karya (proyek mangkrak).
