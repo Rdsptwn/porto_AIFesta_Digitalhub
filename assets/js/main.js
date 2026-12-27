@@ -501,7 +501,7 @@
       ['t', 'Ingat, indeks bukan satu saham. IHSG naik tidak berarti semua saham ikut naik.', 1, 'ihsg'],
       ['k', 'Kalau angka BI Rate atau kurs, boleh asal ambil dari mana saja?', 1, ''],
       ['t', 'Jangan. Cek ke sumber resmi seperti BI atau BEI, dan catat tanggal datanya.', 1, 'cek'],
-      ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten. Dua situs kalian lahir di sini.', 0, ''],
+      ['f', 'Kalau bagianku: bikin web yang rapi, cepat di HP, dan tampilannya konsisten. Tiga situs kalian lahir di sini.', 0, ''],
       ['t', 'Dan aku bantu edukasinya, bukan saran beli atau jual. Hoaam… tim yang pas.', 0, ''],
       ['k', 'Yuk, mampir ke LearnHub atau EwoksAcademy lewat tombol di bawah!', 0, '']
     ];

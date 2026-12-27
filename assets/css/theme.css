@@ -218,3 +218,6 @@ html,body{overflow-x:clip}
 .duo-a img{display:block;margin:0 auto;width:100%;max-width:96px;height:auto;image-rendering:pixelated}
 .duo-a a{display:block;border-radius:12px}.duo-a a:focus-visible{outline:3px solid var(--co);outline-offset:4px}
 @media(max-width:760px){.duo{grid-template-columns:repeat(2,1fr);row-gap:22px}.duo-a img{max-width:80px}}
+.rules li>a[download],.rules li>a[href*="index"]{display:inline-block;padding:11px 0;min-height:44px;box-sizing:border-box}
+
+.foot-in>a{display:inline-block;padding:11px 0}

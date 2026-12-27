@@ -96,9 +96,12 @@
         "mascot",
         "festi",
         "kancil",
-        "rusa"
+        "rusa",
+        "ayu",
+        "humas",
+        "kampus"
       ],
-      "a": "Ada tiga maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot EwoksAcademy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Di bagian Fesa, Festi & Tido kami mengobrol bertiga.",
+      "a": "Ada empat maskot. Aku Fesa, kucing robot berheadphone, maskot AIFesta Digital Hub. Tido adalah maskot EwoksAcademy, bocah ngantuk berpiyama yang bisa berganti baju profesor. Festi si Kancil adalah maskot AIFesta LearnHub, berkalung bintang dan bertopi pesta. Ayu adalah Humas Kampus AIFesta yang memandu tamu keliling kampus. Di bagian Fesa, Festi, Tido & Ayu kami berkumpul, dan aku, Festi, dan Tido ngobrol bertiga.",
       "links": [
         {
           "t": "Fesa & Tido",
