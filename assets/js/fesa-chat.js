@@ -30,7 +30,7 @@
     return o.length ? 'Kamu bisa hubungi kami lewat ' + o.join(', ') + '.' : 'Kontak resmi belum diisi di situs ini, jadi aku belum bisa kasih nomor atau email. Aku tidak mau mengarang. Coba cek lagi nanti di bagian Kontak.';
   }
   function projAnswer(p) {
-    var t = p.title + ' (' + (STATUS[p.status] || 'Rencana') + '). ' + p.desc;
+    var t = (p.brand ? p.brand + ': ' : '') + p.title + ' (' + (STATUS[p.status] || 'Rencana') + '). ' + p.desc;
     if (p.tags && p.tags.length) t += ' Teknologi/topik: ' + p.tags.join(', ') + '.';
     var links = [];
     if (p.url && /^https:\/\//.test(p.url)) links.push({ t: 'Buka ' + (p.short || p.title), u: p.url });

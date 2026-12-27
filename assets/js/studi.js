@@ -40,7 +40,7 @@
     box.querySelector('.sd-title').textContent = c.title;
     box.querySelector('.sd-sub').textContent = c.sub || '';
     var why = c.why || [];
-    box.querySelector('.sd-why').innerHTML = why.length ? '<h3>Kenapa desainnya begini</h3>' + why.map(function (w) { return '<div class="sd-w"><b>' + esc(w.t) + '</b><p>' + esc(w.d) + '</p></div>'; }).join('') : '';
+    box.querySelector('.sd-why').innerHTML = why.length ? '<h3>Penjelasan desain</h3>' + why.map(function (w) { return '<div class="sd-w"><b>' + esc(w.t) + '</b><p>' + esc(w.d) + '</p></div>'; }).join('') : '';
     box.querySelector('.sd-note').textContent = c.note || '';
     box.querySelector('.sd-thumbs').innerHTML = c.pages.map(function (p, k) { return '<button type="button" class="sd-th" data-i="' + k + '" aria-label="Halaman ' + (k + 1) + '"><img src="' + esc(okImg(p.img) ? p.img : '') + '" alt="" loading="lazy"></button>'; }).join('');
     box.hidden = false; document.documentElement.classList.add('sd-open');

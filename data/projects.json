@@ -3,7 +3,7 @@
   "items": [
     {
       "id": "ewoks",
-      "title": "EwoksAcademy",
+      "title": "Situs edukasi investasi saham",
       "desc": "Situs edukasi investasi saham Indonesia: peta konglomerat, rekomendasi bot dari candle, watchlist, dan data pasar yang diperbarui otomatis.",
       "cat": "web",
       "status": "live",
@@ -17,11 +17,12 @@
       "repo": "",
       "img": "assets/img/ewoks.webp",
       "imgM": "assets/img/ewoks-m.webp",
-      "short": "EwoksAcademy"
+      "short": "EwoksAcademy",
+      "brand": "EwoksAcademy"
     },
     {
       "id": "learnhub",
-      "title": "AIFesta LearnHub",
+      "title": "Platform latihan soal gratis",
       "desc": "Latihan soal dari TK sampai tes kerja (CPNS, BUMN, psikotes, TOEFL), gratis dan tanpa akun. Ada simulasi SKD, pembuat CV ATS, dan maskot Festi si Kancil.",
       "cat": "web",
       "status": "live",
@@ -35,11 +36,12 @@
       "repo": "",
       "img": "assets/img/learnhub.webp",
       "imgM": "assets/img/learnhub-m.webp",
-      "short": "LearnHub"
+      "short": "LearnHub",
+      "brand": "AIFesta LearnHub"
     },
     {
       "id": "kampus-ai",
-      "title": "Kampus AIFesta",
+      "title": "Kampus virtual agen AI",
       "desc": "Kampus virtual bergaya pixel isometrik. Agen AI berperan sebagai dosen dan staf: rapat, mengobrol, dan mencari skill baru. Pengunjung membuat avatar, memarkir mobil, lalu jalan keliling, masuk gedung, atau tanya Ayu si Humas.",
       "cat": "web",
       "status": "live",
@@ -52,11 +54,12 @@
       "repo": "",
       "img": "assets/img/kampus.webp",
       "short": "Kampus AI",
-      "imgM": "assets/img/kampus-m.webp"
+      "imgM": "assets/img/kampus-m.webp",
+      "brand": "AIFesta Digital Hub"
     },
     {
       "id": "brand-aifesta",
-      "title": "AIFesta Digital Hub (identitas)",
+      "title": "Identitas brand lengkap",
       "desc": "Logo, sistem warna, tipografi, mockup situs, stationery, dan merchandise.",
       "cat": "desain",
       "status": "done",
@@ -68,12 +71,13 @@
       "repo": "",
       "img": "assets/img/brand/t-aif-ui.webp",
       "short": "Brand AIFesta",
-      "studi": "aifesta"
+      "studi": "aifesta",
+      "brand": "AIFesta Digital Hub"
     },
     {
       "id": "brand-serra",
-      "title": "Serra Studio (brand)",
-      "desc": "Identitas studio kreatif: logotipe, kartu nama, tote bag, dan mobil.",
+      "title": "Identitas brand studio kreatif",
+      "desc": "Logotipe dan ikon S, tipografi dan palet warna, kartu nama, poster, tote bag, mobil, dan feed Instagram.",
       "cat": "desain",
       "status": "done",
       "tags": [
@@ -84,12 +88,13 @@
       "repo": "",
       "img": "assets/img/brand/t-serra.webp",
       "short": "Serra Studio",
-      "studi": "serra"
+      "studi": "serra",
+      "brand": "Serra Studio"
     },
     {
       "id": "brand-santai",
-      "title": "Santai Coffee (brand)",
-      "desc": "Brand guideline kedai kopi: logo, maskot, palet, kemasan, dan signage.",
+      "title": "Brand guideline kedai kopi",
+      "desc": "Logo dan variasinya, maskot capybara, palet warna, tipografi, kemasan gelas dan tas, papan nama, dan tampilan gedung.",
       "cat": "desain",
       "status": "done",
       "tags": [
@@ -100,11 +105,12 @@
       "repo": "",
       "img": "assets/img/brand/t-santai.webp",
       "short": "Santai Coffee",
-      "studi": "santai"
+      "studi": "santai",
+      "brand": "Santai Coffee"
     },
     {
       "id": "mtj",
-      "title": "PT Metal Trindo Jaya",
+      "title": "Paket logo, kartu nama, dan compro",
       "desc": "Paket identitas: logo, kartu nama, dan company profile 13 halaman.",
       "cat": "desain",
       "status": "done",
@@ -117,11 +123,12 @@
       "repo": "",
       "img": "assets/img/contoh/mtj-paket.webp",
       "short": "PT Metal Trindo Jaya",
-      "studi": "mtj"
+      "studi": "mtj",
+      "brand": "PT Metal Trindo Jaya"
     },
     {
       "id": "kautsar",
-      "title": "PPMT Al Kautsar Tambun",
+      "title": "Paket acara Haflah dan Maulid 2026",
       "desc": "Paket acara Haflah dan Maulid 2026: banner, logo, pin, dan sertifikat. Souvenir berupa konsep.",
       "cat": "desain",
       "status": "done",
@@ -135,7 +142,8 @@
       "repo": "",
       "img": "assets/img/contoh/ak-paket.webp",
       "short": "PPMT Al Kautsar",
-      "studi": "kautsar"
+      "studi": "kautsar",
+      "brand": "PPMT Al Kautsar Tambun"
     }
   ]
 }

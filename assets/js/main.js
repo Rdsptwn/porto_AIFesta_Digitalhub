@@ -34,7 +34,8 @@
     var sd = p.studi ? ' data-studi="' + esc(p.studi) + '"' : '';
     var more = p.studi ? '<button type="button" class="pc-more" data-studi="' + esc(p.studi) + '">Lihat detail dan penjelasan</button>' : '';
     return '<article class="pc"' + sd + '>' + img + '<div class="pc-body">' +
-      '<div class="pc-top"><h3>' + esc(p.title) + '</h3><span class="badge ' + esc(p.status) + '">' + st + '</span></div>' +
+      '<div class="pc-top">' + (p.brand ? '<p class="pc-brand">' + esc(p.brand) + '</p>' : '') + '<span class="badge ' + esc(p.status) + '">' + st + '</span></div>' +
+      '<h3>' + esc(p.title) + '</h3>' +
       '<p class="pc-meta">' + esc(cap(CATLBL[p.cat] || p.cat || '')) + (p.tags && p.tags[0] && p.tags[0].toLowerCase() !== String(CATLBL[p.cat] || p.cat).toLowerCase() ? ' · ' + esc(p.tags[0]) : '') + '</p>' +
       '<p>' + esc(p.desc) + '</p>' +
       (tags ? '<ul class="tags" aria-label="Topik">' + tags + '</ul>' : '') +
@@ -133,12 +134,12 @@
       return '<fieldset class="ad-g"><legend>' + esc(g) + '</legend>' + gr[g].map(function (a) {
         var pr = a.pct ? '+' + a.pct + '% ' + esc(a.unit) : (a.unit === 'mulai dari' ? 'mulai ' + rp(a.price) : rp(a.price) + ' <small>' + esc(a.unit) + '</small>');
         return '<div class="ad"><label class="ad-l"><input type="checkbox" data-a="' + esc(a.id) + '"><span class="ad-t"><b>' + esc(a.name) + '</b><small>' + esc(a.desc) + '</small></span><span class="ad-p">' + pr + '</span></label>' +
-          (a.qty ? '<input class="ad-q" type="number" min="1" max="20" value="1" data-q="' + esc(a.id) + '" aria-label="Jumlah ' + esc(a.name) + '">' : '') + '</div>';
+          (a.qty ? '<input class="ad-q" type="number" min="1" max="20" value="1" data-q="' + esc(a.id) + '" aria-label="Jumlah ' + esc(a.name) + '">' : '<span class="ad-q0" aria-hidden="true"></span>') + '</div>';
       }).join('') + '</fieldset>';
     }).join('');
     box.innerHTML = '<div class="calc-f"><label class="calc-sel"><span>Paket dasar</span><select id="calcBase">' + opts + '</select></label>' + list + '</div>' +
-      '<aside class="calc-s" aria-live="polite"><h4>Ringkasan estimasi</h4><div id="calcRows"></div><div class="calc-t"><span>Total perkiraan</span><b id="calcTot">Rp 0</b></div><p class="calc-n" id="calcNote"></p>' +
-      (wa ? '<a class="btn" id="calcWa" href="#" target="_blank" rel="noopener noreferrer">Kirim estimasi lewat WhatsApp</a>' : '') + '</aside>';
+      '<aside class="calc-s" aria-live="polite"><h4>Ringkasan estimasi</h4><div id="calcRows"></div><div class="calc-t"><span>Total perkiraan</span><b id="calcTot">Rp 0</b></div>' +
+      (wa ? '<a class="btn" id="calcWa" href="#" target="_blank" rel="noopener noreferrer">Kirim estimasi lewat WhatsApp</a>' : '') + '<p class="calc-n calc-n-b" id="calcNote"></p></aside>';
     function calc() {
       var bi = +$('calcBase').value, base = bi >= 0 ? bases[bi].it : null, bp = base ? base.price : 0, rows = [], tot = bp, lines = [], fromAny = !!(base && base.from);
       if (base) { rows.push([base.name, bp]); lines.push('- ' + base.name + (base.from ? ' (mulai ' : ' (') + rp(bp) + ')'); }
@@ -177,7 +178,9 @@
       return '<div class="pk-group"><h3 class="h-sm">' + esc(g.title) + '</h3><p class="pk-gnote">' + esc(g.note || '') + '</p><div class="pk-grid">' + cards + '</div></div>';
     }).join('');
     renderHitung(P, wa);
-    var au = $('aturan'); if (au) au.innerHTML = (P.aturan || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+    var li = function (a) { return (a || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join(''); };
+    var ar = $('aturanRevisi'); if (ar) ar.innerHTML = li(P.aturanRevisi);
+    var ab = $('aturanBayar'); if (ab) ab.innerHTML = li(P.aturanBayar);
     var n = $('paketNote'); if (n) n.innerHTML = (P.catatan || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
   }
 
@@ -508,7 +511,7 @@
     if (!box || !btn || !fig.f || !fig.k || !ct) return;
     function stopSpeak() { for (var k in fig) fig[k].classList.remove('speak'); box.classList.remove('caret'); }
     function done() { clearInterval(typing); typing = null; txt.textContent = full; stopSpeak(); sr.textContent = full; schedule(); }
-    function schedule() { clearTimeout(wait); if (!reduce && vis) wait = setTimeout(function () { show(i + 1); }, 2600); }
+    function schedule() { clearTimeout(wait); if (!reduce && vis) wait = setTimeout(function () { show(i + 1); }, 6500); }
     function show(n) {
       clearInterval(typing); clearTimeout(wait);
       i = (n + L.length) % L.length; var l = L[i], s = l[0];
@@ -520,7 +523,7 @@
       stopSpeak(); full = l[1]; pos = 0;
       if (reduce) { txt.textContent = full; sr.textContent = full; return; }
       fig[s].classList.add('speak'); box.classList.add('caret'); txt.textContent = '';
-      typing = setInterval(function () { pos += 1; txt.textContent = full.slice(0, pos); if (pos >= full.length) done(); }, 24);
+      typing = setInterval(function () { pos += 1; txt.textContent = full.slice(0, pos); if (pos >= full.length) done(); }, 48);
     }
     btn.addEventListener('click', function () { if (typing) done(); else show(i + 1); });
     show(0);

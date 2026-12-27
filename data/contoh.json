@@ -100,7 +100,7 @@
       "id": "brand-serra",
       "cat": "brand",
       "title": "Serra Studio",
-      "desc": "Identitas studio kreatif: logotipe, tipografi, kartu nama, tote bag, mobil.",
+      "desc": "Logotipe dan ikon S, tipografi dan palet warna, kartu nama, poster, tote bag, mobil, dan feed Instagram.",
       "img": "assets/img/brand/t-serra.webp",
       "studi": "serra#0"
     },
@@ -132,7 +132,7 @@
       "id": "brand-santai",
       "cat": "brand",
       "title": "Santai Coffee",
-      "desc": "Brand guideline kedai kopi: logo, maskot, palet warna, kemasan, dan signage.",
+      "desc": "Logo dan variasinya, maskot capybara, palet warna, tipografi, kemasan gelas dan tas, papan nama, dan tampilan gedung.",
       "img": "assets/img/brand/t-santai.webp",
       "studi": "santai#0"
     },
@@ -189,7 +189,7 @@
       "id": "brosur",
       "cat": "cetak",
       "title": "Brosur lipat tiga",
-      "desc": "Daftar layanan, harga, dan tombol hubungi.",
+      "desc": "Daftar layanan, harga, dan kontak yang bisa dihubungi.",
       "img": "assets/img/contoh/brosur.webp"
     },
     {

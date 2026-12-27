@@ -190,3 +190,14 @@ html,body{overflow-x:clip}
 .pk ul{margin-bottom:20px}
 
 .swatches i{box-shadow:inset 0 0 0 1px var(--line)}
+
+/* kartu karya: nama brand dulu, lalu judul karya, lalu deskripsi */
+.pc-top{align-items:center}
+.pc-brand{margin:0;font:700 13px var(--body);letter-spacing:.02em;color:var(--co)}
+[data-theme="dark"] .pc-brand{color:var(--cy)}
+
+/* kalkulator: kolom harga sejajar, ringkasan di bawah daftar saat layar sempit, catatan di bawah tombol */
+.ad-q0{width:72px;flex:none}
+.calc-n-b{margin:14px 0 0}
+#aturanRevisi,#aturanBayar,#paketNote{margin-top:12px}
+@media (max-width:860px){.ad-q0{display:none}.calc-s{order:0}}
