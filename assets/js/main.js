@@ -77,12 +77,12 @@
     if (!ul) return;
     var wa = String(s.wa || '').replace(/\D/g, '');
     function btn(label, href, title, ext) { return '<li><a class="btn" href="' + href + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' title="' + esc(title) + '">' + label + '</a></li>'; }
-    if (wa) out.push(btn('WhatsApp', 'https://wa.me/' + wa, 'WhatsApp', true));
-    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push(btn('Email', 'mailto:' + esc(s.email), s.email, false));
+    if (wa) out.push(btn('Chat WhatsApp', 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Halo AIFesta Digital Hub, saya mau tanya soal layanan web, desain, atau aplikasi.'), 'WhatsApp', true));
+    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s.email || '')) out.push(btn('Kirim email', 'mailto:' + esc(s.email) + '?subject=' + encodeURIComponent('Tanya layanan AIFesta Digital Hub'), s.email, false));
     var ig = String(s.instagram || '').replace(/[^\w.]/g, '');
-    if (ig) out.push(btn('Instagram', 'https://instagram.com/' + ig, '@' + ig, true));
+    if (ig) out.push(btn('Lihat Instagram', 'https://instagram.com/' + ig, '@' + ig, true));
     var li = /^https:\/\/(www\.)?linkedin\.com\/in\/[\w\-%]+\/?$/.test(String(s.linkedin || '')) ? s.linkedin : '';
-    if (li) out.push(btn('LinkedIn', li, 'LinkedIn', true));
+    if (li) out.push(btn('Lihat LinkedIn', li, 'LinkedIn', true));
     ul.innerHTML = out.length ? out.join('') : '<li>Kontak akan ditampilkan di sini setelah diisi.</li>';
   }
 
