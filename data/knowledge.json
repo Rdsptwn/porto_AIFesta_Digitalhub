@@ -334,7 +334,7 @@
         "pendaftaran siswa",
         "sekolah"
       ],
-      "a": "Ada layanan aplikasi untuk UMKM dan sekolah. Kasir warung dan toko (sembako, kelontong, minimarket kecil) mulai Rp 3.500.000: catat penjualan, cetak struk, stok, dan laporan harian. Kasir kafe dan restoran kecil mulai Rp 5.000.000: menu, pesanan per meja, struk, dan laporan. Aplikasi PPDB sekolah mulai Rp 7.500.000: pendaftaran online calon siswa, unggah berkas, verifikasi oleh panitia, pengumuman, dan rekap data. Ada juga web dan aplikasi database mulai Rp 5.000.000. Harga akhir menyesuaikan fitur lewat konsultasi.",
+      "a": "Ada layanan aplikasi untuk UMKM dan sekolah. Kasir warung dan toko (sembako, kelontong, minimarket kecil) mulai Rp 3.500.000: catat penjualan, cetak struk, stok, dan laporan harian. Kasir kafe dan restoran kecil mulai Rp 5.000.000: menu, pesanan per meja, struk, dan laporan. Aplikasi PPDB sekolah mulai Rp 7.500.000: pendaftaran online calon siswa, unggah berkas, verifikasi oleh panitia, pengumuman, dan rekap data. Ada juga web dan aplikasi database mulai Rp 5.000.000. Harga akhir menyesuaikan fitur lewat konsultasi. Demo PPDB dengan data contoh bisa dicoba di https://rdsptwn.github.io/ppdb-demo/ (sekolah fiktif, bukan klien nyata).",
       "links": [
         {
           "t": "Lihat harga",

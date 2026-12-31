@@ -58,6 +58,23 @@
       "brand": "AIFesta Digital Hub"
     },
     {
+      "id": "ppdb-demo",
+      "title": "Demo aplikasi PPDB sekolah",
+      "desc": "Contoh sistem penerimaan peserta didik baru dengan data contoh (sekolah fiktif Yayasan Cahaya Insani, PG sampai SMA/SMK). Calon murid mengisi formulir, membayar, mengikuti tes atau observasi, lalu mengecek status dengan nomor daftar. Panitia punya halaman sendiri.",
+      "cat": "web",
+      "status": "live",
+      "tags": [
+        "Demo",
+        "PPDB",
+        "Sekolah"
+      ],
+      "url": "https://rdsptwn.github.io/ppdb-demo/",
+      "repo": "",
+      "img": "assets/img/ppdb-demo.webp",
+      "short": "Demo PPDB",
+      "brand": "AIFesta Digital Hub"
+    },
+    {
       "id": "brand-aifesta",
       "title": "Identitas brand lengkap",
       "desc": "Logo, sistem warna, tipografi, mockup situs, stationery, dan merchandise.",
