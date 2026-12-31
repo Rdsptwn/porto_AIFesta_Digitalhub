@@ -75,6 +75,23 @@
       "brand": "AIFesta Digital Hub"
     },
     {
+      "id": "kasir-demo",
+      "title": "Demo aplikasi kasir kafe dan warung",
+      "desc": "Contoh kasir untuk kafe, warung, dan usaha sejenis dengan data contoh. Ada struk, stok, foto produk, rekap penjualan dengan unduhan Excel dan PDF, serta pilihan tema warna. Data tersimpan di browser perangkat dan QRIS dikonfirmasi manual. PIN demo: pemilik 1234, kasir 0000.",
+      "cat": "web",
+      "status": "live",
+      "tags": [
+        "Demo",
+        "Kasir",
+        "UMKM"
+      ],
+      "url": "https://rdsptwn.github.io/Kasir-demo/",
+      "repo": "",
+      "img": "assets/img/kasir-demo.webp",
+      "short": "Demo Kasir",
+      "brand": "AIFesta Digital Hub"
+    },
+    {
       "id": "brand-aifesta",
       "title": "Identitas brand lengkap",
       "desc": "Logo, sistem warna, tipografi, mockup situs, stationery, dan merchandise.",
