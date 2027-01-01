@@ -221,3 +221,5 @@ html,body{overflow-x:clip}
 .rules li>a[download],.rules li>a[href*="index"]{display:inline-block;padding:11px 0;min-height:44px;box-sizing:border-box}
 
 .foot-in>a{display:inline-block;padding:11px 0}
+
+.foot-n{margin-top:-14px;padding-bottom:28px;font-size:13px;line-height:1.5;color:var(--gr)}

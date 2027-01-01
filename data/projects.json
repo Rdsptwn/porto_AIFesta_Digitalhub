@@ -59,19 +59,19 @@
     },
     {
       "id": "ppdb-demo",
-      "title": "Demo aplikasi PPDB sekolah",
-      "desc": "Contoh sistem penerimaan peserta didik baru dengan data contoh (sekolah fiktif Yayasan Cahaya Insani, PG sampai SMA/SMK). Calon murid mengisi formulir, membayar, mengikuti tes atau observasi, lalu mengecek status dengan nomor daftar. Panitia punya halaman sendiri.",
+      "title": "Demo aplikasi SPMB sekolah",
+      "desc": "Contoh sistem SPMB (sistem penerimaan murid baru, dulu disebut PPDB) dengan data contoh (sekolah fiktif Yayasan Cahaya Insani, PG sampai SMA/SMK). Calon murid mengisi formulir, membayar, mengikuti tes atau observasi, lalu mengecek status dengan nomor daftar. Panitia punya halaman sendiri.",
       "cat": "web",
       "status": "live",
       "tags": [
         "Demo",
-        "PPDB",
+        "SPMB",
         "Sekolah"
       ],
       "url": "https://rdsptwn.github.io/ppdb-demo/",
       "repo": "",
       "img": "assets/img/ppdb-demo.webp",
-      "short": "Demo PPDB",
+      "short": "Demo SPMB",
       "brand": "AIFesta Digital Hub"
     },
     {

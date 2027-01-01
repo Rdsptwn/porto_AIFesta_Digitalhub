@@ -283,11 +283,11 @@
           ]
         },
         {
-          "name": "Aplikasi PPDB sekolah",
+          "name": "Aplikasi SPMB sekolah",
           "price": 7500000,
           "from": true,
           "unit": "",
-          "desc": "Penerimaan peserta didik baru (PPDB) online untuk sekolah.",
+          "desc": "Sistem penerimaan murid baru (SPMB, dulu PPDB) online untuk sekolah.",
           "bullets": [
             "Formulir pendaftaran online untuk calon siswa",
             "Unggah berkas dan data orang tua",
