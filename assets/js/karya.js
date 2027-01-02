@@ -6,7 +6,8 @@
   function okUrl(s) { return /^https:\/\/[\w.\-\/~%?=&#:]+$/.test(s || ''); }
   var id = (new URLSearchParams(location.search).get('k') || '').replace(/[^\w-]/g, '');
   var WA = '';
-  Promise.all([fetch('data/studi.json').then(function (r) { return r.json(); }), fetch('data/site.json').then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (r) {
+  var VER = (document.currentScript && document.currentScript.src.match(/v=(\d+)/) || [0, Date.now()])[1];
+  Promise.all([fetch('data/studi.json?v=' + VER).then(function (r) { return r.json(); }), fetch('data/site.json').then(function (r) { return r.json(); }).catch(function () { return {}; })]).then(function (r) {
     var D = r[0]; WA = (r[1] && r[1].wa) || '';
     var c = D[id];
     if (!c) {

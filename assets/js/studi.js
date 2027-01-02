@@ -1,11 +1,12 @@
 (function () {
   'use strict';
   var DATA = null, cur = null, idx = 0, last = null, box;
+  var VER = (document.currentScript && document.currentScript.src.match(/v=(\d+)/) || [0, Date.now()])[1];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function okImg(s) { return /^assets\/[\w\-./]+$/.test(s || ''); }
   function load() {
     if (DATA) return Promise.resolve(DATA);
-    return fetch('data/studi.json').then(function (r) { return r.json(); }).then(function (j) { DATA = j; return j; });
+    return fetch('data/studi.json?v=' + VER).then(function (r) { return r.json(); }).then(function (j) { DATA = j; return j; });
   }
   function build() {
     if (box) return;
