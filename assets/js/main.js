@@ -185,6 +185,11 @@
   }
 
   /* ---------- layar monitor 3D ---------- */
+  var swapTok = 0, preloaded = false, cache = {};
+  function ready(u) {
+    if (cache[u]) return cache[u];
+    return cache[u] = new Promise(function (res) { var i = new Image(); i.onload = i.onerror = function () { res(); }; i.src = u; });
+  }
   function showScreen(i, manual) {
     if (!items.length) return;
     cur = (i + items.length) % items.length;
@@ -193,12 +198,19 @@
     var d = String(p.desc || '');
     $('ms-p').textContent = (STATUS[p.status] || 'Rencana') + '. ' + (d.length > 78 ? d.slice(0, 76) + '…' : d);
     var im = $('ms-img'), src = p.imgD || p.img, safe = src && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(src);
-    if (safe) { im.src = src; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
-    scr.classList.toggle('hasimg', !!safe);
     var pm = $('pm-img'), ps = $('pscreen');
-    if (pm) { var mok = p.imgM && /^assets\/[\w\-./]+$/.test(p.imgM); if (mok) { pm.src = p.imgM; pm.alt = 'Tampilan HP ' + p.title; pm.hidden = false; } else { pm.hidden = true; pm.removeAttribute('src'); } ps.classList.toggle('hasimg', !!mok); }
+    var mok = !!(pm && p.imgM && /^assets\/[\w\-./]+$/.test(p.imgM));
+    var tok = ++swapTok;
+    /* tampilkan monitor dan HP sekaligus setelah keduanya siap, supaya HP tidak telat */
+    Promise.all([safe ? ready(src) : 0, mok ? ready(p.imgM) : 0]).then(function () {
+      if (tok !== swapTok) return;
+      if (safe) { im.src = src; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
+      scr.classList.toggle('hasimg', !!safe);
+      if (pm) { if (mok) { pm.src = p.imgM; pm.alt = 'Tampilan HP ' + p.title; pm.hidden = false; } else { pm.hidden = true; pm.removeAttribute('src'); } ps.classList.toggle('hasimg', mok); }
+      if (!reduce) { scr.classList.remove('swap'); void scr.offsetWidth; scr.classList.add('swap'); }
+    });
+    if (!preloaded) { preloaded = true; setTimeout(function () { items.forEach(function (q) { [q.imgD || q.img, q.imgM].forEach(function (u) { if (u && /^assets\/[\w\-./]+$/.test(u)) ready(u); }); }); }, 1200); }
     $('now').textContent = p.title;
-    if (!reduce) { scr.classList.remove('swap'); void scr.offsetWidth; scr.classList.add('swap'); }
     document.querySelectorAll('.tab').forEach(function (t, k) { t.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
     if (manual && auto) { clearInterval(auto); auto = null; }
   }
