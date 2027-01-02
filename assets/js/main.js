@@ -192,9 +192,9 @@
     $('ms-h').textContent = p.short || p.title;
     var d = String(p.desc || '');
     $('ms-p').textContent = (STATUS[p.status] || 'Rencana') + '. ' + (d.length > 78 ? d.slice(0, 76) + '…' : d);
-    var im = $('ms-img'), src = p.img, safe = src && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(src);
+    var im = $('ms-img'), src = p.imgD || p.img, safe = src && /^(assets\/|\.\/assets\/)[\w\-./]+$/.test(src);
     if (safe) { im.src = src; im.alt = 'Tampilan situs ' + p.title; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
-    scr.classList.toggle('hasimg', !!(p.img && /^assets\/[\w\-./]+$/.test(p.img)));
+    scr.classList.toggle('hasimg', !!safe);
     var pm = $('pm-img'), ps = $('pscreen');
     if (pm) { var mok = p.imgM && /^assets\/[\w\-./]+$/.test(p.imgM); if (mok) { pm.src = p.imgM; pm.alt = 'Tampilan HP ' + p.title; pm.hidden = false; } else { pm.hidden = true; pm.removeAttribute('src'); } ps.classList.toggle('hasimg', !!mok); }
     $('now').textContent = p.title;

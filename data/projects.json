@@ -71,6 +71,8 @@
       "url": "https://rdsptwn.github.io/ppdb-demo/",
       "repo": "",
       "img": "assets/img/ppdb-demo-hp.webp",
+      "imgD": "assets/img/ppdb-demo-desk.webp",
+      "imgM": "assets/img/ppdb-demo-mob.webp",
       "short": "Demo SPMB",
       "brand": "AIFesta Digital Hub"
     },
@@ -88,6 +90,8 @@
       "url": "https://rdsptwn.github.io/Kasir-demo/",
       "repo": "",
       "img": "assets/img/kasir-demo-hp.webp",
+      "imgD": "assets/img/kasir-demo-desk.webp",
+      "imgM": "assets/img/kasir-demo-mob.webp",
       "short": "Demo Kasir",
       "brand": "AIFesta Digital Hub"
     },
