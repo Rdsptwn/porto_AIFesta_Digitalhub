@@ -5,71 +5,105 @@
     "pages": [
       {
         "img": "assets/img/studi/mtj/00-paket.webp",
-        "cap": "Ringkasan paket: logo, kartu nama, dan company profile."
+        "cap": "Ringkasan paket: logo, kartu nama, dan company profile.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/mtj/01-logo.webp",
-        "cap": "Logo utama dan variasinya: latar gelap, satu warna putih, ikon, dan foto profil."
+        "cap": "Logo utama dan variasinya: latar gelap, satu warna putih, ikon, dan foto profil.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/mtj/02-kartu-mockup.webp",
-        "cap": "Kartu nama, sisi depan dan sisi dalam. Kontak pada gambar ini diburamkan."
+        "cap": "Kartu nama, sisi depan dan sisi dalam. Kontak pada gambar ini diburamkan.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/mtj/03-kartu-depan.webp",
-        "cap": "Sisi depan: hanya logo, supaya merek langsung terbaca."
+        "cap": "Sisi depan: hanya logo, supaya merek langsung terbaca.",
+        "w": 1050,
+        "h": 600
       },
       {
         "img": "assets/img/studi/mtj/04-kartu-dalam.webp",
-        "cap": "Sisi dalam: nama, jabatan, lalu telepon, alamat, dan email. Kontak diburamkan."
+        "cap": "Sisi dalam: nama, jabatan, lalu telepon, alamat, dan email. Kontak diburamkan.",
+        "w": 1050,
+        "h": 600
       },
       {
         "img": "assets/img/studi/mtj/05-compro-mockup.webp",
-        "cap": "Company profile 13 halaman dalam format PDF."
+        "cap": "Company profile 13 halaman dalam format PDF.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/mtj/c01.webp",
-        "cap": "Compro halaman 1: Sampul."
+        "cap": "Compro halaman 1: Sampul.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c02.webp",
-        "cap": "Compro halaman 2: Daftar isi."
+        "cap": "Compro halaman 2: Daftar isi.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c03.webp",
-        "cap": "Compro halaman 3: Tentang kami."
+        "cap": "Compro halaman 3: Tentang kami.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c04.webp",
-        "cap": "Compro halaman 4: Visi."
+        "cap": "Compro halaman 4: Visi.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c05.webp",
-        "cap": "Compro halaman 5: Misi."
+        "cap": "Compro halaman 5: Misi.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c06.webp",
-        "cap": "Compro halaman 6: Struktur organisasi."
+        "cap": "Compro halaman 6: Struktur organisasi.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c07.webp",
-        "cap": "Compro halaman 7: Layanan."
+        "cap": "Compro halaman 7: Layanan.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c09.webp",
-        "cap": "Compro halaman 9: Produk machining."
+        "cap": "Compro halaman 9: Produk machining.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c10.webp",
-        "cap": "Compro halaman 10: Produk fabrikasi."
+        "cap": "Compro halaman 10: Produk fabrikasi.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c11.webp",
-        "cap": "Compro halaman 11: Mesin produksi. Halaman 8 (legalitas) dan 12 (kontak) tidak ditampilkan."
+        "cap": "Compro halaman 11: Mesin produksi. Halaman 8 (legalitas) dan 12 (kontak) tidak ditampilkan.",
+        "w": 1400,
+        "h": 787
       },
       {
         "img": "assets/img/studi/mtj/c13.webp",
-        "cap": "Compro halaman 13: Penutup."
+        "cap": "Compro halaman 13: Penutup.",
+        "w": 1400,
+        "h": 787
       }
     ],
     "why": [
@@ -90,7 +124,9 @@
         "d": "Foto industri dibuat redup di belakang teks supaya tulisan tetap terbaca. Halaman isi memakai pola sama: panel gelap berisi logo di kiri, panel terang berisi teks di kanan."
       }
     ],
-    "note": "Halaman legalitas dan kontak compro tidak ditampilkan, dan kontak pada kartu diburamkan."
+    "note": "Halaman legalitas dan kontak compro tidak ditampilkan, dan kontak pada kartu diburamkan.",
+    "kat": "Identitas dan company profile",
+    "scope": "Logo, kartu nama, company profile"
   },
   "kautsar": {
     "title": "PPMT Al Kautsar Tambun",
@@ -98,39 +134,57 @@
     "pages": [
       {
         "img": "assets/img/studi/kautsar/00-paket.webp",
-        "cap": "Ringkasan paket acara."
+        "cap": "Ringkasan paket acara.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/kautsar/01-banner-mockup.webp",
-        "cap": "Banner terpasang pada tiang."
+        "cap": "Banner terpasang pada tiang.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/kautsar/02-banner-penuh.webp",
-        "cap": "Banner utuh, rasio sekitar 3,2 banding 1."
+        "cap": "Banner utuh, rasio sekitar 3,2 banding 1.",
+        "w": 2400,
+        "h": 750
       },
       {
         "img": "assets/img/studi/kautsar/03-logo.webp",
-        "cap": "Logo ponpes dan logo majelis, dipakai terpisah dan berdampingan."
+        "cap": "Logo ponpes dan logo majelis, dipakai terpisah dan berdampingan.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/kautsar/04-pin-mockup.webp",
-        "cap": "Pin 5,8 cm dan kartu kemasannya."
+        "cap": "Pin 5,8 cm dan kartu kemasannya.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/kautsar/05-pin-desain.webp",
-        "cap": "Desain pin: dua logo, ornamen emas, judul acara, dan nomor 01."
+        "cap": "Desain pin: dua logo, ornamen emas, judul acara, dan nomor 01.",
+        "w": 1000,
+        "h": 1000
       },
       {
         "img": "assets/img/studi/kautsar/06-sertifikat-mockup.webp",
-        "cap": "Sertifikat A4 lanskap. Nama dan teks pada gambar hanya contoh."
+        "cap": "Sertifikat A4 lanskap. Nama dan teks pada gambar hanya contoh.",
+        "w": 1600,
+        "h": 900
       },
       {
         "img": "assets/img/studi/kautsar/07-sertifikat-kosong.webp",
-        "cap": "Lembar sertifikat kosong, siap diisi."
+        "cap": "Lembar sertifikat kosong, siap diisi.",
+        "w": 1800,
+        "h": 1272
       },
       {
         "img": "assets/img/studi/kautsar/08-souvenir.webp",
-        "cap": "Souvenir: totebag, mug, buku catatan, tali dan kartu ID, stiker, pin. Konsep dari aset acara."
+        "cap": "Souvenir: totebag, mug, buku catatan, tali dan kartu ID, stiker, pin. Konsep dari aset acara.",
+        "w": 1600,
+        "h": 900
       }
     ],
     "why": [
@@ -151,7 +205,9 @@
         "d": "Ornamen hijau hanya di sisi kiri, tengahnya lapang untuk nama peserta. Logo dibuat samar sebagai watermark agar tidak menabrak teks, dan ada garis tanda tangan di bawah."
       }
     ],
-    "note": "Teks nama peserta pada sertifikat hanya contoh. Souvenir adalah konsep dari aset acara, bukan produk yang sudah dicetak."
+    "note": "Teks nama peserta pada sertifikat hanya contoh. Souvenir adalah konsep dari aset acara, bukan produk yang sudah dicetak.",
+    "kat": "Desain acara",
+    "scope": "Banner, logo, pin, sertifikat, souvenir"
   },
   "aifesta": {
     "title": "AIFesta Digital Hub (identitas)",
@@ -159,15 +215,21 @@
     "pages": [
       {
         "img": "assets/img/brand/aif-ui.webp",
-        "cap": "Konstruksi logo, sistem warna, mockup situs dan HP."
+        "cap": "Konstruksi logo, sistem warna, mockup situs dan HP.",
+        "w": 1992,
+        "h": 2988
       },
       {
         "img": "assets/img/brand/aif-kartu.webp",
-        "cap": "Kartu nama, presentasi A4, kaos, dan tote bag."
+        "cap": "Kartu nama, presentasi A4, kaos, dan tote bag.",
+        "w": 1992,
+        "h": 3748
       },
       {
         "img": "assets/img/brand/aif-redesain.webp",
-        "cap": "Hierarki merek, tipografi, warna, favicon, dan aplikasi pada kendaraan."
+        "cap": "Hierarki merek, tipografi, warna, favicon, dan aplikasi pada kendaraan.",
+        "w": 1988,
+        "h": 1086
       }
     ],
     "why": [
@@ -180,7 +242,9 @@
         "d": "Warna dan huruf yang sama dipakai di situs, kartu nama, kaos, dan kendaraan, jadi merek terlihat sama di mana pun."
       }
     ],
-    "note": "Papan ini karya sendiri, bukan pesanan klien."
+    "note": "Papan ini karya sendiri, bukan pesanan klien.",
+    "kat": "Identitas brand (karya sendiri)",
+    "scope": "Konstruksi logo, antarmuka, stationery, merchandise"
   },
   "serra": {
     "title": "Serra Studio",
@@ -188,7 +252,9 @@
     "pages": [
       {
         "img": "assets/img/brand/serra.webp",
-        "cap": "Papan identitas Serra Studio."
+        "cap": "Papan identitas Serra Studio.",
+        "w": 1992,
+        "h": 2988
       }
     ],
     "why": [
@@ -201,7 +267,9 @@
         "d": "Logotipe dibuat dari huruf S yang tebal dan melengkung. Bentuk itu diulang sebagai pola dan ikon."
       }
     ],
-    "note": "Karya untuk klien (Serra Studio)."
+    "note": "Karya untuk klien (Serra Studio).",
+    "kat": "Identitas brand",
+    "scope": "Logotipe, tipografi, palet, kartu nama, poster, feed Instagram"
   },
   "santai": {
     "title": "Santai Coffee",
@@ -209,7 +277,9 @@
     "pages": [
       {
         "img": "assets/img/brand/santai.webp",
-        "cap": "Brand guideline Santai Coffee."
+        "cap": "Brand guideline Santai Coffee.",
+        "w": 1992,
+        "h": 3744
       }
     ],
     "why": [
@@ -222,7 +292,9 @@
         "d": "Maskot berkacamata memberi sifat santai pada merek, sesuai namanya, dan bisa dipakai di kemasan, stiker, dan media sosial."
       }
     ],
-    "note": "Karya untuk klien (Santai Coffee)."
+    "note": "Karya untuk klien (Santai Coffee).",
+    "kat": "Identitas brand",
+    "scope": "Logo, maskot, palet, kemasan, papan nama"
   },
   "cv": {
     "title": "Contoh CV klien",
@@ -230,47 +302,69 @@
     "pages": [
       {
         "img": "assets/img/studi/cv/alan-0.webp",
-        "cap": "CV Alan S., Operator Produksi. Desain dengan foto bulat dan blok warna lembut. Pengalaman kerja ditata dalam kotak per perusahaan."
+        "cap": "CV Alan S., Operator Produksi. Desain dengan foto bulat dan blok warna lembut. Pengalaman kerja ditata dalam kotak per perusahaan.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/dede-ats-0.webp",
-        "cap": "CV Dede Y., Branch Manager (versi ATS). Satu kolom, teks polos, dan urutan bagian baku, supaya mudah dibaca sistem pelamar kerja (ATS)."
+        "cap": "CV Dede Y., Branch Manager (versi ATS). Satu kolom, teks polos, dan urutan bagian baku, supaya mudah dibaca sistem pelamar kerja (ATS).",
+        "w": 2083,
+        "h": 2948
       },
       {
         "img": "assets/img/studi/cv/dede-non-0.webp",
-        "cap": "CV Dede Y., Branch Manager (versi non-ATS). Isi yang sama dalam tampilan berdesain: kolom samping berwarna dan foto bulat."
+        "cap": "CV Dede Y., Branch Manager (versi non-ATS). Isi yang sama dalam tampilan berdesain: kolom samping berwarna dan foto bulat.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/diah-0.webp",
-        "cap": "CV Diah N., Operator Produksi (Assembling). Kolom samping biru dengan foto di atas, lalu pengalaman dan pendidikan di kolom utama."
+        "cap": "CV Diah N., Operator Produksi (Assembling). Kolom samping biru dengan foto di atas, lalu pengalaman dan pendidikan di kolom utama.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/johnson-0.webp",
-        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 1 dari 2. CV dua halaman berbahasa Inggris dengan ikon per bagian dan blok keahlian berwarna hijau."
+        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 1 dari 2. CV dua halaman berbahasa Inggris dengan ikon per bagian dan blok keahlian berwarna hijau.",
+        "w": 2083,
+        "h": 2947
       },
       {
         "img": "assets/img/studi/cv/johnson-1.webp",
-        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 2 dari 2. Lanjutan: pendidikan, kursus, organisasi, dan keahlian."
+        "cap": "CV Johnson A., Purchasing dan Admin. Halaman 2 dari 2. Lanjutan: pendidikan, kursus, organisasi, dan keahlian.",
+        "w": 2083,
+        "h": 2947
       },
       {
         "img": "assets/img/studi/cv/khisni-0.webp",
-        "cap": "CV Khisni M., Operator Produksi. Latar sudut abu-abu, foto di kolom kiri, pendidikan dan pengalaman di kolom kanan."
+        "cap": "CV Khisni M., Operator Produksi. Latar sudut abu-abu, foto di kolom kiri, pendidikan dan pengalaman di kolom kanan.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/fathur-0.webp",
-        "cap": "CV Fathur R., Operator Produksi. Kolom samping biru-abu dengan foto bulat. Keahlian dan pengalaman organisasi mudah ditemukan."
+        "cap": "CV Fathur R., Operator Produksi. Kolom samping biru-abu dengan foto bulat. Keahlian dan pengalaman organisasi mudah ditemukan.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/nurul-0.webp",
-        "cap": "CV Nurul H., Akuntansi dan Operator Produksi. Kelir ungu-magenta dengan foto bulat. Pengalaman dan latar pendidikan dipisah jelas."
+        "cap": "CV Nurul H., Akuntansi dan Operator Produksi. Kelir ungu-magenta dengan foto bulat. Pengalaman dan latar pendidikan dipisah jelas.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/rikeu-0.webp",
-        "cap": "CV Rikeu N., Operator Produksi. Foto besar di kolom kiri, kolom kontak biru tua, dan teks utama yang lega."
+        "cap": "CV Rikeu N., Operator Produksi. Foto besar di kolom kiri, kolom kontak biru tua, dan teks utama yang lega.",
+        "w": 2085,
+        "h": 2949
       },
       {
         "img": "assets/img/studi/cv/rio-0.webp",
-        "cap": "CV Rio S., Operator dan Helper. Header foto gedung dengan foto bulat, lalu profil, keahlian, dan pengalaman dalam satu halaman."
+        "cap": "CV Rio S., Operator dan Helper. Header foto gedung dengan foto bulat, lalu profil, keahlian, dan pengalaman dalam satu halaman.",
+        "w": 2085,
+        "h": 2949
       }
     ],
     "why": [
@@ -287,6 +381,86 @@
         "d": "Untuk lamaran lewat portal, tersedia versi polos satu kolom yang mudah dibaca sistem. Contohnya pada CV Dede."
       }
     ],
-    "note": "Data diri klien disamarkan atas izin klien."
+    "note": "Data diri klien disamarkan atas izin klien.",
+    "kat": "CV dan lamaran",
+    "scope": "CV standar (ATS) dan kreatif"
+  },
+  "kasir": {
+    "title": "Demo aplikasi kasir kafe dan warung",
+    "sub": "Contoh aplikasi kasir untuk kafe dan warung: pilih menu, atur pesanan, lalu bayar. Bisa dipakai di laptop maupun HP.",
+    "kat": "Aplikasi untuk UMKM",
+    "scope": "Aplikasi kasir, daftar produk, riwayat transaksi, tutup kasir",
+    "demo": "https://rdsptwn.github.io/Kasir-demo/",
+    "demoTeks": "Coba demo langsung",
+    "pages": [
+      {
+        "img": "assets/img/kasir-demo-hp.webp",
+        "cap": "Satu aplikasi, dua ukuran layar: laptop untuk meja kasir, HP untuk pelayan atau pemilik.",
+        "w": 3200,
+        "h": 1676
+      },
+      {
+        "img": "assets/img/kasir-demo-desk.webp",
+        "cap": "Tampilan laptop: menu dikelompokkan per kategori, panel pesanan di kanan menampilkan rincian dan total yang siap dibayar.",
+        "w": 2560,
+        "h": 1552
+      },
+      {
+        "img": "assets/img/kasir-demo-mob.webp",
+        "cap": "Tampilan HP: daftar menu bersusun satu kolom dengan tombol besar yang mudah ditekan.",
+        "w": 1170,
+        "h": 2445
+      }
+    ],
+    "why": [
+      {
+        "t": "Cepat dipakai",
+        "d": "Menu ditekan sekali untuk masuk ke pesanan, jadi kasir tidak perlu mengetik."
+      },
+      {
+        "t": "Satu aplikasi untuk semua layar",
+        "d": "Tampilannya menyesuaikan laptop atau HP, jadi tidak perlu membeli perangkat khusus."
+      }
+    ],
+    "note": "Ini demo dengan data contoh, bukan klien nyata. Untuk mencobanya: PIN pemilik 1234, PIN kasir 0000."
+  },
+  "spmb": {
+    "title": "Demo aplikasi SPMB sekolah",
+    "sub": "Contoh sistem penerimaan murid baru (SPMB, dulu disebut PPDB) untuk yayasan dengan banyak jenjang, dari playgroup sampai SMA/SMK.",
+    "kat": "Aplikasi untuk sekolah",
+    "scope": "Beranda pendaftaran, pilihan jenjang, alur pendaftaran",
+    "demo": "https://rdsptwn.github.io/ppdb-demo/",
+    "demoTeks": "Coba demo langsung",
+    "pages": [
+      {
+        "img": "assets/img/ppdb-demo-hp.webp",
+        "cap": "Beranda pendaftaran di laptop dan HP.",
+        "w": 3200,
+        "h": 1676
+      },
+      {
+        "img": "assets/img/ppdb-demo-desk.webp",
+        "cap": "Tampilan laptop: orang tua langsung melihat jenjang yang dibuka dan alur pendaftarannya.",
+        "w": 2560,
+        "h": 1552
+      },
+      {
+        "img": "assets/img/ppdb-demo-mob.webp",
+        "cap": "Tampilan HP: isi yang sama, ditata satu kolom karena kebanyakan orang tua mendaftar lewat ponsel.",
+        "w": 1170,
+        "h": 2445
+      }
+    ],
+    "why": [
+      {
+        "t": "Orang tua tahu harus mulai dari mana",
+        "d": "Jenjang dan langkah pendaftaran ada di halaman pertama, tanpa perlu membaca panduan panjang."
+      },
+      {
+        "t": "Satu yayasan, banyak jenjang",
+        "d": "Semua jenjang ada di satu tempat, jadi sekolah tidak perlu membuat situs terpisah untuk tiap jenjang."
+      }
+    ],
+    "note": "Ini demo dengan data contoh. Yayasan dan sekolah di dalamnya fiktif, bukan klien nyata."
   }
 }

@@ -56,7 +56,7 @@
     var el = e.target.closest('[data-studi],[data-simple]'); if (!el) return;
     if (el.hasAttribute('data-simple')) return openSimple(el);
     var v = el.getAttribute('data-studi').split('#');
-    load().then(function (D) { if (D[v[0]]) open(D[v[0]], +v[1] || 0); });
+    if (/^[\w-]+$/.test(v[0])) location.href = 'karya.html?k=' + v[0] + (+v[1] ? '#p' + ((+v[1]) + 1) : '');
   });
   document.addEventListener('keydown', function (e) {
     if (box && !box.hidden) {
