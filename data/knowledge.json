@@ -369,6 +369,26 @@
           "u": "index.html#kontak"
         }
       ]
+    },
+    {
+      "id": "privasi",
+      "k": [
+        "privasi",
+        "kebijakan privasi",
+        "data pribadi saya",
+        "cookie",
+        "syarat",
+        "ketentuan",
+        "analitik",
+        "dilacak"
+      ],
+      "a": "Situs ini tidak memakai formulir, akun, cookie pelacak, atau analitik. Aku sendiri menjawab dari data di situs dan pertanyaanmu tidak dikirim ke server. Aturan lengkapnya, termasuk cara minta data atau karya dihapus, ada di halaman Privasi dan syarat.",
+      "links": [
+        {
+          "t": "Privasi dan syarat",
+          "u": "privasi.html"
+        }
+      ]
     }
   ]
 }

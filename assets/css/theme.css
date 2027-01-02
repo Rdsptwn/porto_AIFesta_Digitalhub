@@ -223,3 +223,12 @@ html,body{overflow-x:clip}
 .foot-in>a{display:inline-block;padding:11px 0}
 
 .foot-n{margin-top:-14px;padding-bottom:28px;font-size:13px;line-height:1.5;color:var(--gr)}
+
+.legal h2{margin:32px 0 8px;font-size:1.15rem}.legal p,.legal li{max-width:70ch;line-height:1.65}.legal ul{padding-left:20px}.legal li{margin-bottom:6px}
+.faq details{max-width:760px;border:1px solid var(--line);border-radius:14px;background:var(--sl);margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;font-weight:600;min-height:48px;position:relative;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;font-size:1.3rem;color:var(--co)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0;padding:0 18px 16px;line-height:1.65}
+.faq summary:focus-visible{outline:2px solid var(--co);outline-offset:2px;border-radius:14px}

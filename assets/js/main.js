@@ -21,7 +21,7 @@
   function cap(s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); }
   function card(p) {
     var img = safeImg(p.img)
-      ? '<img class="pc-img" src="' + esc(p.img) + '" alt="Tampilan ' + esc(p.title) + '" loading="lazy" width="1200" height="628">'
+      ? '<img class="pc-img" src="' + esc(p.imgS || p.img) + '"' + (p.imgS ? ' srcset="' + esc(p.imgS) + ' 1200w, ' + esc(p.img) + ' 3200w" sizes="(max-width:700px) 92vw, 560px"' : '') + ' alt="Tampilan ' + esc(p.title) + '" loading="lazy" decoding="async" width="1200" height="628">'
       : '<div class="pc-img pc-ph" aria-hidden="true"><img src="favicon.svg" alt=""><span>' + esc(p.short || p.title) + '</span></div>';
     if (safeUrl(p.url)) img = '<a class="pc-imglink" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Buka situs ' + esc(p.title) + '">' + img + '</a>';
     var tags = (p.tags || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
