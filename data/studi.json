@@ -252,7 +252,7 @@
     "pages": [
       {
         "img": "assets/img/brand/serra.webp",
-        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya panel demi panel.",
+        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya satu per satu.",
         "w": 1992,
         "h": 2988
       },
@@ -305,10 +305,16 @@
         "h": 710
       },
       {
-        "img": "assets/img/studi/serra/09-feed-instagram.webp",
-        "cap": "Dua unggahan feed Instagram dengan slogan \"Marca forte começa com identidade\" dan \"Boas ideias ganham forma\", lengkap dengan potongan ikon S besar sebagai elemen visual.",
-        "w": 956,
-        "h": 710
+        "img": "assets/img/studi/serra/09-feed-hijau.webp",
+        "cap": "Unggahan feed Instagram berlatar hijau: slogan \"Marca forte começa com identidade\" dan potongan ikon S krem yang besar.",
+        "w": 409,
+        "h": 592
+      },
+      {
+        "img": "assets/img/studi/serra/10-feed-kuning.webp",
+        "cap": "Unggahan feed Instagram berlatar kuning: slogan \"Boas ideias ganham forma\" dan ikon S hijau di sisi kanan.",
+        "w": 411,
+        "h": 592
       }
     ],
     "why": [
@@ -331,72 +337,126 @@
     "pages": [
       {
         "img": "assets/img/brand/santai.webp",
-        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya panel demi panel.",
+        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya satu per satu.",
         "w": 1992,
         "h": 3744
       },
       {
-        "img": "assets/img/studi/santai/01-logo-merah.webp",
-        "cap": "Logo dalam tiga bentuk di atas latar merah: logo penuh \"Santai Coffee\", ikon S dengan tulisan kecil, dan ikon S saja untuk ruang sempit.",
-        "w": 1800,
+        "img": "assets/img/studi/santai/01-logo-penuh-merah.webp",
+        "cap": "Logo penuh \"Santai Coffee\" di atas latar merah: huruf S berekor panjang, diikuti label kecil COFFEE. Ini versi utama untuk papan nama, kemasan, dan media sosial.",
+        "w": 584,
         "h": 415
       },
       {
-        "img": "assets/img/studi/santai/02-logo-krem.webp",
-        "cap": "Tiga bentuk logo yang sama di atas latar krem, dengan warna logo dibalik menjadi merah. Dua versi ini menutup kebutuhan latar gelap dan terang.",
-        "w": 1800,
+        "img": "assets/img/studi/santai/02-logo-penuh-krem.webp",
+        "cap": "Logo penuh yang sama di atas latar krem, dengan warna logo dibalik menjadi merah. Dipakai untuk kemasan dan materi cetak berlatar terang.",
+        "w": 584,
         "h": 414
       },
       {
-        "img": "assets/img/studi/santai/03-tagline.webp",
+        "img": "assets/img/studi/santai/03-lambang-merah.webp",
+        "cap": "Lambang S dengan tulisan SANTAI kecil di bawahnya, versi latar merah. Cocok untuk stempel, stiker, dan avatar.",
+        "w": 585,
+        "h": 415
+      },
+      {
+        "img": "assets/img/studi/santai/04-lambang-krem.webp",
+        "cap": "Lambang S dengan tulisan SANTAI, versi latar krem.",
+        "w": 585,
+        "h": 414
+      },
+      {
+        "img": "assets/img/studi/santai/05-ikon-merah.webp",
+        "cap": "Ikon S saja tanpa tulisan di atas latar merah, untuk ruang paling sempit seperti foto profil atau tutup gelas.",
+        "w": 584,
+        "h": 415
+      },
+      {
+        "img": "assets/img/studi/santai/06-ikon-krem.webp",
+        "cap": "Ikon S saja di atas latar krem.",
+        "w": 584,
+        "h": 414
+      },
+      {
+        "img": "assets/img/studi/santai/07-tagline.webp",
         "cap": "Makna nama dan tagline \"Santai itu pilihan\": kesederhanaan dan ketenangan dalam menikmati kopi sehari-hari, tanpa tekanan dan tanpa ribet.",
         "w": 1800,
         "h": 201
       },
       {
-        "img": "assets/img/studi/santai/04-maskot.webp",
+        "img": "assets/img/studi/santai/08-maskot.webp",
         "cap": "Elemen maskot: capybara berkacamata hitam yang memegang gelas kopi, digambar garis tegas satu warna. Capybara dipilih sebagai simbol hidup yang mengalir.",
         "w": 1800,
         "h": 545
       },
       {
-        "img": "assets/img/studi/santai/05-palet.webp",
-        "cap": "Palet empat warna beserta kodenya: 601100 (merah tua), B32000 (merah terang), F0E7C8 (krem), dan FFFFFF (putih).",
-        "w": 1800,
+        "img": "assets/img/studi/santai/09-maskot-berdiri.webp",
+        "cap": "Capybara berdiri sambil memegang gelas kopi dan memakai kacamata hitam. Versi utuh untuk poster dan dinding gerai.",
+        "w": 484,
+        "h": 533
+      },
+      {
+        "img": "assets/img/studi/santai/10-maskot-wajah.webp",
+        "cap": "Wajah capybara berkacamata dari samping, dipotong di tepi untuk dipakai sebagai elemen dekoratif besar.",
+        "w": 353,
+        "h": 417
+      },
+      {
+        "img": "assets/img/studi/santai/11-warna-merah-tua.webp",
+        "cap": "Warna dasar merah tua, kode 601100. Dipakai untuk latar papan dan teks gelap.",
+        "w": 283,
         "h": 433
       },
       {
-        "img": "assets/img/studi/santai/06-tipografi.webp",
+        "img": "assets/img/studi/santai/12-warna-merah.webp",
+        "cap": "Merah terang, kode B32000. Warna utama merek, dipakai pada logo dan dinding gerai.",
+        "w": 297,
+        "h": 433
+      },
+      {
+        "img": "assets/img/studi/santai/13-warna-krem.webp",
+        "cap": "Krem, kode F0E7C8. Warna latar terang dan warna logo pada permukaan merah.",
+        "w": 297,
+        "h": 433
+      },
+      {
+        "img": "assets/img/studi/santai/14-warna-putih.webp",
+        "cap": "Putih, kode FFFFFF. Untuk ruang kosong dan teks di atas warna gelap.",
+        "w": 249,
+        "h": 433
+      },
+      {
+        "img": "assets/img/studi/santai/15-tipografi.webp",
         "cap": "Dua huruf merek: Fattern untuk judul dan penekanan, Ponjoung untuk teks. Tiap huruf diberi contoh kalimat.",
         "w": 1800,
         "h": 274
       },
       {
-        "img": "assets/img/studi/santai/07-gelas-es.webp",
+        "img": "assets/img/studi/santai/16-gelas-es.webp",
         "cap": "Penerapan pada gelas es kopi: logo krem di atas minuman gelap, terbaca jelas.",
         "w": 572,
         "h": 796
       },
       {
-        "img": "assets/img/studi/santai/08-papan-nama.webp",
+        "img": "assets/img/studi/santai/17-papan-nama.webp",
         "cap": "Papan nama bulat berlogo yang menempel di dinding gerai.",
         "w": 500,
         "h": 372
       },
       {
-        "img": "assets/img/studi/santai/09-gedung.webp",
+        "img": "assets/img/studi/santai/18-gedung.webp",
         "cap": "Tampilan gedung dengan dinding merah, logo di atas, dan bentuk S besar sebagai elemen dinding.",
         "w": 502,
         "h": 372
       },
       {
-        "img": "assets/img/studi/santai/10-gelas-kemasan.webp",
+        "img": "assets/img/studi/santai/19-gelas-kemasan.webp",
         "cap": "Kemasan gelas kopi berwarna merah dengan logo dan potongan bentuk S.",
         "w": 500,
         "h": 371
       },
       {
-        "img": "assets/img/studi/santai/11-tas-kertas.webp",
+        "img": "assets/img/studi/santai/20-tas-kertas.webp",
         "cap": "Tas kertas dengan gambar capybara berkacamata dan logo kecil di atasnya.",
         "w": 502,
         "h": 371

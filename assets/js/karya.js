@@ -27,7 +27,7 @@
     html += '<div class="kp-wide"><div class="kp-grid" id="kpGrid">' + c.pages.map(function (p, i) {
       if (!okImg(p.img)) return '';
       var port = p.w && p.h && (p.h > p.w * 1.05 || p.w < 1100);
-      return '<figure class="kp-f ' + (port ? 'kp-p' : 'kp-l') + '" id="p' + (i + 1) + '">' +
+      return '<figure class="kp-f ' + (port ? 'kp-p' : 'kp-l') + '" id="p' + (i + 1) + '"' + (p.w && p.w < 800 ? ' style="max-width:' + Math.round(p.w * 1.6) + 'px"' : '') + '>' +
         '<a href="' + esc(p.img) + '" target="_blank" rel="noopener" aria-label="Buka gambar ukuran penuh"><img src="' + esc(p.img) + '" alt="' + esc(p.cap || c.title) + '"' +
         (p.w && p.h ? ' width="' + p.w + '" height="' + p.h + '"' : '') + (i > 0 ? ' loading="lazy"' : ' fetchpriority="high"') + ' decoding="async"></a>' +
         (p.cap ? '<figcaption>' + (c.pages.length > 1 ? '<b>' + (i + 1) + ' / ' + c.pages.length + '</b> ' : '') + esc(p.cap) + '</figcaption>' : '') + '</figure>';

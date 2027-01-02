@@ -275,3 +275,4 @@ html,body{overflow-x:clip}
 .kp-mc:focus-visible,.kp-f a:focus-visible,.kp-back:focus-visible{outline:2px solid var(--co);outline-offset:3px;border-radius:10px}
 .kp-load{padding:80px 20px;color:var(--gr)}
 @media(prefers-reduced-motion:reduce){.kp-mi img{transition:none}}
+.kp-f{justify-self:center;width:100%}
