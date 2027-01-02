@@ -252,9 +252,63 @@
     "pages": [
       {
         "img": "assets/img/brand/serra.webp",
-        "cap": "Papan identitas Serra Studio.",
+        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya panel demi panel.",
         "w": 1992,
         "h": 2988
+      },
+      {
+        "img": "assets/img/studi/serra/01-logotipe.webp",
+        "cap": "Logotipe utama: kata \"Serra\" dengan huruf tebal melengkung, label \"studio\" di pita kuning, dan ekor huruf yang menyapu ke bawah. Di kanan ada tiga baris penjelas: identitas visual, logotipe, website.",
+        "w": 1259,
+        "h": 642
+      },
+      {
+        "img": "assets/img/studi/serra/02-ikon-s.webp",
+        "cap": "Ikon huruf S dari ekor logotipe, dipakai sebagai avatar, stempel, dan penanda kecil saat logo penuh terlalu besar. Alamat situs tertera di bawahnya.",
+        "w": 653,
+        "h": 642
+      },
+      {
+        "img": "assets/img/studi/serra/03-tipografi.webp",
+        "cap": "Tipografi \"Serra Bold\": abjad, angka, dan tanda baca, dengan contoh \"Aa\" besar. Garis tipis berbentuk S di latarnya mengulang bentuk ikon.",
+        "w": 956,
+        "h": 688
+      },
+      {
+        "img": "assets/img/studi/serra/04-palet.webp",
+        "cap": "Palet empat warna: hijau tua sebagai dasar, kuning tua sebagai aksen, krem dan krem abu untuk teks dan ruang kosong.",
+        "w": 956,
+        "h": 184
+      },
+      {
+        "img": "assets/img/studi/serra/05-kartu-nama.webp",
+        "cap": "Kartu nama dua sisi dalam dua warna, hijau dengan logo krem dan kuning dengan ikon S. Sebagian teks dan kontak pada mockup ini tidak terbaca.",
+        "w": 956,
+        "h": 576
+      },
+      {
+        "img": "assets/img/studi/serra/06-poster.webp",
+        "cap": "Poster jalanan empat lembar berseri: dua berlatar kuning, satu hijau, dan satu krem. Tiap poster membawa slogan pendek dan logo, dan semuanya terbaca dari jauh.",
+        "w": 956,
+        "h": 611
+      },
+      {
+        "img": "assets/img/studi/serra/07-tote-bag.webp",
+        "cap": "Tote bag hijau dengan pola sapuan kuning dari huruf S dan logo di tengah, digantung di latar kuning.",
+        "w": 956,
+        "h": 932
+      },
+      {
+        "img": "assets/img/studi/serra/08-mobil.webp",
+        "cap": "Mobil van hijau dengan sapuan kuning dan logo di sisi pintu, contoh identitas yang tetap terbaca di media bergerak.",
+        "w": 956,
+        "h": 710
+      },
+      {
+        "img": "assets/img/studi/serra/09-feed-instagram.webp",
+        "cap": "Dua unggahan feed Instagram dengan slogan \"Marca forte começa com identidade\" dan \"Boas ideias ganham forma\", lengkap dengan potongan ikon S besar sebagai elemen visual.",
+        "w": 956,
+        "h": 710
       }
     ],
     "why": [
@@ -277,9 +331,75 @@
     "pages": [
       {
         "img": "assets/img/brand/santai.webp",
-        "cap": "Brand guideline Santai Coffee.",
+        "cap": "Papan identitas lengkap. Halaman berikutnya memecahnya panel demi panel.",
         "w": 1992,
         "h": 3744
+      },
+      {
+        "img": "assets/img/studi/santai/01-logo-merah.webp",
+        "cap": "Logo dalam tiga bentuk di atas latar merah: logo penuh \"Santai Coffee\", ikon S dengan tulisan kecil, dan ikon S saja untuk ruang sempit.",
+        "w": 1800,
+        "h": 415
+      },
+      {
+        "img": "assets/img/studi/santai/02-logo-krem.webp",
+        "cap": "Tiga bentuk logo yang sama di atas latar krem, dengan warna logo dibalik menjadi merah. Dua versi ini menutup kebutuhan latar gelap dan terang.",
+        "w": 1800,
+        "h": 414
+      },
+      {
+        "img": "assets/img/studi/santai/03-tagline.webp",
+        "cap": "Makna nama dan tagline \"Santai itu pilihan\": kesederhanaan dan ketenangan dalam menikmati kopi sehari-hari, tanpa tekanan dan tanpa ribet.",
+        "w": 1800,
+        "h": 201
+      },
+      {
+        "img": "assets/img/studi/santai/04-maskot.webp",
+        "cap": "Elemen maskot: capybara berkacamata hitam yang memegang gelas kopi, digambar garis tegas satu warna. Capybara dipilih sebagai simbol hidup yang mengalir.",
+        "w": 1800,
+        "h": 545
+      },
+      {
+        "img": "assets/img/studi/santai/05-palet.webp",
+        "cap": "Palet empat warna beserta kodenya: 601100 (merah tua), B32000 (merah terang), F0E7C8 (krem), dan FFFFFF (putih).",
+        "w": 1800,
+        "h": 433
+      },
+      {
+        "img": "assets/img/studi/santai/06-tipografi.webp",
+        "cap": "Dua huruf merek: Fattern untuk judul dan penekanan, Ponjoung untuk teks. Tiap huruf diberi contoh kalimat.",
+        "w": 1800,
+        "h": 274
+      },
+      {
+        "img": "assets/img/studi/santai/07-gelas-es.webp",
+        "cap": "Penerapan pada gelas es kopi: logo krem di atas minuman gelap, terbaca jelas.",
+        "w": 572,
+        "h": 796
+      },
+      {
+        "img": "assets/img/studi/santai/08-papan-nama.webp",
+        "cap": "Papan nama bulat berlogo yang menempel di dinding gerai.",
+        "w": 500,
+        "h": 372
+      },
+      {
+        "img": "assets/img/studi/santai/09-gedung.webp",
+        "cap": "Tampilan gedung dengan dinding merah, logo di atas, dan bentuk S besar sebagai elemen dinding.",
+        "w": 502,
+        "h": 372
+      },
+      {
+        "img": "assets/img/studi/santai/10-gelas-kemasan.webp",
+        "cap": "Kemasan gelas kopi berwarna merah dengan logo dan potongan bentuk S.",
+        "w": 500,
+        "h": 371
+      },
+      {
+        "img": "assets/img/studi/santai/11-tas-kertas.webp",
+        "cap": "Tas kertas dengan gambar capybara berkacamata dan logo kecil di atasnya.",
+        "w": 502,
+        "h": 371
       }
     ],
     "why": [

@@ -26,7 +26,7 @@
       '</header>';
     html += '<div class="kp-wide"><div class="kp-grid" id="kpGrid">' + c.pages.map(function (p, i) {
       if (!okImg(p.img)) return '';
-      var port = p.w && p.h && p.h > p.w * 1.05;
+      var port = p.w && p.h && (p.h > p.w * 1.05 || p.w < 1100);
       return '<figure class="kp-f ' + (port ? 'kp-p' : 'kp-l') + '" id="p' + (i + 1) + '">' +
         '<a href="' + esc(p.img) + '" target="_blank" rel="noopener" aria-label="Buka gambar ukuran penuh"><img src="' + esc(p.img) + '" alt="' + esc(p.cap || c.title) + '"' +
         (p.w && p.h ? ' width="' + p.w + '" height="' + p.h + '"' : '') + (i > 0 ? ' loading="lazy"' : ' fetchpriority="high"') + ' decoding="async"></a>' +
